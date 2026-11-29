@@ -10397,26 +10397,13 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": true,
+      "has_alert": false,
       "hard_block": false,
-      "p_retire_boost": 0.099,
-      "category": "injury",
-      "headline": "Jannik Sinner releases statement after successful knee surgery, \u2018See you soon\u2019 - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcy1CUTA5RmVoaGJlR19PbjhaUm82SXhWeDk0U1JoX0Z3UlA4bXRwazF2NlFnTVB2YlI0YzBQNWRvaHJDUjBTd1NKYnpwcldUcFRyMXdqSVZwcjY1SnNlVVBWNmJKX0JNRWhCTm1SaU1lZE5UVWs1cWdIWWZ2WHRLWFBZSmhEMkp3RzVHRjR6TmRyWTMzOTV3?oc=5",
-      "source": "gnews_injury_en",
-      "severity": 0.55,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "Jannik Sinner releases statement after successful knee surgery, \u2018See you soon\u2019 - Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcy1CUTA5RmVoaGJlR19PbjhaUm82SXhWeDk0U1JoX0Z3UlA4bXRwazF2NlFnTVB2YlI0YzBQNWRvaHJDUjBTd1NKYnpwcldUcFRyMXdqSVZwcjY1SnNlVVBWNmJKX0JNRWhCTm1SaU1lZE5UVWs1cWdIWWZ2WHRLWFBZSmhEMkp3RzVHRjR6TmRyWTMzOTV3?oc=5",
-          "source": "gnews_injury_en",
-          "category": "injury",
-          "severity": 0.55,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_b": {
       "has_alert": false,
@@ -10430,26 +10417,13 @@
     "news_alert": {
       "pick_side": "A",
       "pick": {
-        "has_alert": true,
+        "has_alert": false,
         "hard_block": false,
-        "p_retire_boost": 0.099,
-        "category": "injury",
-        "headline": "Jannik Sinner releases statement after successful knee surgery, \u2018See you soon\u2019 - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcy1CUTA5RmVoaGJlR19PbjhaUm82SXhWeDk0U1JoX0Z3UlA4bXRwazF2NlFnTVB2YlI0YzBQNWRvaHJDUjBTd1NKYnpwcldUcFRyMXdqSVZwcjY1SnNlVVBWNmJKX0JNRWhCTm1SaU1lZE5UVWs1cWdIWWZ2WHRLWFBZSmhEMkp3RzVHRjR6TmRyWTMzOTV3?oc=5",
-        "source": "gnews_injury_en",
-        "severity": 0.55,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "Jannik Sinner releases statement after successful knee surgery, \u2018See you soon\u2019 - Yahoo Sports",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcy1CUTA5RmVoaGJlR19PbjhaUm82SXhWeDk0U1JoX0Z3UlA4bXRwazF2NlFnTVB2YlI0YzBQNWRvaHJDUjBTd1NKYnpwcldUcFRyMXdqSVZwcjY1SnNlVVBWNmJKX0JNRWhCTm1SaU1lZE5UVWs1cWdIWWZ2WHRLWFBZSmhEMkp3RzVHRjR6TmRyWTMzOTV3?oc=5",
-            "source": "gnews_injury_en",
-            "category": "injury",
-            "severity": 0.55,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
       "opponent": {
         "has_alert": false,
@@ -10460,10 +10434,10 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": true,
+      "any_alert": false,
       "hard_block_pick": false,
-      "headline": "Jannik Sinner releases statement after successful knee surgery, \u2018See you soon\u2019 - Yahoo Sports",
-      "category": "injury"
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.45,
     "retirement_context": {
@@ -38236,6 +38210,7 @@
       "action": "no_bet",
       "no_bet_reasons": [
         "EV +1.1% sotto soglia 4%",
+        "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera"
       ],
       "review_reasons": []
@@ -38280,14 +38255,14 @@
       "p_retire_boost": 0.234,
       "category": "withdrawal",
       "headline": "Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3JyOEpjUnJGM2c1aUhmNlVSZWV5NDNBUG9jXy1QREtlNEJTcHJ3UTR5d1ZnSDZObV9yb0VwZlM4QmQ5MUl0TEw5cGJ3a2Q4bHBUdUp3VHowNkhtVk9nLUNGQ2FudGNrVkxDN2hPdWFVZnp2cEM4WVFMVFMwT1JrM2hYU252bEdEVTZaRzFCS0VyR1VnRUN6Ym9odTFlZklyUlBpZGdSaHBOdVBxWURDanp6M0YwbldEcmg00gHAAUFVX3lxTFBDRF8wbGhzTGczYzhHcHNDc0dsSlVRdEt3QmF1OFdvWEgyZm9NbExXWmJRa0xubjJjU1dtS0FaTTJpa01DbWs2THNhLWpLZlVhX0xrQ3dCSVQ0aUNOWEtZZDhRanV2Si1fZkN3MjlHS2Nfc0FLT09iYk80d1RTSUNSNjk2WUFnZ01EZ2dGYlJXdkF1dHlVMEd5ZUJDZENBdnE4ZXVPQUliTjBTM0lubFUySkg3VUotSVl4UUpWam03ZQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ0RfMGxoc0xnM2M4R3BzQ3NHbEpVUXRLd0JhdThXb1hIMmZvTWxMV1piUWtMbm4yY1NXbUtBWk0yaWtNQ21rNkxzYS1qS2ZVYV9Ma0N3QklUNGlDTlhLWWQ4UWp1dkotX2ZDdzI5R0tjX3NBS09PYmJPNHdUU0lDUjY5NllBZ2dNRGdnRmJSV3ZBdXR5VTBHeWVCQ2RDQXZxOGV1T0FJYk4wUzNJbmxVMkpIN1VKLUlZeFFKVmptN2XSAcABQVVfeXFMUENEXzBsaHNMZzNjOEdwc0NzR2xKVVF0S3dCYXU4V29YSDJmb01sTFdaYlFrTG5uMmNTV21LQVpNMmlrTUNtazZMc2EtaktmVWFfTGtDd0JJVDRpQ05YS1lkOFFqdXZKLV9mQ3cyOUdLY19zQUtPT2JiTzR3VFNJQ1I2OTZZQWdnTURnZ0ZiUld2QXV0eVUwR3llQkNkQ0F2cThldU9BSWJOMFMzSW5sVTJKSDdVSi1JWXhRSlZqbTdl?oc=5",
       "source": "gnews_injury_en",
       "severity": 0.95,
       "n_hits": 1,
       "hits": [
         {
           "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3JyOEpjUnJGM2c1aUhmNlVSZWV5NDNBUG9jXy1QREtlNEJTcHJ3UTR5d1ZnSDZObV9yb0VwZlM4QmQ5MUl0TEw5cGJ3a2Q4bHBUdUp3VHowNkhtVk9nLUNGQ2FudGNrVkxDN2hPdWFVZnp2cEM4WVFMVFMwT1JrM2hYU252bEdEVTZaRzFCS0VyR1VnRUN6Ym9odTFlZklyUlBpZGdSaHBOdVBxWURDanp6M0YwbldEcmg00gHAAUFVX3lxTFBDRF8wbGhzTGczYzhHcHNDc0dsSlVRdEt3QmF1OFdvWEgyZm9NbExXWmJRa0xubjJjU1dtS0FaTTJpa01DbWs2THNhLWpLZlVhX0xrQ3dCSVQ0aUNOWEtZZDhRanV2Si1fZkN3MjlHS2Nfc0FLT09iYk80d1RTSUNSNjk2WUFnZ01EZ2dGYlJXdkF1dHlVMEd5ZUJDZENBdnE4ZXVPQUliTjBTM0lubFUySkg3VUotSVl4UUpWam03ZQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ0RfMGxoc0xnM2M4R3BzQ3NHbEpVUXRLd0JhdThXb1hIMmZvTWxMV1piUWtMbm4yY1NXbUtBWk0yaWtNQ21rNkxzYS1qS2ZVYV9Ma0N3QklUNGlDTlhLWWQ4UWp1dkotX2ZDdzI5R0tjX3NBS09PYmJPNHdUU0lDUjY5NllBZ2dNRGdnRmJSV3ZBdXR5VTBHeWVCQ2RDQXZxOGV1T0FJYk4wUzNJbmxVMkpIN1VKLUlZeFFKVmptN2XSAcABQVVfeXFMUENEXzBsaHNMZzNjOEdwc0NzR2xKVVF0S3dCYXU4V29YSDJmb01sTFdaYlFrTG5uMmNTV21LQVpNMmlrTUNtazZMc2EtaktmVWFfTGtDd0JJVDRpQ05YS1lkOFFqdXZKLV9mQ3cyOUdLY19zQUtPT2JiTzR3VFNJQ1I2OTZZQWdnTURnZ0ZiUld2QXV0eVUwR3llQkNkQ0F2cThldU9BSWJOMFMzSW5sVTJKSDdVSi1JWXhRSlZqbTdl?oc=5",
           "source": "gnews_injury_en",
           "category": "withdrawal",
           "severity": 0.95,
@@ -38304,14 +38279,14 @@
         "p_retire_boost": 0.234,
         "category": "withdrawal",
         "headline": "Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3JyOEpjUnJGM2c1aUhmNlVSZWV5NDNBUG9jXy1QREtlNEJTcHJ3UTR5d1ZnSDZObV9yb0VwZlM4QmQ5MUl0TEw5cGJ3a2Q4bHBUdUp3VHowNkhtVk9nLUNGQ2FudGNrVkxDN2hPdWFVZnp2cEM4WVFMVFMwT1JrM2hYU252bEdEVTZaRzFCS0VyR1VnRUN6Ym9odTFlZklyUlBpZGdSaHBOdVBxWURDanp6M0YwbldEcmg00gHAAUFVX3lxTFBDRF8wbGhzTGczYzhHcHNDc0dsSlVRdEt3QmF1OFdvWEgyZm9NbExXWmJRa0xubjJjU1dtS0FaTTJpa01DbWs2THNhLWpLZlVhX0xrQ3dCSVQ0aUNOWEtZZDhRanV2Si1fZkN3MjlHS2Nfc0FLT09iYk80d1RTSUNSNjk2WUFnZ01EZ2dGYlJXdkF1dHlVMEd5ZUJDZENBdnE4ZXVPQUliTjBTM0lubFUySkg3VUotSVl4UUpWam03ZQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ0RfMGxoc0xnM2M4R3BzQ3NHbEpVUXRLd0JhdThXb1hIMmZvTWxMV1piUWtMbm4yY1NXbUtBWk0yaWtNQ21rNkxzYS1qS2ZVYV9Ma0N3QklUNGlDTlhLWWQ4UWp1dkotX2ZDdzI5R0tjX3NBS09PYmJPNHdUU0lDUjY5NllBZ2dNRGdnRmJSV3ZBdXR5VTBHeWVCQ2RDQXZxOGV1T0FJYk4wUzNJbmxVMkpIN1VKLUlZeFFKVmptN2XSAcABQVVfeXFMUENEXzBsaHNMZzNjOEdwc0NzR2xKVVF0S3dCYXU4V29YSDJmb01sTFdaYlFrTG5uMmNTV21LQVpNMmlrTUNtazZMc2EtaktmVWFfTGtDd0JJVDRpQ05YS1lkOFFqdXZKLV9mQ3cyOUdLY19zQUtPT2JiTzR3VFNJQ1I2OTZZQWdnTURnZ0ZiUld2QXV0eVUwR3llQkNkQ0F2cThldU9BSWJOMFMzSW5sVTJKSDdVSi1JWXhRSlZqbTdl?oc=5",
         "source": "gnews_injury_en",
         "severity": 0.95,
         "n_hits": 1,
         "hits": [
           {
             "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3JyOEpjUnJGM2c1aUhmNlVSZWV5NDNBUG9jXy1QREtlNEJTcHJ3UTR5d1ZnSDZObV9yb0VwZlM4QmQ5MUl0TEw5cGJ3a2Q4bHBUdUp3VHowNkhtVk9nLUNGQ2FudGNrVkxDN2hPdWFVZnp2cEM4WVFMVFMwT1JrM2hYU252bEdEVTZaRzFCS0VyR1VnRUN6Ym9odTFlZklyUlBpZGdSaHBOdVBxWURDanp6M0YwbldEcmg00gHAAUFVX3lxTFBDRF8wbGhzTGczYzhHcHNDc0dsSlVRdEt3QmF1OFdvWEgyZm9NbExXWmJRa0xubjJjU1dtS0FaTTJpa01DbWs2THNhLWpLZlVhX0xrQ3dCSVQ0aUNOWEtZZDhRanV2Si1fZkN3MjlHS2Nfc0FLT09iYk80d1RTSUNSNjk2WUFnZ01EZ2dGYlJXdkF1dHlVMEd5ZUJDZENBdnE4ZXVPQUliTjBTM0lubFUySkg3VUotSVl4UUpWam03ZQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ0RfMGxoc0xnM2M4R3BzQ3NHbEpVUXRLd0JhdThXb1hIMmZvTWxMV1piUWtMbm4yY1NXbUtBWk0yaWtNQ21rNkxzYS1qS2ZVYV9Ma0N3QklUNGlDTlhLWWQ4UWp1dkotX2ZDdzI5R0tjX3NBS09PYmJPNHdUU0lDUjY5NllBZ2dNRGdnRmJSV3ZBdXR5VTBHeWVCQ2RDQXZxOGV1T0FJYk4wUzNJbmxVMkpIN1VKLUlZeFFKVmptN2XSAcABQVVfeXFMUENEXzBsaHNMZzNjOEdwc0NzR2xKVVF0S3dCYXU4V29YSDJmb01sTFdaYlFrTG5uMmNTV21LQVpNMmlrTUNtazZMc2EtaktmVWFfTGtDd0JJVDRpQ05YS1lkOFFqdXZKLV9mQ3cyOUdLY19zQUtPT2JiTzR3VFNJQ1I2OTZZQWdnTURnZ0ZiUld2QXV0eVUwR3llQkNkQ0F2cThldU9BSWJOMFMzSW5sVTJKSDdVSi1JWXhRSlZqbTdl?oc=5",
             "source": "gnews_injury_en",
             "category": "withdrawal",
             "severity": 0.95,
@@ -38334,10 +38309,10 @@
       "headline": "Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
       "category": "withdrawal"
     },
-    "p_retire": 0.234,
+    "p_retire": 0.45,
     "retirement_context": {
-      "player_injury_risk": 0.234,
-      "p_retire": 0.234,
+      "player_injury_risk": 0.45,
+      "p_retire": 0.45,
       "news_boost": 0.234
     },
     "shadow": false,
@@ -70495,26 +70470,13 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": true,
+      "has_alert": false,
       "hard_block": false,
-      "p_retire_boost": 0.153,
-      "category": "retirement",
-      "headline": "Peer/Toma Retire Injured in Val Gardena Doubles Semifinal; Brockmann Ousts De Stefano - \u61c2\u7403\u5e1d",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMXFTYnljWHdwbmlQTEJTMVR6Rko0cFdXWE9NZ1V2eU9fbU9DbUQ4MVhwMU1iVS1lSVozOVhWcWk0SmpKYzN3VFd4S3B0V2M?oc=5",
-      "source": "gnews_injury_en",
-      "severity": 0.85,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "Peer/Toma Retire Injured in Val Gardena Doubles Semifinal; Brockmann Ousts De Stefano - \u61c2\u7403\u5e1d",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMXFTYnljWHdwbmlQTEJTMVR6Rko0cFdXWE9NZ1V2eU9fbU9DbUQ4MVhwMU1iVS1lSVozOVhWcWk0SmpKYzN3VFd4S3B0V2M?oc=5",
-          "source": "gnews_injury_en",
-          "category": "retirement",
-          "severity": 0.85,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_alert": {
       "pick_side": "A",
@@ -70528,31 +70490,18 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": true,
+        "has_alert": false,
         "hard_block": false,
-        "p_retire_boost": 0.153,
-        "category": "retirement",
-        "headline": "Peer/Toma Retire Injured in Val Gardena Doubles Semifinal; Brockmann Ousts De Stefano - \u61c2\u7403\u5e1d",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMXFTYnljWHdwbmlQTEJTMVR6Rko0cFdXWE9NZ1V2eU9fbU9DbUQ4MVhwMU1iVS1lSVozOVhWcWk0SmpKYzN3VFd4S3B0V2M?oc=5",
-        "source": "gnews_injury_en",
-        "severity": 0.85,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "Peer/Toma Retire Injured in Val Gardena Doubles Semifinal; Brockmann Ousts De Stefano - \u61c2\u7403\u5e1d",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMXFTYnljWHdwbmlQTEJTMVR6Rko0cFdXWE9NZ1V2eU9fbU9DbUQ4MVhwMU1iVS1lSVozOVhWcWk0SmpKYzN3VFd4S3B0V2M?oc=5",
-            "source": "gnews_injury_en",
-            "category": "retirement",
-            "severity": 0.85,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
-      "any_alert": true,
+      "any_alert": false,
       "hard_block_pick": false,
-      "headline": "Peer/Toma Retire Injured in Val Gardena Doubles Semifinal; Brockmann Ousts De Stefano - \u61c2\u7403\u5e1d",
-      "category": "retirement"
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.214,
     "retirement_context": {
