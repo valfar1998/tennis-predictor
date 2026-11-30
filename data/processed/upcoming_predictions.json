@@ -10397,13 +10397,26 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": false,
+      "has_alert": true,
       "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "p_retire_boost": 0.099,
+      "category": "injury",
+      "headline": "Jannik Sinner releases statement after successful knee surgery, \u2018See you soon\u2019 - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcy1CUTA5RmVoaGJlR19PbjhaUm82SXhWeDk0U1JoX0Z3UlA4bXRwazF2NlFnTVB2YlI0YzBQNWRvaHJDUjBTd1NKYnpwcldUcFRyMXdqSVZwcjY1SnNlVVBWNmJKX0JNRWhCTm1SaU1lZE5UVWs1cWdIWWZ2WHRLWFBZSmhEMkp3RzVHRjR6TmRyWTMzOTV3?oc=5",
+      "source": "gnews_injury_en",
+      "severity": 0.55,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "Jannik Sinner releases statement after successful knee surgery, \u2018See you soon\u2019 - Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcy1CUTA5RmVoaGJlR19PbjhaUm82SXhWeDk0U1JoX0Z3UlA4bXRwazF2NlFnTVB2YlI0YzBQNWRvaHJDUjBTd1NKYnpwcldUcFRyMXdqSVZwcjY1SnNlVVBWNmJKX0JNRWhCTm1SaU1lZE5UVWs1cWdIWWZ2WHRLWFBZSmhEMkp3RzVHRjR6TmRyWTMzOTV3?oc=5",
+          "source": "gnews_injury_en",
+          "category": "injury",
+          "severity": 0.55,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_b": {
       "has_alert": false,
@@ -10417,13 +10430,26 @@
     "news_alert": {
       "pick_side": "A",
       "pick": {
-        "has_alert": false,
+        "has_alert": true,
         "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "p_retire_boost": 0.099,
+        "category": "injury",
+        "headline": "Jannik Sinner releases statement after successful knee surgery, \u2018See you soon\u2019 - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcy1CUTA5RmVoaGJlR19PbjhaUm82SXhWeDk0U1JoX0Z3UlA4bXRwazF2NlFnTVB2YlI0YzBQNWRvaHJDUjBTd1NKYnpwcldUcFRyMXdqSVZwcjY1SnNlVVBWNmJKX0JNRWhCTm1SaU1lZE5UVWs1cWdIWWZ2WHRLWFBZSmhEMkp3RzVHRjR6TmRyWTMzOTV3?oc=5",
+        "source": "gnews_injury_en",
+        "severity": 0.55,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "Jannik Sinner releases statement after successful knee surgery, \u2018See you soon\u2019 - Yahoo Sports",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcy1CUTA5RmVoaGJlR19PbjhaUm82SXhWeDk0U1JoX0Z3UlA4bXRwazF2NlFnTVB2YlI0YzBQNWRvaHJDUjBTd1NKYnpwcldUcFRyMXdqSVZwcjY1SnNlVVBWNmJKX0JNRWhCTm1SaU1lZE5UVWs1cWdIWWZ2WHRLWFBZSmhEMkp3RzVHRjR6TmRyWTMzOTV3?oc=5",
+            "source": "gnews_injury_en",
+            "category": "injury",
+            "severity": 0.55,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
       "opponent": {
         "has_alert": false,
@@ -10434,10 +10460,10 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": false,
+      "any_alert": true,
       "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "headline": "Jannik Sinner releases statement after successful knee surgery, \u2018See you soon\u2019 - Yahoo Sports",
+      "category": "injury"
     },
     "p_retire": 0.45,
     "retirement_context": {
@@ -38210,6 +38236,7 @@
       "action": "no_bet",
       "no_bet_reasons": [
         "EV +1.1% sotto soglia 4%",
+        "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera"
       ],
@@ -70470,13 +70497,26 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": false,
+      "has_alert": true,
       "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "p_retire_boost": 0.153,
+      "category": "retirement",
+      "headline": "Peer/Toma Retire Injured in Val Gardena Doubles Semifinal; Brockmann Ousts De Stefano - \u61c2\u7403\u5e1d",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMXFTYnljWHdwbmlQTEJTMVR6Rko0cFdXWE9NZ1V2eU9fbU9DbUQ4MVhwMU1iVS1lSVozOVhWcWk0SmpKYzN3VFd4S3B0V2M?oc=5",
+      "source": "gnews_injury_en",
+      "severity": 0.85,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "Peer/Toma Retire Injured in Val Gardena Doubles Semifinal; Brockmann Ousts De Stefano - \u61c2\u7403\u5e1d",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMXFTYnljWHdwbmlQTEJTMVR6Rko0cFdXWE9NZ1V2eU9fbU9DbUQ4MVhwMU1iVS1lSVozOVhWcWk0SmpKYzN3VFd4S3B0V2M?oc=5",
+          "source": "gnews_injury_en",
+          "category": "retirement",
+          "severity": 0.85,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_alert": {
       "pick_side": "A",
@@ -70490,23 +70530,36 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": false,
+        "has_alert": true,
         "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "p_retire_boost": 0.153,
+        "category": "retirement",
+        "headline": "Peer/Toma Retire Injured in Val Gardena Doubles Semifinal; Brockmann Ousts De Stefano - \u61c2\u7403\u5e1d",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMXFTYnljWHdwbmlQTEJTMVR6Rko0cFdXWE9NZ1V2eU9fbU9DbUQ4MVhwMU1iVS1lSVozOVhWcWk0SmpKYzN3VFd4S3B0V2M?oc=5",
+        "source": "gnews_injury_en",
+        "severity": 0.85,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "Peer/Toma Retire Injured in Val Gardena Doubles Semifinal; Brockmann Ousts De Stefano - \u61c2\u7403\u5e1d",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMXFTYnljWHdwbmlQTEJTMVR6Rko0cFdXWE9NZ1V2eU9fbU9DbUQ4MVhwMU1iVS1lSVozOVhWcWk0SmpKYzN3VFd4S3B0V2M?oc=5",
+            "source": "gnews_injury_en",
+            "category": "retirement",
+            "severity": 0.85,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
-      "any_alert": false,
+      "any_alert": true,
       "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "headline": "Peer/Toma Retire Injured in Val Gardena Doubles Semifinal; Brockmann Ousts De Stefano - \u61c2\u7403\u5e1d",
+      "category": "retirement"
     },
-    "p_retire": 0.214,
+    "p_retire": 0.2676,
     "retirement_context": {
-      "player_injury_risk": 0.21405,
-      "p_retire": 0.21405,
+      "player_injury_risk": 0.26755,
+      "p_retire": 0.26755,
       "news_boost": 0.05354999999999999
     }
   },
