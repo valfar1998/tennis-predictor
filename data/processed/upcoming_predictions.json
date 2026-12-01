@@ -15672,13 +15672,26 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": false,
+      "has_alert": true,
       "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "p_retire_boost": 0.153,
+      "category": "retirement",
+      "headline": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
+      "source": "gnews_injury_en",
+      "severity": 0.85,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
+          "source": "gnews_injury_en",
+          "category": "retirement",
+          "severity": 0.85,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_alert": {
       "pick_side": "A",
@@ -15692,24 +15705,37 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": false,
+        "has_alert": true,
         "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "p_retire_boost": 0.153,
+        "category": "retirement",
+        "headline": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
+        "source": "gnews_injury_en",
+        "severity": 0.85,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
+            "source": "gnews_injury_en",
+            "category": "retirement",
+            "severity": 0.85,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
-      "any_alert": false,
+      "any_alert": true,
       "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "headline": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
+      "category": "retirement"
     },
     "p_retire": 0.45,
     "retirement_context": {
       "player_injury_risk": 0.45,
       "p_retire": 0.45,
-      "news_boost": 0.08063999999999999
+      "news_boost": 0.05354999999999999
     }
   },
   {
@@ -38236,6 +38262,7 @@
       "action": "no_bet",
       "no_bet_reasons": [
         "EV +1.1% sotto soglia 4%",
+        "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
@@ -61674,13 +61701,26 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": false,
+      "has_alert": true,
       "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "p_retire_boost": 0.153,
+      "category": "retirement",
+      "headline": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
+      "source": "gnews_injury_en",
+      "severity": 0.85,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
+          "source": "gnews_injury_en",
+          "category": "retirement",
+          "severity": 0.85,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_alert": {
       "pick_side": "A",
@@ -61694,24 +61734,37 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": false,
+        "has_alert": true,
         "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "p_retire_boost": 0.153,
+        "category": "retirement",
+        "headline": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
+        "source": "gnews_injury_en",
+        "severity": 0.85,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
+            "source": "gnews_injury_en",
+            "category": "retirement",
+            "severity": 0.85,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
-      "any_alert": false,
+      "any_alert": true,
       "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "headline": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
+      "category": "retirement"
     },
     "p_retire": 0.45,
     "retirement_context": {
       "player_injury_risk": 0.45,
       "p_retire": 0.45,
-      "news_boost": 0.08063999999999999
+      "news_boost": 0.05354999999999999
     }
   },
   {
@@ -70557,10 +70610,10 @@
       "headline": "Stefano Vukov criticises tennis calendar, citing Sinner and Alcaraz injuries - \u61c2\u7403\u5e1d",
       "category": "injury"
     },
-    "p_retire": 0.3149,
+    "p_retire": 0.3622,
     "retirement_context": {
-      "player_injury_risk": 0.31485,
-      "p_retire": 0.31485,
+      "player_injury_risk": 0.36215,
+      "p_retire": 0.36215,
       "news_boost": 0.04725
     }
   },
