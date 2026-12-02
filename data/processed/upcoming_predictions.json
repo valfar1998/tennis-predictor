@@ -10405,7 +10405,7 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ScTBaYlZhU2x3NGFnWWlZMTFqY3hrSmdxQjlRZHdRV1VJM2tNTWFmVVUwSUhTb3phUUk1NkpWWnBDeTlsVHJOSDdtWW53aFpxdl9MTXd6RUZsVHE2UUN2OXB5ODVZOHEzaFMyNnNnRGx3bmM0ckdKZDF3?oc=5",
       "source": "gnews_injury_en",
       "severity": 0.85,
-      "n_hits": 1,
+      "n_hits": 2,
       "hits": [
         {
           "title": "22-year-old No. 11-ranked female tennis player defeats retired male player, showing youthful vigor: \"Alcaraz and Sinner, come out! I want to play you\" - \uc2a4\ud0c0\ub274\uc2a4",
@@ -10413,6 +10413,15 @@
           "source": "gnews_injury_en",
           "category": "retirement",
           "severity": 0.85,
+          "published": "",
+          "channel": "rss"
+        },
+        {
+          "title": "Stan Wawrinka shares his theory on why young players are getting injured so often, \u2018What I see from the outside\u2026\u2019 - Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWMyUlhuMUZxMF9OZDRFRFBKUlZpQmtmNGJhSXVZNnZsTHFFRWtneFVOYnBiRlZWcU12MDBTWDlrTGNneUhzUjI4UUtUWHhwYVl6aVhBc0ZYZmFXYW00U0xVdzdac0dHbUY3c1BURTVmQlhCTkNRYXdUcnBDRzFvVTVoSEZMbGdud3d6Z3gyYlQ?oc=5",
+          "source": "gnews_injury_en",
+          "category": "injury",
+          "severity": 0.75,
           "published": "",
           "channel": "rss"
         }
@@ -10438,7 +10447,7 @@
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ScTBaYlZhU2x3NGFnWWlZMTFqY3hrSmdxQjlRZHdRV1VJM2tNTWFmVVUwSUhTb3phUUk1NkpWWnBDeTlsVHJOSDdtWW53aFpxdl9MTXd6RUZsVHE2UUN2OXB5ODVZOHEzaFMyNnNnRGx3bmM0ckdKZDF3?oc=5",
         "source": "gnews_injury_en",
         "severity": 0.85,
-        "n_hits": 1,
+        "n_hits": 2,
         "hits": [
           {
             "title": "22-year-old No. 11-ranked female tennis player defeats retired male player, showing youthful vigor: \"Alcaraz and Sinner, come out! I want to play you\" - \uc2a4\ud0c0\ub274\uc2a4",
@@ -10446,6 +10455,15 @@
             "source": "gnews_injury_en",
             "category": "retirement",
             "severity": 0.85,
+            "published": "",
+            "channel": "rss"
+          },
+          {
+            "title": "Stan Wawrinka shares his theory on why young players are getting injured so often, \u2018What I see from the outside\u2026\u2019 - Yahoo Sports",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWMyUlhuMUZxMF9OZDRFRFBKUlZpQmtmNGJhSXVZNnZsTHFFRWtneFVOYnBiRlZWcU12MDBTWDlrTGNneUhzUjI4UUtUWHhwYVl6aVhBc0ZYZmFXYW00U0xVdzdac0dHbUY3c1BURTVmQlhCTkNRYXdUcnBDRzFvVTVoSEZMbGdud3d6Z3gyYlQ?oc=5",
+            "source": "gnews_injury_en",
+            "category": "injury",
+            "severity": 0.75,
             "published": "",
             "channel": "rss"
           }
@@ -15672,26 +15690,13 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": true,
+      "has_alert": false,
       "hard_block": false,
-      "p_retire_boost": 0.153,
-      "category": "retirement",
-      "headline": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
-      "source": "gnews_injury_en",
-      "severity": 0.85,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
-          "source": "gnews_injury_en",
-          "category": "retirement",
-          "severity": 0.85,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_alert": {
       "pick_side": "A",
@@ -15705,31 +15710,18 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": true,
+        "has_alert": false,
         "hard_block": false,
-        "p_retire_boost": 0.153,
-        "category": "retirement",
-        "headline": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
-        "source": "gnews_injury_en",
-        "severity": 0.85,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
-            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
-            "source": "gnews_injury_en",
-            "category": "retirement",
-            "severity": 0.85,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
-      "any_alert": true,
+      "any_alert": false,
       "hard_block_pick": false,
-      "headline": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
-      "category": "retirement"
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.45,
     "retirement_context": {
@@ -25412,15 +25404,15 @@
       "hard_block": false,
       "p_retire_boost": 0.153,
       "category": "retirement",
-      "headline": "Virginia to Retire Emma Navarro\u2019s Jersey - Virginia Sports",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2S0t3cDM5X294Y1Ezd1F6czVhMUhfS0kxME1qMldTdEw3eHpmQW9yQlVhcEQ4OG9vVmxQS2V3TkdiYVkxYXhzSFVMQXZsVkxfQ3dnbnBfUFlZN0p3bVRxcS1IcFhvZWZRQVE2aUJWdHlUS0E?oc=5",
+      "headline": "Emma Navarro to have Virginia jersey retired on December 2 - \u61c2\u7403\u5e1d",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83dFNqaGpZUHd3SHhYdVMwS1NQYlczbHB5M3RKX1dNWU1xZ3VSQmx5Sk81djhodmhsT3Z0SU1veFVaOWlxNXFkY1dDYUU3bXc?oc=5",
       "source": "gnews_injury_en",
       "severity": 0.85,
       "n_hits": 1,
       "hits": [
         {
-          "title": "Virginia to Retire Emma Navarro\u2019s Jersey - Virginia Sports",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2S0t3cDM5X294Y1Ezd1F6czVhMUhfS0kxME1qMldTdEw3eHpmQW9yQlVhcEQ4OG9vVmxQS2V3TkdiYVkxYXhzSFVMQXZsVkxfQ3dnbnBfUFlZN0p3bVRxcS1IcFhvZWZRQVE2aUJWdHlUS0E?oc=5",
+          "title": "Emma Navarro to have Virginia jersey retired on December 2 - \u61c2\u7403\u5e1d",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83dFNqaGpZUHd3SHhYdVMwS1NQYlczbHB5M3RKX1dNWU1xZ3VSQmx5Sk81djhodmhsT3Z0SU1veFVaOWlxNXFkY1dDYUU3bXc?oc=5",
           "source": "gnews_injury_en",
           "category": "retirement",
           "severity": 0.85,
@@ -25454,15 +25446,15 @@
         "hard_block": false,
         "p_retire_boost": 0.153,
         "category": "retirement",
-        "headline": "Virginia to Retire Emma Navarro\u2019s Jersey - Virginia Sports",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2S0t3cDM5X294Y1Ezd1F6czVhMUhfS0kxME1qMldTdEw3eHpmQW9yQlVhcEQ4OG9vVmxQS2V3TkdiYVkxYXhzSFVMQXZsVkxfQ3dnbnBfUFlZN0p3bVRxcS1IcFhvZWZRQVE2aUJWdHlUS0E?oc=5",
+        "headline": "Emma Navarro to have Virginia jersey retired on December 2 - \u61c2\u7403\u5e1d",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83dFNqaGpZUHd3SHhYdVMwS1NQYlczbHB5M3RKX1dNWU1xZ3VSQmx5Sk81djhodmhsT3Z0SU1veFVaOWlxNXFkY1dDYUU3bXc?oc=5",
         "source": "gnews_injury_en",
         "severity": 0.85,
         "n_hits": 1,
         "hits": [
           {
-            "title": "Virginia to Retire Emma Navarro\u2019s Jersey - Virginia Sports",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2S0t3cDM5X294Y1Ezd1F6czVhMUhfS0kxME1qMldTdEw3eHpmQW9yQlVhcEQ4OG9vVmxQS2V3TkdiYVkxYXhzSFVMQXZsVkxfQ3dnbnBfUFlZN0p3bVRxcS1IcFhvZWZRQVE2aUJWdHlUS0E?oc=5",
+            "title": "Emma Navarro to have Virginia jersey retired on December 2 - \u61c2\u7403\u5e1d",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83dFNqaGpZUHd3SHhYdVMwS1NQYlczbHB5M3RKX1dNWU1xZ3VSQmx5Sk81djhodmhsT3Z0SU1veFVaOWlxNXFkY1dDYUU3bXc?oc=5",
             "source": "gnews_injury_en",
             "category": "retirement",
             "severity": 0.85,
@@ -25473,7 +25465,7 @@
       },
       "any_alert": true,
       "hard_block_pick": false,
-      "headline": "Virginia to Retire Emma Navarro\u2019s Jersey - Virginia Sports",
+      "headline": "Emma Navarro to have Virginia jersey retired on December 2 - \u61c2\u7403\u5e1d",
       "category": "retirement"
     },
     "p_retire": 0.45,
@@ -38266,6 +38258,7 @@
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
+        "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera"
       ],
       "review_reasons": []
@@ -38310,14 +38303,14 @@
       "p_retire_boost": 0.234,
       "category": "withdrawal",
       "headline": "Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ0RfMGxoc0xnM2M4R3BzQ3NHbEpVUXRLd0JhdThXb1hIMmZvTWxMV1piUWtMbm4yY1NXbUtBWk0yaWtNQ21rNkxzYS1qS2ZVYV9Ma0N3QklUNGlDTlhLWWQ4UWp1dkotX2ZDdzI5R0tjX3NBS09PYmJPNHdUU0lDUjY5NllBZ2dNRGdnRmJSV3ZBdXR5VTBHeWVCQ2RDQXZxOGV1T0FJYk4wUzNJbmxVMkpIN1VKLUlZeFFKVmptN2XSAcABQVVfeXFMUENEXzBsaHNMZzNjOEdwc0NzR2xKVVF0S3dCYXU4V29YSDJmb01sTFdaYlFrTG5uMmNTV21LQVpNMmlrTUNtazZMc2EtaktmVWFfTGtDd0JJVDRpQ05YS1lkOFFqdXZKLV9mQ3cyOUdLY19zQUtPT2JiTzR3VFNJQ1I2OTZZQWdnTURnZ0ZiUld2QXV0eVUwR3llQkNkQ0F2cThldU9BSWJOMFMzSW5sVTJKSDdVSi1JWXhRSlZqbTdl?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3JyOEpjUnJGM2c1aUhmNlVSZWV5NDNBUG9jXy1QREtlNEJTcHJ3UTR5d1ZnSDZObV9yb0VwZlM4QmQ5MUl0TEw5cGJ3a2Q4bHBUdUp3VHowNkhtVk9nLUNGQ2FudGNrVkxDN2hPdWFVZnp2cEM4WVFMVFMwT1JrM2hYU252bEdEVTZaRzFCS0VyR1VnRUN6Ym9odTFlZklyUlBpZGdSaHBOdVBxWURDanp6M0YwbldEcmg00gHAAUFVX3lxTFBDRF8wbGhzTGczYzhHcHNDc0dsSlVRdEt3QmF1OFdvWEgyZm9NbExXWmJRa0xubjJjU1dtS0FaTTJpa01DbWs2THNhLWpLZlVhX0xrQ3dCSVQ0aUNOWEtZZDhRanV2Si1fZkN3MjlHS2Nfc0FLT09iYk80d1RTSUNSNjk2WUFnZ01EZ2dGYlJXdkF1dHlVMEd5ZUJDZENBdnE4ZXVPQUliTjBTM0lubFUySkg3VUotSVl4UUpWam03ZQ?oc=5",
       "source": "gnews_injury_en",
       "severity": 0.95,
       "n_hits": 1,
       "hits": [
         {
           "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ0RfMGxoc0xnM2M4R3BzQ3NHbEpVUXRLd0JhdThXb1hIMmZvTWxMV1piUWtMbm4yY1NXbUtBWk0yaWtNQ21rNkxzYS1qS2ZVYV9Ma0N3QklUNGlDTlhLWWQ4UWp1dkotX2ZDdzI5R0tjX3NBS09PYmJPNHdUU0lDUjY5NllBZ2dNRGdnRmJSV3ZBdXR5VTBHeWVCQ2RDQXZxOGV1T0FJYk4wUzNJbmxVMkpIN1VKLUlZeFFKVmptN2XSAcABQVVfeXFMUENEXzBsaHNMZzNjOEdwc0NzR2xKVVF0S3dCYXU4V29YSDJmb01sTFdaYlFrTG5uMmNTV21LQVpNMmlrTUNtazZMc2EtaktmVWFfTGtDd0JJVDRpQ05YS1lkOFFqdXZKLV9mQ3cyOUdLY19zQUtPT2JiTzR3VFNJQ1I2OTZZQWdnTURnZ0ZiUld2QXV0eVUwR3llQkNkQ0F2cThldU9BSWJOMFMzSW5sVTJKSDdVSi1JWXhRSlZqbTdl?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3JyOEpjUnJGM2c1aUhmNlVSZWV5NDNBUG9jXy1QREtlNEJTcHJ3UTR5d1ZnSDZObV9yb0VwZlM4QmQ5MUl0TEw5cGJ3a2Q4bHBUdUp3VHowNkhtVk9nLUNGQ2FudGNrVkxDN2hPdWFVZnp2cEM4WVFMVFMwT1JrM2hYU252bEdEVTZaRzFCS0VyR1VnRUN6Ym9odTFlZklyUlBpZGdSaHBOdVBxWURDanp6M0YwbldEcmg00gHAAUFVX3lxTFBDRF8wbGhzTGczYzhHcHNDc0dsSlVRdEt3QmF1OFdvWEgyZm9NbExXWmJRa0xubjJjU1dtS0FaTTJpa01DbWs2THNhLWpLZlVhX0xrQ3dCSVQ0aUNOWEtZZDhRanV2Si1fZkN3MjlHS2Nfc0FLT09iYk80d1RTSUNSNjk2WUFnZ01EZ2dGYlJXdkF1dHlVMEd5ZUJDZENBdnE4ZXVPQUliTjBTM0lubFUySkg3VUotSVl4UUpWam03ZQ?oc=5",
           "source": "gnews_injury_en",
           "category": "withdrawal",
           "severity": 0.95,
@@ -38334,14 +38327,14 @@
         "p_retire_boost": 0.234,
         "category": "withdrawal",
         "headline": "Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ0RfMGxoc0xnM2M4R3BzQ3NHbEpVUXRLd0JhdThXb1hIMmZvTWxMV1piUWtMbm4yY1NXbUtBWk0yaWtNQ21rNkxzYS1qS2ZVYV9Ma0N3QklUNGlDTlhLWWQ4UWp1dkotX2ZDdzI5R0tjX3NBS09PYmJPNHdUU0lDUjY5NllBZ2dNRGdnRmJSV3ZBdXR5VTBHeWVCQ2RDQXZxOGV1T0FJYk4wUzNJbmxVMkpIN1VKLUlZeFFKVmptN2XSAcABQVVfeXFMUENEXzBsaHNMZzNjOEdwc0NzR2xKVVF0S3dCYXU4V29YSDJmb01sTFdaYlFrTG5uMmNTV21LQVpNMmlrTUNtazZMc2EtaktmVWFfTGtDd0JJVDRpQ05YS1lkOFFqdXZKLV9mQ3cyOUdLY19zQUtPT2JiTzR3VFNJQ1I2OTZZQWdnTURnZ0ZiUld2QXV0eVUwR3llQkNkQ0F2cThldU9BSWJOMFMzSW5sVTJKSDdVSi1JWXhRSlZqbTdl?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3JyOEpjUnJGM2c1aUhmNlVSZWV5NDNBUG9jXy1QREtlNEJTcHJ3UTR5d1ZnSDZObV9yb0VwZlM4QmQ5MUl0TEw5cGJ3a2Q4bHBUdUp3VHowNkhtVk9nLUNGQ2FudGNrVkxDN2hPdWFVZnp2cEM4WVFMVFMwT1JrM2hYU252bEdEVTZaRzFCS0VyR1VnRUN6Ym9odTFlZklyUlBpZGdSaHBOdVBxWURDanp6M0YwbldEcmg00gHAAUFVX3lxTFBDRF8wbGhzTGczYzhHcHNDc0dsSlVRdEt3QmF1OFdvWEgyZm9NbExXWmJRa0xubjJjU1dtS0FaTTJpa01DbWs2THNhLWpLZlVhX0xrQ3dCSVQ0aUNOWEtZZDhRanV2Si1fZkN3MjlHS2Nfc0FLT09iYk80d1RTSUNSNjk2WUFnZ01EZ2dGYlJXdkF1dHlVMEd5ZUJDZENBdnE4ZXVPQUliTjBTM0lubFUySkg3VUotSVl4UUpWam03ZQ?oc=5",
         "source": "gnews_injury_en",
         "severity": 0.95,
         "n_hits": 1,
         "hits": [
           {
             "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ0RfMGxoc0xnM2M4R3BzQ3NHbEpVUXRLd0JhdThXb1hIMmZvTWxMV1piUWtMbm4yY1NXbUtBWk0yaWtNQ21rNkxzYS1qS2ZVYV9Ma0N3QklUNGlDTlhLWWQ4UWp1dkotX2ZDdzI5R0tjX3NBS09PYmJPNHdUU0lDUjY5NllBZ2dNRGdnRmJSV3ZBdXR5VTBHeWVCQ2RDQXZxOGV1T0FJYk4wUzNJbmxVMkpIN1VKLUlZeFFKVmptN2XSAcABQVVfeXFMUENEXzBsaHNMZzNjOEdwc0NzR2xKVVF0S3dCYXU4V29YSDJmb01sTFdaYlFrTG5uMmNTV21LQVpNMmlrTUNtazZMc2EtaktmVWFfTGtDd0JJVDRpQ05YS1lkOFFqdXZKLV9mQ3cyOUdLY19zQUtPT2JiTzR3VFNJQ1I2OTZZQWdnTURnZ0ZiUld2QXV0eVUwR3llQkNkQ0F2cThldU9BSWJOMFMzSW5sVTJKSDdVSi1JWXhRSlZqbTdl?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3JyOEpjUnJGM2c1aUhmNlVSZWV5NDNBUG9jXy1QREtlNEJTcHJ3UTR5d1ZnSDZObV9yb0VwZlM4QmQ5MUl0TEw5cGJ3a2Q4bHBUdUp3VHowNkhtVk9nLUNGQ2FudGNrVkxDN2hPdWFVZnp2cEM4WVFMVFMwT1JrM2hYU252bEdEVTZaRzFCS0VyR1VnRUN6Ym9odTFlZklyUlBpZGdSaHBOdVBxWURDanp6M0YwbldEcmg00gHAAUFVX3lxTFBDRF8wbGhzTGczYzhHcHNDc0dsSlVRdEt3QmF1OFdvWEgyZm9NbExXWmJRa0xubjJjU1dtS0FaTTJpa01DbWs2THNhLWpLZlVhX0xrQ3dCSVQ0aUNOWEtZZDhRanV2Si1fZkN3MjlHS2Nfc0FLT09iYk80d1RTSUNSNjk2WUFnZ01EZ2dGYlJXdkF1dHlVMEd5ZUJDZENBdnE4ZXVPQUliTjBTM0lubFUySkg3VUotSVl4UUpWam03ZQ?oc=5",
             "source": "gnews_injury_en",
             "category": "withdrawal",
             "severity": 0.95,
@@ -61701,26 +61694,13 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": true,
+      "has_alert": false,
       "hard_block": false,
-      "p_retire_boost": 0.153,
-      "category": "retirement",
-      "headline": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
-      "source": "gnews_injury_en",
-      "severity": 0.85,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
-          "source": "gnews_injury_en",
-          "category": "retirement",
-          "severity": 0.85,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_alert": {
       "pick_side": "A",
@@ -61734,31 +61714,18 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": true,
+        "has_alert": false,
         "hard_block": false,
-        "p_retire_boost": 0.153,
-        "category": "retirement",
-        "headline": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
-        "source": "gnews_injury_en",
-        "severity": 0.85,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
-            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQk9mVC1YU3pWU2dDcnlnUUJGS0VkZXVFM21TdjlhMnBTakg0NW5qSHNLSXo1ajd6MTZnUjZpaTdxNG9xLUdRMl9PbjBabklqbGtHb05RY2hUU25mRG0zWEgyc1Z4OVJoOGQ3eUtMRUF4QXdTQWtCUlJFRVdseWRBSTEtSVhUVXl4OWlLNkNnYTdCY2hXV2hteUM4dnpPNTdKd3lKSW5nSlRSTUc3eTctbG5tVmxaLWIyNDhCdUpmZGR1R3ZiLS04dzFmQk1FVTg?oc=5",
-            "source": "gnews_injury_en",
-            "category": "retirement",
-            "severity": 0.85,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
-      "any_alert": true,
+      "any_alert": false,
       "hard_block_pick": false,
-      "headline": "\"I missed it\": Simona Halep returns to tennis court after retirement for special reunion with Paula Badosa - Tennisuptodate.com",
-      "category": "retirement"
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.45,
     "retirement_context": {
@@ -70553,14 +70520,23 @@
     "news_b": {
       "has_alert": true,
       "hard_block": false,
-      "p_retire_boost": 0.135,
-      "category": "injury",
-      "headline": "Stefano Vukov criticises tennis calendar, citing Sinner and Alcaraz injuries - \u61c2\u7403\u5e1d",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PZjdTWHZ2LU16eGYteTZMSUN6bDZTb251N0RzMWVJQnkwSFp4ekFfYWNkN1dpYXk3dVRWOEJHYzRVUXg5NHBxczRPYmpkOTg?oc=5",
+      "p_retire_boost": 0.153,
+      "category": "retirement",
+      "headline": "Peer/Toma Retire Injured in Val Gardena Doubles Semifinal; Brockmann Ousts De Stefano - \u61c2\u7403\u5e1d",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMXFTYnljWHdwbmlQTEJTMVR6Rko0cFdXWE9NZ1V2eU9fbU9DbUQ4MVhwMU1iVS1lSVozOVhWcWk0SmpKYzN3VFd4S3B0V2M?oc=5",
       "source": "gnews_injury_en",
-      "severity": 0.75,
-      "n_hits": 1,
+      "severity": 0.85,
+      "n_hits": 2,
       "hits": [
+        {
+          "title": "Peer/Toma Retire Injured in Val Gardena Doubles Semifinal; Brockmann Ousts De Stefano - \u61c2\u7403\u5e1d",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMXFTYnljWHdwbmlQTEJTMVR6Rko0cFdXWE9NZ1V2eU9fbU9DbUQ4MVhwMU1iVS1lSVozOVhWcWk0SmpKYzN3VFd4S3B0V2M?oc=5",
+          "source": "gnews_injury_en",
+          "category": "retirement",
+          "severity": 0.85,
+          "published": "",
+          "channel": "rss"
+        },
         {
           "title": "Stefano Vukov criticises tennis calendar, citing Sinner and Alcaraz injuries - \u61c2\u7403\u5e1d",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PZjdTWHZ2LU16eGYteTZMSUN6bDZTb251N0RzMWVJQnkwSFp4ekFfYWNkN1dpYXk3dVRWOEJHYzRVUXg5NHBxczRPYmpkOTg?oc=5",
@@ -70586,14 +70562,23 @@
       "opponent": {
         "has_alert": true,
         "hard_block": false,
-        "p_retire_boost": 0.135,
-        "category": "injury",
-        "headline": "Stefano Vukov criticises tennis calendar, citing Sinner and Alcaraz injuries - \u61c2\u7403\u5e1d",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PZjdTWHZ2LU16eGYteTZMSUN6bDZTb251N0RzMWVJQnkwSFp4ekFfYWNkN1dpYXk3dVRWOEJHYzRVUXg5NHBxczRPYmpkOTg?oc=5",
+        "p_retire_boost": 0.153,
+        "category": "retirement",
+        "headline": "Peer/Toma Retire Injured in Val Gardena Doubles Semifinal; Brockmann Ousts De Stefano - \u61c2\u7403\u5e1d",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMXFTYnljWHdwbmlQTEJTMVR6Rko0cFdXWE9NZ1V2eU9fbU9DbUQ4MVhwMU1iVS1lSVozOVhWcWk0SmpKYzN3VFd4S3B0V2M?oc=5",
         "source": "gnews_injury_en",
-        "severity": 0.75,
-        "n_hits": 1,
+        "severity": 0.85,
+        "n_hits": 2,
         "hits": [
+          {
+            "title": "Peer/Toma Retire Injured in Val Gardena Doubles Semifinal; Brockmann Ousts De Stefano - \u61c2\u7403\u5e1d",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMXFTYnljWHdwbmlQTEJTMVR6Rko0cFdXWE9NZ1V2eU9fbU9DbUQ4MVhwMU1iVS1lSVozOVhWcWk0SmpKYzN3VFd4S3B0V2M?oc=5",
+            "source": "gnews_injury_en",
+            "category": "retirement",
+            "severity": 0.85,
+            "published": "",
+            "channel": "rss"
+          },
           {
             "title": "Stefano Vukov criticises tennis calendar, citing Sinner and Alcaraz injuries - \u61c2\u7403\u5e1d",
             "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PZjdTWHZ2LU16eGYteTZMSUN6bDZTb251N0RzMWVJQnkwSFp4ekFfYWNkN1dpYXk3dVRWOEJHYzRVUXg5NHBxczRPYmpkOTg?oc=5",
@@ -70607,14 +70592,14 @@
       },
       "any_alert": true,
       "hard_block_pick": false,
-      "headline": "Stefano Vukov criticises tennis calendar, citing Sinner and Alcaraz injuries - \u61c2\u7403\u5e1d",
-      "category": "injury"
+      "headline": "Peer/Toma Retire Injured in Val Gardena Doubles Semifinal; Brockmann Ousts De Stefano - \u61c2\u7403\u5e1d",
+      "category": "retirement"
     },
-    "p_retire": 0.3622,
+    "p_retire": 0.4158,
     "retirement_context": {
-      "player_injury_risk": 0.36215,
-      "p_retire": 0.36215,
-      "news_boost": 0.04725
+      "player_injury_risk": 0.41575,
+      "p_retire": 0.41575,
+      "news_boost": 0.05354999999999999
     }
   },
   {
