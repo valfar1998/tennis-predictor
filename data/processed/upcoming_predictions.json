@@ -10399,23 +10399,14 @@
     "news_a": {
       "has_alert": true,
       "hard_block": false,
-      "p_retire_boost": 0.153,
-      "category": "retirement",
-      "headline": "22-year-old No. 11-ranked female tennis player defeats retired male player, showing youthful vigor: \"Alcaraz and Sinner, come out! I want to play you\" - \uc2a4\ud0c0\ub274\uc2a4",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ScTBaYlZhU2x3NGFnWWlZMTFqY3hrSmdxQjlRZHdRV1VJM2tNTWFmVVUwSUhTb3phUUk1NkpWWnBDeTlsVHJOSDdtWW53aFpxdl9MTXd6RUZsVHE2UUN2OXB5ODVZOHEzaFMyNnNnRGx3bmM0ckdKZDF3?oc=5",
+      "p_retire_boost": 0.135,
+      "category": "injury",
+      "headline": "Stan Wawrinka shares his theory on why young players are getting injured so often, \u2018What I see from the outside\u2026\u2019 - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWMyUlhuMUZxMF9OZDRFRFBKUlZpQmtmNGJhSXVZNnZsTHFFRWtneFVOYnBiRlZWcU12MDBTWDlrTGNneUhzUjI4UUtUWHhwYVl6aVhBc0ZYZmFXYW00U0xVdzdac0dHbUY3c1BURTVmQlhCTkNRYXdUcnBDRzFvVTVoSEZMbGdud3d6Z3gyYlQ?oc=5",
       "source": "gnews_injury_en",
-      "severity": 0.85,
-      "n_hits": 2,
+      "severity": 0.75,
+      "n_hits": 1,
       "hits": [
-        {
-          "title": "22-year-old No. 11-ranked female tennis player defeats retired male player, showing youthful vigor: \"Alcaraz and Sinner, come out! I want to play you\" - \uc2a4\ud0c0\ub274\uc2a4",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ScTBaYlZhU2x3NGFnWWlZMTFqY3hrSmdxQjlRZHdRV1VJM2tNTWFmVVUwSUhTb3phUUk1NkpWWnBDeTlsVHJOSDdtWW53aFpxdl9MTXd6RUZsVHE2UUN2OXB5ODVZOHEzaFMyNnNnRGx3bmM0ckdKZDF3?oc=5",
-          "source": "gnews_injury_en",
-          "category": "retirement",
-          "severity": 0.85,
-          "published": "",
-          "channel": "rss"
-        },
         {
           "title": "Stan Wawrinka shares his theory on why young players are getting injured so often, \u2018What I see from the outside\u2026\u2019 - Yahoo Sports",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWMyUlhuMUZxMF9OZDRFRFBKUlZpQmtmNGJhSXVZNnZsTHFFRWtneFVOYnBiRlZWcU12MDBTWDlrTGNneUhzUjI4UUtUWHhwYVl6aVhBc0ZYZmFXYW00U0xVdzdac0dHbUY3c1BURTVmQlhCTkNRYXdUcnBDRzFvVTVoSEZMbGdud3d6Z3gyYlQ?oc=5",
@@ -10441,23 +10432,14 @@
       "pick": {
         "has_alert": true,
         "hard_block": false,
-        "p_retire_boost": 0.153,
-        "category": "retirement",
-        "headline": "22-year-old No. 11-ranked female tennis player defeats retired male player, showing youthful vigor: \"Alcaraz and Sinner, come out! I want to play you\" - \uc2a4\ud0c0\ub274\uc2a4",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ScTBaYlZhU2x3NGFnWWlZMTFqY3hrSmdxQjlRZHdRV1VJM2tNTWFmVVUwSUhTb3phUUk1NkpWWnBDeTlsVHJOSDdtWW53aFpxdl9MTXd6RUZsVHE2UUN2OXB5ODVZOHEzaFMyNnNnRGx3bmM0ckdKZDF3?oc=5",
+        "p_retire_boost": 0.135,
+        "category": "injury",
+        "headline": "Stan Wawrinka shares his theory on why young players are getting injured so often, \u2018What I see from the outside\u2026\u2019 - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWMyUlhuMUZxMF9OZDRFRFBKUlZpQmtmNGJhSXVZNnZsTHFFRWtneFVOYnBiRlZWcU12MDBTWDlrTGNneUhzUjI4UUtUWHhwYVl6aVhBc0ZYZmFXYW00U0xVdzdac0dHbUY3c1BURTVmQlhCTkNRYXdUcnBDRzFvVTVoSEZMbGdud3d6Z3gyYlQ?oc=5",
         "source": "gnews_injury_en",
-        "severity": 0.85,
-        "n_hits": 2,
+        "severity": 0.75,
+        "n_hits": 1,
         "hits": [
-          {
-            "title": "22-year-old No. 11-ranked female tennis player defeats retired male player, showing youthful vigor: \"Alcaraz and Sinner, come out! I want to play you\" - \uc2a4\ud0c0\ub274\uc2a4",
-            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ScTBaYlZhU2x3NGFnWWlZMTFqY3hrSmdxQjlRZHdRV1VJM2tNTWFmVVUwSUhTb3phUUk1NkpWWnBDeTlsVHJOSDdtWW53aFpxdl9MTXd6RUZsVHE2UUN2OXB5ODVZOHEzaFMyNnNnRGx3bmM0ckdKZDF3?oc=5",
-            "source": "gnews_injury_en",
-            "category": "retirement",
-            "severity": 0.85,
-            "published": "",
-            "channel": "rss"
-          },
           {
             "title": "Stan Wawrinka shares his theory on why young players are getting injured so often, \u2018What I see from the outside\u2026\u2019 - Yahoo Sports",
             "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWMyUlhuMUZxMF9OZDRFRFBKUlZpQmtmNGJhSXVZNnZsTHFFRWtneFVOYnBiRlZWcU12MDBTWDlrTGNneUhzUjI4UUtUWHhwYVl6aVhBc0ZYZmFXYW00U0xVdzdac0dHbUY3c1BURTVmQlhCTkNRYXdUcnBDRzFvVTVoSEZMbGdud3d6Z3gyYlQ?oc=5",
@@ -10480,14 +10462,14 @@
       },
       "any_alert": true,
       "hard_block_pick": false,
-      "headline": "22-year-old No. 11-ranked female tennis player defeats retired male player, showing youthful vigor: \"Alcaraz and Sinner, come out! I want to play you\" - \uc2a4\ud0c0\ub274\uc2a4",
-      "category": "retirement"
+      "headline": "Stan Wawrinka shares his theory on why young players are getting injured so often, \u2018What I see from the outside\u2026\u2019 - Yahoo Sports",
+      "category": "injury"
     },
     "p_retire": 0.45,
     "retirement_context": {
       "player_injury_risk": 0.45,
       "p_retire": 0.45,
-      "news_boost": 0.153
+      "news_boost": 0.135
     },
     "shadow": false,
     "news_hard_block": true
@@ -38254,6 +38236,7 @@
       "action": "no_bet",
       "no_bet_reasons": [
         "EV +1.1% sotto soglia 4%",
+        "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
