@@ -10399,14 +10399,23 @@
     "news_a": {
       "has_alert": true,
       "hard_block": false,
-      "p_retire_boost": 0.135,
-      "category": "injury",
-      "headline": "Stan Wawrinka shares his theory on why young players are getting injured so often, \u2018What I see from the outside\u2026\u2019 - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWMyUlhuMUZxMF9OZDRFRFBKUlZpQmtmNGJhSXVZNnZsTHFFRWtneFVOYnBiRlZWcU12MDBTWDlrTGNneUhzUjI4UUtUWHhwYVl6aVhBc0ZYZmFXYW00U0xVdzdac0dHbUY3c1BURTVmQlhCTkNRYXdUcnBDRzFvVTVoSEZMbGdud3d6Z3gyYlQ?oc=5",
+      "p_retire_boost": 0.153,
+      "category": "retirement",
+      "headline": "Sorana Cirstea releases statement as she reverses retirement decision, \u2018see you a bit more\u2019 - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFVBY21hbVU5Y1lSSFRLU1d5NElwcDh0V185VXhuQnZSUENPZk1XVjNhaW95NWVqZW1aS0JSb0NweGMwZ2lZQUF6anVHRWRPaDNoRVdmMjdrVHVBaVQxZk9vdlptY0poU0ZvNTQ2RmlHSkZEMTB1SlFTRi1aUWFRUXBhMXhtSjVkc1k0VWVyZXlxNTRqakxhaA?oc=5",
       "source": "gnews_injury_en",
-      "severity": 0.75,
-      "n_hits": 1,
+      "severity": 0.85,
+      "n_hits": 2,
       "hits": [
+        {
+          "title": "Sorana Cirstea releases statement as she reverses retirement decision, \u2018see you a bit more\u2019 - Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFVBY21hbVU5Y1lSSFRLU1d5NElwcDh0V185VXhuQnZSUENPZk1XVjNhaW95NWVqZW1aS0JSb0NweGMwZ2lZQUF6anVHRWRPaDNoRVdmMjdrVHVBaVQxZk9vdlptY0poU0ZvNTQ2RmlHSkZEMTB1SlFTRi1aUWFRUXBhMXhtSjVkc1k0VWVyZXlxNTRqakxhaA?oc=5",
+          "source": "gnews_injury_en",
+          "category": "retirement",
+          "severity": 0.85,
+          "published": "",
+          "channel": "rss"
+        },
         {
           "title": "Stan Wawrinka shares his theory on why young players are getting injured so often, \u2018What I see from the outside\u2026\u2019 - Yahoo Sports",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWMyUlhuMUZxMF9OZDRFRFBKUlZpQmtmNGJhSXVZNnZsTHFFRWtneFVOYnBiRlZWcU12MDBTWDlrTGNneUhzUjI4UUtUWHhwYVl6aVhBc0ZYZmFXYW00U0xVdzdac0dHbUY3c1BURTVmQlhCTkNRYXdUcnBDRzFvVTVoSEZMbGdud3d6Z3gyYlQ?oc=5",
@@ -10432,14 +10441,23 @@
       "pick": {
         "has_alert": true,
         "hard_block": false,
-        "p_retire_boost": 0.135,
-        "category": "injury",
-        "headline": "Stan Wawrinka shares his theory on why young players are getting injured so often, \u2018What I see from the outside\u2026\u2019 - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWMyUlhuMUZxMF9OZDRFRFBKUlZpQmtmNGJhSXVZNnZsTHFFRWtneFVOYnBiRlZWcU12MDBTWDlrTGNneUhzUjI4UUtUWHhwYVl6aVhBc0ZYZmFXYW00U0xVdzdac0dHbUY3c1BURTVmQlhCTkNRYXdUcnBDRzFvVTVoSEZMbGdud3d6Z3gyYlQ?oc=5",
+        "p_retire_boost": 0.153,
+        "category": "retirement",
+        "headline": "Sorana Cirstea releases statement as she reverses retirement decision, \u2018see you a bit more\u2019 - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFVBY21hbVU5Y1lSSFRLU1d5NElwcDh0V185VXhuQnZSUENPZk1XVjNhaW95NWVqZW1aS0JSb0NweGMwZ2lZQUF6anVHRWRPaDNoRVdmMjdrVHVBaVQxZk9vdlptY0poU0ZvNTQ2RmlHSkZEMTB1SlFTRi1aUWFRUXBhMXhtSjVkc1k0VWVyZXlxNTRqakxhaA?oc=5",
         "source": "gnews_injury_en",
-        "severity": 0.75,
-        "n_hits": 1,
+        "severity": 0.85,
+        "n_hits": 2,
         "hits": [
+          {
+            "title": "Sorana Cirstea releases statement as she reverses retirement decision, \u2018see you a bit more\u2019 - Yahoo Sports",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFVBY21hbVU5Y1lSSFRLU1d5NElwcDh0V185VXhuQnZSUENPZk1XVjNhaW95NWVqZW1aS0JSb0NweGMwZ2lZQUF6anVHRWRPaDNoRVdmMjdrVHVBaVQxZk9vdlptY0poU0ZvNTQ2RmlHSkZEMTB1SlFTRi1aUWFRUXBhMXhtSjVkc1k0VWVyZXlxNTRqakxhaA?oc=5",
+            "source": "gnews_injury_en",
+            "category": "retirement",
+            "severity": 0.85,
+            "published": "",
+            "channel": "rss"
+          },
           {
             "title": "Stan Wawrinka shares his theory on why young players are getting injured so often, \u2018What I see from the outside\u2026\u2019 - Yahoo Sports",
             "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWMyUlhuMUZxMF9OZDRFRFBKUlZpQmtmNGJhSXVZNnZsTHFFRWtneFVOYnBiRlZWcU12MDBTWDlrTGNneUhzUjI4UUtUWHhwYVl6aVhBc0ZYZmFXYW00U0xVdzdac0dHbUY3c1BURTVmQlhCTkNRYXdUcnBDRzFvVTVoSEZMbGdud3d6Z3gyYlQ?oc=5",
@@ -10462,14 +10480,14 @@
       },
       "any_alert": true,
       "hard_block_pick": false,
-      "headline": "Stan Wawrinka shares his theory on why young players are getting injured so often, \u2018What I see from the outside\u2026\u2019 - Yahoo Sports",
-      "category": "injury"
+      "headline": "Sorana Cirstea releases statement as she reverses retirement decision, \u2018see you a bit more\u2019 - Yahoo Sports",
+      "category": "retirement"
     },
     "p_retire": 0.45,
     "retirement_context": {
       "player_injury_risk": 0.45,
       "p_retire": 0.45,
-      "news_boost": 0.135
+      "news_boost": 0.153
     },
     "shadow": false,
     "news_hard_block": true
@@ -38236,6 +38254,7 @@
       "action": "no_bet",
       "no_bet_reasons": [
         "EV +1.1% sotto soglia 4%",
+        "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
         "news: withdrawal \u2014 Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
