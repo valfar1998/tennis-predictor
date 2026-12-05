@@ -1,12 +1,13 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-05T12:47:58.473007+00:00",
-  "n_items": 55,
-  "n_raw": 130,
+  "fetched_at": "2026-12-05T22:41:09.817024+00:00",
+  "n_items": 34,
+  "n_raw": 90,
   "errors": [
     "espn_tennis: fetch failed",
     "atp_news: fetch failed",
     "wta_news: fetch failed",
+    "gnews_injury_it: fetch failed",
     "reddit: fetch failed"
   ],
   "items": [
@@ -21,76 +22,6 @@
       "severity": 0.95
     },
     {
-      "title": "Cirstea ci ripensa: niente ritiro, proseguirà nel 2027 - Il Tennis Italiano",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRWJ3Q3JaT0x5ekh4NWdfTS10RHRrM1VlM3g3OWZWekg3aExEWFM1SjEwczNvYXBqWEEtX293SmY5TlBOOWs2N3BZZXJNSlpqZ3FBa2VlcFVBOXI5S3F1a3g5S1ROQnotbmdaNmsta2RJT2lNUXItbmI0RjBORjdHNDBwMU5zVGpiX1lj?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.92
-    },
-    {
-      "title": "VIDEO. Retroscena Marquez: cosa ha detto al team Ducati prima del ritiro - Sky Sport",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelN2dkJLOXA5TmtrUERtbTdnSGdTa2ZTRVM2cGFIcmxYZ2pFSVVibUhCTHJJc19RSzJIekR0cmR3ME0zaTRKeXRIdVlLOE1qdWNsQ0Q4TUE4MnVrRGNKTW9kRFNJa1lIcVBqdDBha1lXSmtobFB4OG1jenlaRm92aEMzVEdVQnpRNm5GN3Rn?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.92
-    },
-    {
-      "title": "Nainggolan annuncia il ritiro: \"Posso ancora dire la mia, ma gli allenamenti...\" - Corriere dello Sport",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZjRGY3F3Rlo0WlJOaWJLZzRycTRBRTBJOW40T0d3Q3lOczRsYTdOck9SdkJnSVh1ZklFWTZjUHNya0EzZWNHdEZxMXM5NlVYMjBzcGRmdzlIRTZQb3pVbWVEWkZ2SV8wMm00NkViUGV6UXhsV050OU0xZEc3RHFtU3NROVpBSGVtTlJFSE92RzltMmYyUGdWc21YRzhJaVViZzRucmlYUTY3cVpLZ282OFhubVhMR3RQVDdUUmpTU2FHdmdWN28xU1JkbEtEdGQ3Uk5zMTdKLVZsWU5rd09WdU5hSTFTc3V4SEHSAewBQVVfeXFMTTMydGc2anJ4cll2MFM5a0VoMW9BVE50dC1nOWIyTVRxNFVNSFliYzdpYVR5Sm5uRENGd3lFMVI0Wjd3c0FPUkxiYnZMWVVKckVxcU5kZmtmTUlDWXlKZVU0R2xKTjdvM2ZYSmtPM3hNTVlFUVRadVRBSE40VmI0eFVtZ1hNLTEzcHd3ZlJmNGxYN1BLLVo0b2Q2LWh0eWhIU3F0eGtnSkZESXNUVkFIZE5sYmpLZ0tpWnNLeFRxUEppTkZweV95RUFITFA2RUN0bUFOcVFSbWxxOXdsWUtOWEg0MUcwcV9oeE05elM?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.92
-    },
-    {
-      "title": "La presunta gravidanza di Gemma Pinto dietro la decisione del ritiro di Marc Marquez, tutta colpa di un video virale - Virgilio",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaFZLMm5hdUZZMUdGV2Q1Y3lfc0dXZlBmWjBZRFRseUQ4ZGZyWTRQUHlZY3ZZTEdLcEJXOFI0Nk1kLUMxdkhsVHBoUFJtQkFOYkNyNnhwbDlVYTkycFByZ19Oc212cUY5S0dWV0QtZ243Y0lrU0hQVFlGNmhsUkRObGFBQlNtVlZJMTN0dGhpdWRnaE9Vek9SXzVPcw?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.92
-    },
-    {
-      "title": "Sorana Cirstea rinvia il ritiro e giocherà nel 2027. «Il tennis mi rende felice» - LiveTennis.it - Il portale italiano del tennis",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHBoblg2VUYxZFdBOGhveHJTY1BYaXJJVDJDeVA2TjMxSjdJYjlnZmFWUkV1TEpYOGtER3R5cldhNWNLRl93Qzg3RzZhdm1QLVlMRkw3bHN3X3hsMUFabF9MYXplaFJkNnNZUGJJTHFXNVF0WjBwVTFERjdrb3lkT1I2NTJqWDFhVEFkWVBlWFluTXNGRWd3WldFcDJndDhxNWNHOFVjSWltNklaYXkyM3lqdVNuY3M?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.92
-    },
-    {
-      "title": "Il business di Rafael Nadal dopo il ritiro: dall’Academy agli hotel, fino al vino - Sport e Finanza",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2J4ZUllek9DUlBFYW1zLXFnS2tjUzhDd2ZNRUlGOHlnbUpndUVMcmN3WDNjemt4aVU3WHFLbjcxcjd3YVNxNzhWNVV6U2szbGxRS3JYQ2tzVEdndFFvSS1KcTVuMlgzbnF2M2RkUm1HampxZldLYlAtcUEyXzJrejZyaHhMa21Q?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.92
-    },
-    {
-      "title": "Clamoroso, Cirstea ci ripensa e annulla il ritiro: “Ci vediamo in campo nel 2027” - Lottomatica.Sport",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWDFNY3drWUNKbEs3dlc3U3hfZ3FpdUl4ek55LVRzOXpsY2w2NS1meTdTQjQydXRrb2NneTgtUk9mb0QtRnJ3NTJpZ2EtRE9sbzU5aERhV1hFX3hhR2FYUU5Sdm9lR3h4SDZJenJHcVBFZGlHdm52YS1tVHVPWTdLTU45aVpiWlhWNTRxOGY5RXFSNlJwUWQxQTJOUkVWLTNVN0xNcExNSjJ4M0JQa293RktXdzBxTzk5ZlUxMQ?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.92
-    },
-    {
       "title": "Wawrinka retires in front of home crowd after defeat to Lehecka",
       "link": "https://www.bbc.co.uk/sport/tennis/videos/c6zxj9d4rzd8o?at_medium=RSS&at_campaign=rss",
       "summary": "",
@@ -101,7 +32,7 @@
       "severity": 0.85
     },
     {
-      "title": "Sorana Cîrstea reverses tennis retirement, playing on after a brilliant ‘final’ year - The New York Times",
+      "title": "Sorana Cîrstea reverses tennis retirement, playing on after a brilliant ‘final’ year - The Athletic - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLXVEb3FqQ2lneWpvVENJVzJfQ1lIMFB4MHk1NDQyT3hRbDdSZmcwdkZBdzZ0ZnIxdnRpelFxR0tTN05uV1BSWDdBQ1FrTFEtajJ6bmY4NFZwbjBHUFFYVmFDdkFGUHUwMTZ1ek9hVVVCSHp0eTBBTEN3b2tRZmNxQ0pBZ19sU0kwd0txNk9xMy1IeFIyVGRNNE1YNnR0dGpwUTQ4eGVFZkR3dThFUVRaZWNGVnM?oc=5",
       "summary": "",
       "published": "",
@@ -131,8 +62,18 @@
       "severity": 0.85
     },
     {
-      "title": "Sorana Cirstea Announces U-Turn On Tennis Retirement - www.ubitennis.net",
+      "title": "Sorana Cirstea Announces U-Turn On Tennis Retirement - ubitennis",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd1hlZjYzUkhoTmNkcFVPdUsyRi10aXRPVTUzejc5SUNTN1NkR1ZTY2Q5bVB3ZTJFa2xUbndLZkVQUDROaEs0MFpielVXcXhOQmRXVWJ6UFJWLWsxaUNhTDhOakVPeUVReTR6Qld3Z2ozRUxvMFMwNExZZUNBQ2FZbFJLYXVKbmM3RzE4LXJ0aWM?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "retirement",
+      "severity": 0.85
+    },
+    {
+      "title": "Sorana Cirstea releases statement as she reverses retirement decision, ‘see you a bit more’ - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFVBY21hbVU5Y1lSSFRLU1d5NElwcDh0V185VXhuQnZSUENPZk1XVjNhaW95NWVqZW1aS0JSb0NweGMwZ2lZQUF6anVHRWRPaDNoRVdmMjdrVHVBaVQxZk9vdlptY0poU0ZvNTQ2RmlHSkZEMTB1SlFTRi1aUWFRUXBhMXhtSjVkc1k0VWVyZXlxNTRqakxhaA?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -151,8 +92,8 @@
       "severity": 0.85
     },
     {
-      "title": "Sorana Cirstea releases statement as she reverses retirement decision, ‘see you a bit more’ - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFVBY21hbVU5Y1lSSFRLU1d5NElwcDh0V185VXhuQnZSUENPZk1XVjNhaW95NWVqZW1aS0JSb0NweGMwZ2lZQUF6anVHRWRPaDNoRVdmMjdrVHVBaVQxZk9vdlptY0poU0ZvNTQ2RmlHSkZEMTB1SlFTRi1aUWFRUXBhMXhtSjVkc1k0VWVyZXlxNTRqakxhaA?oc=5",
+      "title": "Sorana Cirstea reverses retirement call, will keep playing in 2027 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jRmRWTF9WUDhXUDNhX1BnSGFxam52WTJkc0VxcTBZRDRVcDRaZ1d6RV9CVmdtSkk5R0NBWFRZV0xiMWhCd1VjcFpWU1NQaEE?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -231,18 +172,8 @@
       "severity": 0.75
     },
     {
-      "title": "Jannik Sinner defended after criticism over his injury recovery, ‘spouting nonsense’ - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2c1enZCd2tDeGFjbnVDbUZ6ZEt3cThNRWFRTW5fRjQwYVJBdFVGblphckd0YUZQSlJZbGxybjhLdFFqdjNFNDVELUxJeXh0al94cHdiRDhrSGZoNGtmT09sMDh4ZVFUR0l6LWgxREd0MjBkd0tEU3E0c2p4UHR3WDZGREJOcmxuck5SdWdPM0l2cXVJbVBmRA?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Isner: Sinner injury could keep him out nearly a year, 4-6 month recovery - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOWFJ3VzJ0dVlDOTNoaUtSemVfNXpreXZDRl9XYVBmd2RjektqOW9hTUdRUHI1NGVnVkhCVThUdmFCUkllUFFWY2VGcXNoLXc?oc=5",
+      "title": "Wawrinka warns over 'crazy' tennis injuries as Jannik Sinner's return stays unclear - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JbExKUFA2MTZic0R4WGlnMlBkem8wcF85eHVXRnE4aGVHYy1BeUdfaVZkcU9fRl9ZNXZFV3pBMGJEU1Nma3dVc015NS1jYlk?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -261,8 +192,38 @@
       "severity": 0.75
     },
     {
-      "title": "Wawrinka warns over 'crazy' tennis injuries as Jannik Sinner's return stays unclear - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JbExKUFA2MTZic0R4WGlnMlBkem8wcF85eHVXRnE4aGVHYy1BeUdfaVZkcU9fRl9ZNXZFV3pBMGJEU1Nma3dVc015NS1jYlk?oc=5",
+      "title": "Stan Wawrinka Blames Busy Tennis Calendar for Rising Player Injuries - Sportscape Magazine",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcVJ0MUNpUi1wUWIzSnNGckpDci1yeGpBa3hIcTZfNkt6ZEQyNm9jUjNTYzhtY1VfMVluM2RJdUNrbUxkS2JXTzAwYjJOem4wM2V1Z2xyTXFPV3dIYnBMTlR6dnNPb0dVa0NMZHc4WFVKbmlaNHNwVXVTNnJwYjd3LTljSGE1VVZrbFVjYXEwWGRFeGRpMGUtbUZVUHQtV0pHSlVWUUJCNA?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "Jannik Sinner defended after criticism over his injury recovery, ‘spouting nonsense’ - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2c1enZCd2tDeGFjbnVDbUZ6ZEt3cThNRWFRTW5fRjQwYVJBdFVGblphckd0YUZQSlJZbGxybjhLdFFqdjNFNDVELUxJeXh0al94cHdiRDhrSGZoNGtmT09sMDh4ZVFUR0l6LWgxREd0MjBkd0tEU3E0c2p4UHR3WDZGREJOcmxuck5SdWdPM0l2cXVJbVBmRA?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "Sinner injury: surgeon Durham Weeks estimates four to six months out after surgery - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDbEZwbmU2X0NkT3dMbjNzWHNJdndLSXhtb1NxdHhMN1pNZVgycXR0bzYzdGtBTXEtNWo3YkExbEtuNGVlNV9UX3ZrbnpQNlU?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "Isner: Sinner injury could keep him out nearly a year, 4-6 month recovery - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOWFJ3VzJ0dVlDOTNoaUtSemVfNXpreXZDRl9XYVBmd2RjektqOW9hTUdRUHI1NGVnVkhCVThUdmFCUkllUFFWY2VGcXNoLXc?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -281,8 +242,8 @@
       "severity": 0.75
     },
     {
-      "title": "Sinner injury: surgeon Durham Weeks estimates four to six months out after surgery - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDbEZwbmU2X0NkT3dMbjNzWHNJdndLSXhtb1NxdHhMN1pNZVgycXR0bzYzdGtBTXEtNWo3YkExbEtuNGVlNV9UX3ZrbnpQNlU?oc=5",
+      "title": "Jannik Sinner out with knee injury, laughs through Lavazza coffee ad shoot - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tazluRF81S1ZNTHktRjlvN25OcHIxX05Mdkk1YUtfUFFiR1VzbnJGV3JvNzNyU004eDlTYlBIaGdoWUkzUExwZkNidVRzTVU?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -323,16 +284,6 @@
     {
       "title": "Jannik Sinner knee injury may need four to six months, surgeon Duram Weeks says - 懂球帝",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3QWlWMy1famQ5Q2dUa0taaUc1YmxURXJvOHZYUXBCam40LVNGSzRDT1ZQQzlPVmNWNzVNaFFFMG1pMmdTbTdieWEyemx5ZVE?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Stefano Vukov criticises tennis calendar, citing Sinner and Alcaraz injuries - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PZjdTWHZ2LU16eGYteTZMSUN6bDZTb251N0RzMWVJQnkwSFp4ekFfYWNkN1dpYXk3dVRWOEJHYzRVUXg5NHBxczRPYmpkOTg?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -386,166 +337,6 @@
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Paura per Jodar nella finale di Davis contro l’Italia: infortunio alla caviglia e lacrime agli occhi - la Repubblica",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdGxUNzAxNTFKWVIzTnFzUGdmZlhJVmw1bjNVQWNOMHZYSDVFTVJHSG12MXdoRkpSbG1oX2JxQzJnR0hCU19UcGpNcGFtLVJSWXFJLTNycGRBUnRyRnV1SWZ3Q2t5QlJ2VVF3cWxXWndjUmZSbGptd2hJdlRtMmdKOFFqakQ1UlVBZEx1azJxQnQ5eHBSZ0tadGd6WUVEeU1RZDNGQnB3?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "«Sinner starà fuori un anno». La diagnosi dell'ex tennista sull'infortunio di Jannik - Il Messaggero",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPamk2ekh3YjhpbkJxT0lWQzFVbXNfSFlTdzRDa1ZVbzNLQmhNd2hnNU0tdU5UaWV0ZzZmZUl1UERiWTBuMzNUMmlWbFBlXzM3aGZWT1N2c2VDUGp1Q3cxQnZHTTI4eExLeTktZWNVd1daVDRDd0tlSFRHNUtSTUpiTlhwUmdUeDhIMkpncWFDNkFzX3JHcGNXZ2ZUblR5d2YzMjNuczZSRmRsc2dWLTJ6bEgyTUNHUjDSAbMBQVVfeXFMT0o4aXEwbTBobmpDYmQxV2JneFRiRk53Z3E0cDBsVGcxOE94akR1YU9uZm5FZzg0NkllcUNBZzFSdHdqR0lxUDZQVWNRMjhzdzNuOGlJclJuQU9IVVBRdGRWcFhjRjZxSmdYU0ZHR0VWZ25pNnRRTXBEVTFHYldQMEg4TkRxSERqaHYydmxmNHRwSDVHdHJYS2JYdUttX0lFNUl0aGFQM3BUblUwMXF3MVJkVE0?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "“Stanno imparando nel modo sbagliato”, l’allarme di Wawrinka dopo l’infortunio di Sinner: si allungano i tempi di recupero - Virgilio",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOUstekpWeVdyX0ZLQS16YUVXcWhyOG1sRlVlOTNPREh2Q21vQmRNN3JuTlloazR0cHowREdwT01HdXJpd0dGckpncHQ1alNfRUVtcmlkUDA4NFVDdTdwOE1wbEJzWkJFTzlnNENNQkpNdU5WVnBEQXkyMjlhWUV0TGd0VGZ1eW5wMm1sVnlaSkNySFk3dUHSAZwBQVVfeXFMTTRiZ2dkYVdObEYtaTh3NFcydEY2anAwV18xd2ttT05OYzQ3YVJISjh6VkFCOEhWZzNVT0hzc0VwNV95a0xDbHF0azBOU0trWlZUOXlzVzd5eVc2Y1ZDYU9Ja0o5QUVHd2NmM0gzMy15d20wZWhiYlFqVjF2Tlg0SkNrWjJwcExxT1hpRTlJaHI4Nzh1Ym43NmxCbWJO?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Roma, infortunio Wesley: le news sulle condizioni e le partite a rischio - Sky Sport",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4YzFYT0M0bEZDZ3d5eG1ZNTFwZzBreF9LbUs4Ui1PeVFGdy1KNXNvSEhMRjcxUXVDaE9JTVRTNkhoZGtLbnI0VDhPMEZ4Y1p5dzNvSmtUeDdMRVVsYmR0ZjFCT1FEMEZhcW9Cb3dGTkpmNXVVOWwxa0NjUGt6SEk?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Wesley, infortunio in Bologna-Roma: le prime news - Sky Sport",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLWtBb01sQW9XY0FWZDlwRzJmOE9UMEtqcC11alhwQ2c2V1Y2TEZRNExWdk9qYU9ySmk4WnJJZ3JyQmVQZGczeXMxclJLSElLZXRSSG94LWVwT1pOVUd3RkNTcjR5WU9Gekp2bjQ1UDFTUy1USklQdU5HWEpSM2duWlhTRnZfRjJpV1E?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Infortunio Yamal (Barcellona), salta il City: le condizioni e quando può rientrare - Sky Sport",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcGd5bURLSkhTaVJ1R3A0STVocEpmTkw3MjdQYzlFbGpxRFVHalZ6dG9EUE9rVXVzSFVGYW9PNkVzUFpwRVNfUnU1clpWXy1mMURIb0ljdU84cVdPenFXc0l5azVXdXJUTkEwOWVNaWxjVmd0b0xwQVotYklzNGNkOEJfQTFncGM1Sm5ZQ2VqUWY?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Milan, Modric torna ad allenarsi in gruppo dopo l'infortunio: ci sarà col Parma - Sky Sport",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTGJORzYxV1c5QkR6YmNITU1RcmlYN0ZUVVF0VUFnS1ZteWlBVDh2a3M2MmIyU1BxVFNRRnZ0bWVtUGMyR25PejJ6MlE1T1hEMlhxMWhFOThsT2xhbGpjbUZXOEFKUVh3T1M0UVpmU2NNUjBaZ1QxTF9KY3o5Z3lMbg?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Gasp: \"Infortunio Wesley? La cosa più negativa della serata\" - Sky Sport",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeDFyVEViTmx3VjNHSzZCeV9MclZEalFRM2JSa2p6cUc2SVhadWR2STNteDAwVDdBQml6WHo1Z0JxN2hJT2R2eDc3T0ZDbHFVaGwtM292NVRubUxQTWdfRVpGU0lQcWwxdjJpUk1KRzkxTDg2ZEpvamlDUWlJc3AzbzNCVHNMNUppOWZSQUdVR3lZcXR4VXNKWUpiLW1ybTM2eWc?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Malen, infortunio? L'attaccante della Roma costretto a uscire ma non preoccupa: le news - Sky Sport",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTGI4aDRTZWVCcm5fUmEya0laOHI4REd0RTlmSnkyOWhldGtOTFJtcGY5akxxTXRrYXY1cDJBQVRna3VjdG1mbmlTWjctTzVjYjE0R2ZxNF9OTEM0RWk1LWhLZ3Z5eHIycWFYTlBCcmluZlBmTXJfcG04ZXlOQnc5ZXRGSG1pcXFmRkFMVHNn?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Juve, arriva un nuovo infortunio per Spalletti: Cabal dovrà operarsi - Corriere dello Sport",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc001LXZaUE9kd1J3RUpvYmprdkFLR3BpdVdNeWVCOTdEVHRoQWxJdm9LRVNOaHlrdk9FQ2pMdGRjTE1xZHlOcVdpMjBHTW5kYjdGUEpNeFZ5bFdyWFVXUXRXMUxPZDJlOVRsNWJfUGd0OGtnSnBzVzVoV0VrT1pfTDhuWGJTUGNBY19nTzlONHRFOFFoSEhVVE1YQ3o3T1J2alRMbU1nM21NS3RMN3dBa1VtTk1LZlZQMW5iaFR5WnJBVUI4dlZ4QkpBa1VERFdYV0Rlbk9xenRWRGxKT0HSAeABQVVfeXFMUDNmd1JSekVadEcta1daWnlzWV9rTWFfSjJUbDRqMENkd0IxcnN6VGRTUE5saVdSNWpSd0VKcHJRN3YzVEExcC1YbnhHRjFYc1laTmJGbk9TbWtOUnhXZDgwZjB2bHA0UkxaYjNfcVhaT01lc2RXV3B1ZDhnV1JjdE5TZ2p1em1USGQxV0tjMkFrZExYbE83d01CQUJIeG9iMUM0Ynp6d3JXSkxSWE5xSHh4MkdIN3JSUEwwdnFQNTRIZjE0N2xiNTNTdWtyUWc0QzBud2lneW1CZFZXZkxZeGg?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Infortunio muscolare per Wesley, Roma in emergenza sulle fasce per Champions e derby: come stanno le cose - Corriere dello Sport",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQSmNaUDNjWF8xaHNZcDBrY2RfQUI5MHlHTHVwSUdZdjlGT0pKSGZHRkNOckY5SHlSdG1JbVR2cDh6M2cwWkFGR0dub2IwUGo0ZTZWN005Uk5xMEtXUFdJcGJPOTJLTkNaU2doZDBxZDU5SnpIOXVYS19xTzhLeXFZWUNVLVlmZGZSTEJ6NkY4eTNhd3E2c2N6QlJCTmNZdEpLdlZsMVI3S0NCeEpWOU1IT0wyNmdyMk82aEo5Z2JrTmxGczdwMGQ0dDMxUmFXZ2dDR2RfN3ZpTjhmWldaZl81MzNPaFhYeHFsdlJfckNkaGVtX1VRWkxRS1ZZelM4cHBjVWVyVElJaHJFNVU5THdzX9IBkwJBVV95cUxPa2ZhRTdPaHRUVXJfbUp5UjNfV2w3ajFhaWNIQ2d4UXJnVjVmeHlaenNfV0g5clFhak42Zld3US1xbWpmdmowRG1RRjhTLWZoRTR0eGR3VnM1ZmNxRjI4TlpFUkVpWU52VlhrM1Zfay1rZW1oRENNbko0bXl4YzFXLTNFZWdDRDlsR1A0N3NESkNPNE44dHotUHdOSGdMWWN4RnhpSDk1UU5ZeHlLZEJRbjJ2amxqZlVDSzN5V2szbURLYmt3WlQ1WEVBUE9saWdzaXVNNUJtekZVRUNSS01WR25nMHpRTmhSV2xES29PVVV4MkVSQU44Ty1FRjZfVnNPeGFUV1IzT3g3TU9qVzVxcVhzWQ?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Isner si aggiunge alla lista dei nuovi medici: “Sinner starà fuori un anno. Infortunio molto serio” - OA Sport",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd3BXMjJBazZIVVNtS25EeUFHWXl2YkpUOUpEYzdQU05MbzY1NWowd0VycWVmSjJMeUliRUJWNkE0UlY2c0ZlWlhyTVZEV3AtUGlZQlN4dkZGdnpRaUJxN0FpeWdtZERfUHR5LVBpRmhhaEt0Yk5zMk1zVEFqWnBRZGUtRUgyMHJEQjFPakN2SzJKNEdjNWh0dHVxalRfY1NTaGNzd3NjNlZ1eVBUSnYzOW1xemJ6Y2ZVN1p1V1pUTnRlT1JqY01RTl85VdIBywFBVV95cUxOd3BXMjJBazZIVVNtS25EeUFHWXl2YkpUOUpEYzdQU05MbzY1NWowd0VycWVmSjJMeUliRUJWNkE0UlY2c0ZlWlhyTVZEV3AtUGlZQlN4dkZGdnpRaUJxN0FpeWdtZERfUHR5LVBpRmhhaEt0Yk5zMk1zVEFqWnBRZGUtRUgyMHJEQjFPakN2SzJKNEdjNWh0dHVxalRfY1NTaGNzd3NjNlZ1eVBUSnYzOW1xemJ6Y2ZVN1p1V1pUTnRlT1JqY01RTl85VQ?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Zverev vuole sfruttare l’infortunio di Sinner, la mossa per il 2027. L’annuncio a sorpresa di Jannik e l’invito argentino - Virgilio",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlQzRGxmR2ZiNUc5enhra2QzT0R2SGVFN21YeXM4M1U0aGptWDFadlZvWVhZVVJKeklZLXpjamJoNFpsZFpSVENSV0U1MUFoTmtKY3dIeXhuUTJibFBfa3ZSZE1SQW1rQnNRaWVTQ0F6bUgyMFBVMWNqOEdRTjJCc3BsUXpuTkx6VGFHT3FkcS1xQlXSAZoBQVVfeXFMTWthdlkwR3Y2QU9WVlRBaGhLWDh0SmlHVW9EaGVWbWVnUXNIZ1NLWl9Gb2k2TXNiODZBSXRDSFdvTndZc1c1YnhEdldCWlZSVFJ3aEJHemJnTVRja05Gc3FGdWE3bEo2VEhqV0c1VFJ6VU9pV2FTQU5aZUlFSndkaWZOeDNkUVJQZXhZMGNwMVU4YkRjRFB4VjA4dw?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Sci alpino, grave infortunio per Victoria Klotz. Si fa male anche Francesca Carolli - OA Sport",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOE90a0xhM2x0VXZjVl9pX0k0ZEZhWEZHM19CM2hkbWZzWGhiUF9RSjR6ZmZyd3ZTMldLOHFCVFI0Z0Y4T01pRVAwMmZIcWtfUUNlSHNnOXFycXQyQ1Bac09PYlhWOHF3U0FMbHNNVXE2Ym83cFY0d3RmSzVuVl9zdEF2bFlZOThTcUU4R2hFMG1rRFVVSlNUNzV5Y2xUU2lVWG9nRE1pSGo1aHJ4ZFlSSEM4NNIBuAFBVV95cUxPTG9VWU9fUGVhek1TbFFNdVptalN4NGI3b1QtdEJMRHh6R25ZNzNfUVBiTjdQdHFEaDQ5WkxnODkyUEh3SXNUZ1ZWN3E2X0pHNTBxMHp5R0ZoYWlTYWNRU1JwNk5LTHFOX1M4UlFNRE5VcGp1OTNsc0VwQ0FCNXh5NzNudk9udnRIRF9wVzZ5d01Db3hyekNLVTNSaWRFS2ZSWlM5Z0N6MVBDaHpqa05ZTWxCemVPSFdN?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "L’Andrea Costa fa tris, superata anche la Sangiorgese. Ma c’è timore per l’infortunio a Preti - Il Nuovo Diario Messaggero",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkdUNE9CTl9BMTRiQ1BqeWdTaHpkckNCVmh6NnFla1hlc3NwZVh5SlphYU5vVTZLR2tOSkJaM3phWmNDc1lsbzJfUDIzVFlrUjZWS3B1WHVPOXVMM2d3VmhhRGt6bnd1ZWt2Q3dMaldodWZ5VW1IWU12Q1lGRWtVWjlpMTZlTkhzRFJiTF9TWjNJZXd1N0lfdTBXRTNRNVpSaXVnRE9EeDF2YS1kTXQtZ19CbURianJKQmVtZ0w0MHB4d0FxTXgxT1V3?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Un'icona del tennis italiano parla dell'infortunio di Sinner: \"È assurdo affrettarsi\" - Punto de Break",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTA1Nl9hUTYtVEVaeWVxaWZkbEY2dXRhOE5sbjBVMWs5THZid3RaNDR2X1YybE16akxoVmE3N2JVMEpBNXhDZHdpampYTXlWZzhaTlY5QjB3YzNCOEUtaW5yVUY2Z0duYnVPVzRReUpQSzlCclBSQTdPQ0NTalVPSjIyX3kwTTZWT1pMWXBhNDBOZkJmbk5fWWJWdmNCSFAzN3I0dmlaR1IxWXl0R2liNnVVVWxodTRE?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
       "channel": "rss",
       "category": "injury",
       "severity": 0.75
