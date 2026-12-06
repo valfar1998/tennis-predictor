@@ -38296,50 +38296,24 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": true,
-      "hard_block": true,
-      "p_retire_boost": 0.234,
-      "category": "withdrawal",
-      "headline": "Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3JyOEpjUnJGM2c1aUhmNlVSZWV5NDNBUG9jXy1QREtlNEJTcHJ3UTR5d1ZnSDZObV9yb0VwZlM4QmQ5MUl0TEw5cGJ3a2Q4bHBUdUp3VHowNkhtVk9nLUNGQ2FudGNrVkxDN2hPdWFVZnp2cEM4WVFMVFMwT1JrM2hYU252bEdEVTZaRzFCS0VyR1VnRUN6Ym9odTFlZklyUlBpZGdSaHBOdVBxWURDanp6M0YwbldEcmg00gHAAUFVX3lxTFBDRF8wbGhzTGczYzhHcHNDc0dsSlVRdEt3QmF1OFdvWEgyZm9NbExXWmJRa0xubjJjU1dtS0FaTTJpa01DbWs2THNhLWpLZlVhX0xrQ3dCSVQ0aUNOWEtZZDhRanV2Si1fZkN3MjlHS2Nfc0FLT09iYk80d1RTSUNSNjk2WUFnZ01EZ2dGYlJXdkF1dHlVMEd5ZUJDZENBdnE4ZXVPQUliTjBTM0lubFUySkg3VUotSVl4UUpWam03ZQ?oc=5",
-      "source": "gnews_injury_en",
-      "severity": 0.95,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3JyOEpjUnJGM2c1aUhmNlVSZWV5NDNBUG9jXy1QREtlNEJTcHJ3UTR5d1ZnSDZObV9yb0VwZlM4QmQ5MUl0TEw5cGJ3a2Q4bHBUdUp3VHowNkhtVk9nLUNGQ2FudGNrVkxDN2hPdWFVZnp2cEM4WVFMVFMwT1JrM2hYU252bEdEVTZaRzFCS0VyR1VnRUN6Ym9odTFlZklyUlBpZGdSaHBOdVBxWURDanp6M0YwbldEcmg00gHAAUFVX3lxTFBDRF8wbGhzTGczYzhHcHNDc0dsSlVRdEt3QmF1OFdvWEgyZm9NbExXWmJRa0xubjJjU1dtS0FaTTJpa01DbWs2THNhLWpLZlVhX0xrQ3dCSVQ0aUNOWEtZZDhRanV2Si1fZkN3MjlHS2Nfc0FLT09iYk80d1RTSUNSNjk2WUFnZ01EZ2dGYlJXdkF1dHlVMEd5ZUJDZENBdnE4ZXVPQUliTjBTM0lubFUySkg3VUotSVl4UUpWam03ZQ?oc=5",
-          "source": "gnews_injury_en",
-          "category": "withdrawal",
-          "severity": 0.95,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "has_alert": false,
+      "hard_block": false,
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_alert": {
       "pick_side": "B",
       "pick": {
-        "has_alert": true,
-        "hard_block": true,
-        "p_retire_boost": 0.234,
-        "category": "withdrawal",
-        "headline": "Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3JyOEpjUnJGM2c1aUhmNlVSZWV5NDNBUG9jXy1QREtlNEJTcHJ3UTR5d1ZnSDZObV9yb0VwZlM4QmQ5MUl0TEw5cGJ3a2Q4bHBUdUp3VHowNkhtVk9nLUNGQ2FudGNrVkxDN2hPdWFVZnp2cEM4WVFMVFMwT1JrM2hYU252bEdEVTZaRzFCS0VyR1VnRUN6Ym9odTFlZklyUlBpZGdSaHBOdVBxWURDanp6M0YwbldEcmg00gHAAUFVX3lxTFBDRF8wbGhzTGczYzhHcHNDc0dsSlVRdEt3QmF1OFdvWEgyZm9NbExXWmJRa0xubjJjU1dtS0FaTTJpa01DbWs2THNhLWpLZlVhX0xrQ3dCSVQ0aUNOWEtZZDhRanV2Si1fZkN3MjlHS2Nfc0FLT09iYk80d1RTSUNSNjk2WUFnZ01EZ2dGYlJXdkF1dHlVMEd5ZUJDZENBdnE4ZXVPQUliTjBTM0lubFUySkg3VUotSVl4UUpWam03ZQ?oc=5",
-        "source": "gnews_injury_en",
-        "severity": 0.95,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3JyOEpjUnJGM2c1aUhmNlVSZWV5NDNBUG9jXy1QREtlNEJTcHJ3UTR5d1ZnSDZObV9yb0VwZlM4QmQ5MUl0TEw5cGJ3a2Q4bHBUdUp3VHowNkhtVk9nLUNGQ2FudGNrVkxDN2hPdWFVZnp2cEM4WVFMVFMwT1JrM2hYU252bEdEVTZaRzFCS0VyR1VnRUN6Ym9odTFlZklyUlBpZGdSaHBOdVBxWURDanp6M0YwbldEcmg00gHAAUFVX3lxTFBDRF8wbGhzTGczYzhHcHNDc0dsSlVRdEt3QmF1OFdvWEgyZm9NbExXWmJRa0xubjJjU1dtS0FaTTJpa01DbWs2THNhLWpLZlVhX0xrQ3dCSVQ0aUNOWEtZZDhRanV2Si1fZkN3MjlHS2Nfc0FLT09iYk80d1RTSUNSNjk2WUFnZ01EZ2dGYlJXdkF1dHlVMEd5ZUJDZENBdnE4ZXVPQUliTjBTM0lubFUySkg3VUotSVl4UUpWam03ZQ?oc=5",
-            "source": "gnews_injury_en",
-            "category": "withdrawal",
-            "severity": 0.95,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "has_alert": false,
+        "hard_block": false,
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
       "opponent": {
         "has_alert": false,
@@ -38350,10 +38324,10 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": true,
-      "hard_block_pick": true,
-      "headline": "Iranian tennis player Yazdani withdraws from match against Israeli opponent - Al Jazeera",
-      "category": "withdrawal"
+      "any_alert": false,
+      "hard_block_pick": false,
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.45,
     "retirement_context": {
