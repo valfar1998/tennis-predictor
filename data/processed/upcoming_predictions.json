@@ -45554,15 +45554,16 @@
       "no_bet_reasons": [
         "EV -3.9% sotto soglia 4%",
         "modello incerto: uno o entrambi i giocatori non identificati nel database",
-        "modello ~50/50 su ITF: copertura dati insufficiente"
+        "modello ~50/50 su ITF: copertura dati insufficiente",
+        "news: withdrawal \u2014 Jo\u00e3o Fonseca withdraws from Carlos Alcaraz exhibition with knee injury, say Soares and Demoliner - \u61c2\u7403\u5e1d"
       ],
       "review_reasons": []
     },
     "action": "no_bet",
     "recommended": null,
     "playability": 30.3,
-    "playability_band": "lean",
-    "playability_label": "Lean",
+    "playability_band": "no_bet",
+    "playability_label": "No bet",
     "playability_parts": {
       "value": 0.166,
       "model_agreement": 0.76,
@@ -45584,13 +45585,26 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": false,
-      "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "has_alert": true,
+      "hard_block": true,
+      "p_retire_boost": 0.234,
+      "category": "withdrawal",
+      "headline": "Jo\u00e3o Fonseca withdraws from Carlos Alcaraz exhibition with knee injury, say Soares and Demoliner - \u61c2\u7403\u5e1d",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hejR6eHllOEJaaUVCbUNqOTA2Q0F4d0pnZGZQQ3RRTVRsdkhwOWZVMXdsbmJmbWdubTNWZmJZYnF3cHdUMUtTX0tfMDltdW8?oc=5",
+      "source": "gnews_injury_en",
+      "severity": 0.95,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "Jo\u00e3o Fonseca withdraws from Carlos Alcaraz exhibition with knee injury, say Soares and Demoliner - \u61c2\u7403\u5e1d",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hejR6eHllOEJaaUVCbUNqOTA2Q0F4d0pnZGZQQ3RRTVRsdkhwOWZVMXdsbmJmbWdubTNWZmJZYnF3cHdUMUtTX0tfMDltdW8?oc=5",
+          "source": "gnews_injury_en",
+          "category": "withdrawal",
+          "severity": 0.95,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_b": {
       "has_alert": false,
@@ -45604,13 +45618,26 @@
     "news_alert": {
       "pick_side": "A",
       "pick": {
-        "has_alert": false,
-        "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "has_alert": true,
+        "hard_block": true,
+        "p_retire_boost": 0.234,
+        "category": "withdrawal",
+        "headline": "Jo\u00e3o Fonseca withdraws from Carlos Alcaraz exhibition with knee injury, say Soares and Demoliner - \u61c2\u7403\u5e1d",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hejR6eHllOEJaaUVCbUNqOTA2Q0F4d0pnZGZQQ3RRTVRsdkhwOWZVMXdsbmJmbWdubTNWZmJZYnF3cHdUMUtTX0tfMDltdW8?oc=5",
+        "source": "gnews_injury_en",
+        "severity": 0.95,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "Jo\u00e3o Fonseca withdraws from Carlos Alcaraz exhibition with knee injury, say Soares and Demoliner - \u61c2\u7403\u5e1d",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hejR6eHllOEJaaUVCbUNqOTA2Q0F4d0pnZGZQQ3RRTVRsdkhwOWZVMXdsbmJmbWdubTNWZmJZYnF3cHdUMUtTX0tfMDltdW8?oc=5",
+            "source": "gnews_injury_en",
+            "category": "withdrawal",
+            "severity": 0.95,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
       "opponent": {
         "has_alert": false,
@@ -45621,11 +45648,19 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": false,
-      "hard_block_pick": false,
-      "headline": null,
-      "category": null
-    }
+      "any_alert": true,
+      "hard_block_pick": true,
+      "headline": "Jo\u00e3o Fonseca withdraws from Carlos Alcaraz exhibition with knee injury, say Soares and Demoliner - \u61c2\u7403\u5e1d",
+      "category": "withdrawal"
+    },
+    "p_retire": 0.234,
+    "retirement_context": {
+      "player_injury_risk": 0.234,
+      "p_retire": 0.234,
+      "news_boost": 0.234
+    },
+    "shadow": false,
+    "news_hard_block": true
   },
   {
     "player_a": "Glauco Pinheiro Da Cruz Junior",
@@ -70490,26 +70525,13 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": true,
+      "has_alert": false,
       "hard_block": false,
-      "p_retire_boost": 0.135,
-      "category": "injury",
-      "headline": "Stefano Vukov criticises tennis calendar, citing Sinner and Alcaraz injuries - \u61c2\u7403\u5e1d",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PZjdTWHZ2LU16eGYteTZMSUN6bDZTb251N0RzMWVJQnkwSFp4ekFfYWNkN1dpYXk3dVRWOEJHYzRVUXg5NHBxczRPYmpkOTg?oc=5",
-      "source": "gnews_injury_en",
-      "severity": 0.75,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "Stefano Vukov criticises tennis calendar, citing Sinner and Alcaraz injuries - \u61c2\u7403\u5e1d",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PZjdTWHZ2LU16eGYteTZMSUN6bDZTb251N0RzMWVJQnkwSFp4ekFfYWNkN1dpYXk3dVRWOEJHYzRVUXg5NHBxczRPYmpkOTg?oc=5",
-          "source": "gnews_injury_en",
-          "category": "injury",
-          "severity": 0.75,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_alert": {
       "pick_side": "A",
@@ -70523,31 +70545,18 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": true,
+        "has_alert": false,
         "hard_block": false,
-        "p_retire_boost": 0.135,
-        "category": "injury",
-        "headline": "Stefano Vukov criticises tennis calendar, citing Sinner and Alcaraz injuries - \u61c2\u7403\u5e1d",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PZjdTWHZ2LU16eGYteTZMSUN6bDZTb251N0RzMWVJQnkwSFp4ekFfYWNkN1dpYXk3dVRWOEJHYzRVUXg5NHBxczRPYmpkOTg?oc=5",
-        "source": "gnews_injury_en",
-        "severity": 0.75,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "Stefano Vukov criticises tennis calendar, citing Sinner and Alcaraz injuries - \u61c2\u7403\u5e1d",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PZjdTWHZ2LU16eGYteTZMSUN6bDZTb251N0RzMWVJQnkwSFp4ekFfYWNkN1dpYXk3dVRWOEJHYzRVUXg5NHBxczRPYmpkOTg?oc=5",
-            "source": "gnews_injury_en",
-            "category": "injury",
-            "severity": 0.75,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
-      "any_alert": true,
+      "any_alert": false,
       "hard_block_pick": false,
-      "headline": "Stefano Vukov criticises tennis calendar, citing Sinner and Alcaraz injuries - \u61c2\u7403\u5e1d",
-      "category": "injury"
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.45,
     "retirement_context": {
