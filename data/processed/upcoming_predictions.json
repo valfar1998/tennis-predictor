@@ -15652,13 +15652,26 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": false,
+      "has_alert": true,
       "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "p_retire_boost": 0.135,
+      "category": "injury",
+      "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
+      "source": "gnews_injury_it",
+      "severity": 0.75,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
+          "source": "gnews_injury_it",
+          "category": "injury",
+          "severity": 0.75,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_alert": {
       "pick_side": "A",
@@ -15672,24 +15685,37 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": false,
+        "has_alert": true,
         "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "p_retire_boost": 0.135,
+        "category": "injury",
+        "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
+        "source": "gnews_injury_it",
+        "severity": 0.75,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
+            "source": "gnews_injury_it",
+            "category": "injury",
+            "severity": 0.75,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
-      "any_alert": false,
+      "any_alert": true,
       "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
+      "category": "injury"
     },
     "p_retire": 0.45,
     "retirement_context": {
       "player_injury_risk": 0.45,
       "p_retire": 0.45,
-      "news_boost": 0.05354999999999999
+      "news_boost": 0.04725
     }
   },
   {
@@ -21140,26 +21166,13 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": true,
+      "has_alert": false,
       "hard_block": false,
-      "p_retire_boost": 0.135,
-      "category": "injury",
-      "headline": "NBA, Kawhi Leonard non torner\u00e0 prima di Natale: le tempistiche dell'infortunio - Sky Sport",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56VUtTSnBiMzhKZWwxOHVrU2tvRzZkTFhmUjA1amVsb0dDZk1GT0Jnak9LSGZ5ZHlEaDYteWkzRFpwSXd4eGpiaWRRZ3hFZDR3NjR4cG5ZRzZmZEI5WWdic1dnSl8tdmdLQWEzOVlwcFF6a3Zwa04xUA?oc=5",
-      "source": "gnews_injury_it",
-      "severity": 0.75,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "NBA, Kawhi Leonard non torner\u00e0 prima di Natale: le tempistiche dell'infortunio - Sky Sport",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56VUtTSnBiMzhKZWwxOHVrU2tvRzZkTFhmUjA1amVsb0dDZk1GT0Jnak9LSGZ5ZHlEaDYteWkzRFpwSXd4eGpiaWRRZ3hFZDR3NjR4cG5ZRzZmZEI5WWdic1dnSl8tdmdLQWEzOVlwcFF6a3Zwa04xUA?oc=5",
-          "source": "gnews_injury_it",
-          "category": "injury",
-          "severity": 0.75,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_b": {
       "has_alert": false,
@@ -21173,26 +21186,13 @@
     "news_alert": {
       "pick_side": "A",
       "pick": {
-        "has_alert": true,
+        "has_alert": false,
         "hard_block": false,
-        "p_retire_boost": 0.135,
-        "category": "injury",
-        "headline": "NBA, Kawhi Leonard non torner\u00e0 prima di Natale: le tempistiche dell'infortunio - Sky Sport",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56VUtTSnBiMzhKZWwxOHVrU2tvRzZkTFhmUjA1amVsb0dDZk1GT0Jnak9LSGZ5ZHlEaDYteWkzRFpwSXd4eGpiaWRRZ3hFZDR3NjR4cG5ZRzZmZEI5WWdic1dnSl8tdmdLQWEzOVlwcFF6a3Zwa04xUA?oc=5",
-        "source": "gnews_injury_it",
-        "severity": 0.75,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "NBA, Kawhi Leonard non torner\u00e0 prima di Natale: le tempistiche dell'infortunio - Sky Sport",
-            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56VUtTSnBiMzhKZWwxOHVrU2tvRzZkTFhmUjA1amVsb0dDZk1GT0Jnak9LSGZ5ZHlEaDYteWkzRFpwSXd4eGpiaWRRZ3hFZDR3NjR4cG5ZRzZmZEI5WWdic1dnSl8tdmdLQWEzOVlwcFF6a3Zwa04xUA?oc=5",
-            "source": "gnews_injury_it",
-            "category": "injury",
-            "severity": 0.75,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
       "opponent": {
         "has_alert": false,
@@ -21203,10 +21203,10 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": true,
+      "any_alert": false,
       "hard_block_pick": false,
-      "headline": "NBA, Kawhi Leonard non torner\u00e0 prima di Natale: le tempistiche dell'infortunio - Sky Sport",
-      "category": "injury"
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.405,
     "retirement_context": {
@@ -45542,6 +45542,7 @@
         "news: withdrawal \u2014 Jo\u00e3o Fonseca withdraws from Carlos Alcaraz exhibition with knee injury, say Soares and Demoliner - \u61c2\u7403\u5e1d",
         "news: withdrawal \u2014 Jo\u00e3o Fonseca withdraws from Carlos Alcaraz exhibition with knee injury, say Soares and Demoliner - \u61c2\u7403\u5e1d",
         "news: withdrawal \u2014 Jo\u00e3o Fonseca withdraws from Carlos Alcaraz exhibition with knee injury, say Soares and Demoliner - \u61c2\u7403\u5e1d",
+        "news: withdrawal \u2014 Jo\u00e3o Fonseca withdraws from Carlos Alcaraz exhibition with knee injury, say Soares and Demoliner - \u61c2\u7403\u5e1d",
         "news: withdrawal \u2014 Jo\u00e3o Fonseca withdraws from Carlos Alcaraz exhibition with knee injury, say Soares and Demoliner - \u61c2\u7403\u5e1d"
       ],
       "review_reasons": []
@@ -61688,13 +61689,26 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": false,
+      "has_alert": true,
       "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "p_retire_boost": 0.135,
+      "category": "injury",
+      "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
+      "source": "gnews_injury_it",
+      "severity": 0.75,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
+          "source": "gnews_injury_it",
+          "category": "injury",
+          "severity": 0.75,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_alert": {
       "pick_side": "A",
@@ -61708,24 +61722,37 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": false,
+        "has_alert": true,
         "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "p_retire_boost": 0.135,
+        "category": "injury",
+        "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
+        "source": "gnews_injury_it",
+        "severity": 0.75,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
+            "source": "gnews_injury_it",
+            "category": "injury",
+            "severity": 0.75,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
-      "any_alert": false,
+      "any_alert": true,
       "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
+      "category": "injury"
     },
     "p_retire": 0.45,
     "retirement_context": {
       "player_injury_risk": 0.45,
       "p_retire": 0.45,
-      "news_boost": 0.05354999999999999
+      "news_boost": 0.04725
     }
   },
   {
