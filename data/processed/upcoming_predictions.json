@@ -21166,13 +21166,26 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": false,
+      "has_alert": true,
       "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "p_retire_boost": 0.135,
+      "category": "injury",
+      "headline": "NBA, Kawhi Leonard non torner\u00e0 prima di Natale: le tempistiche dell'infortunio - Sky Sport",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56VUtTSnBiMzhKZWwxOHVrU2tvRzZkTFhmUjA1amVsb0dDZk1GT0Jnak9LSGZ5ZHlEaDYteWkzRFpwSXd4eGpiaWRRZ3hFZDR3NjR4cG5ZRzZmZEI5WWdic1dnSl8tdmdLQWEzOVlwcFF6a3Zwa04xUA?oc=5",
+      "source": "gnews_injury_it",
+      "severity": 0.75,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "NBA, Kawhi Leonard non torner\u00e0 prima di Natale: le tempistiche dell'infortunio - Sky Sport",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56VUtTSnBiMzhKZWwxOHVrU2tvRzZkTFhmUjA1amVsb0dDZk1GT0Jnak9LSGZ5ZHlEaDYteWkzRFpwSXd4eGpiaWRRZ3hFZDR3NjR4cG5ZRzZmZEI5WWdic1dnSl8tdmdLQWEzOVlwcFF6a3Zwa04xUA?oc=5",
+          "source": "gnews_injury_it",
+          "category": "injury",
+          "severity": 0.75,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_b": {
       "has_alert": false,
@@ -21186,13 +21199,26 @@
     "news_alert": {
       "pick_side": "A",
       "pick": {
-        "has_alert": false,
+        "has_alert": true,
         "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "p_retire_boost": 0.135,
+        "category": "injury",
+        "headline": "NBA, Kawhi Leonard non torner\u00e0 prima di Natale: le tempistiche dell'infortunio - Sky Sport",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56VUtTSnBiMzhKZWwxOHVrU2tvRzZkTFhmUjA1amVsb0dDZk1GT0Jnak9LSGZ5ZHlEaDYteWkzRFpwSXd4eGpiaWRRZ3hFZDR3NjR4cG5ZRzZmZEI5WWdic1dnSl8tdmdLQWEzOVlwcFF6a3Zwa04xUA?oc=5",
+        "source": "gnews_injury_it",
+        "severity": 0.75,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "NBA, Kawhi Leonard non torner\u00e0 prima di Natale: le tempistiche dell'infortunio - Sky Sport",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56VUtTSnBiMzhKZWwxOHVrU2tvRzZkTFhmUjA1amVsb0dDZk1GT0Jnak9LSGZ5ZHlEaDYteWkzRFpwSXd4eGpiaWRRZ3hFZDR3NjR4cG5ZRzZmZEI5WWdic1dnSl8tdmdLQWEzOVlwcFF6a3Zwa04xUA?oc=5",
+            "source": "gnews_injury_it",
+            "category": "injury",
+            "severity": 0.75,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
       "opponent": {
         "has_alert": false,
@@ -21203,15 +21229,15 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": false,
+      "any_alert": true,
       "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "headline": "NBA, Kawhi Leonard non torner\u00e0 prima di Natale: le tempistiche dell'infortunio - Sky Sport",
+      "category": "injury"
     },
-    "p_retire": 0.405,
+    "p_retire": 0.45,
     "retirement_context": {
-      "player_injury_risk": 0.405,
-      "p_retire": 0.405,
+      "player_injury_risk": 0.45,
+      "p_retire": 0.45,
       "news_boost": 0.135
     }
   },
