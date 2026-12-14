@@ -8866,13 +8866,26 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": false,
+      "has_alert": true,
       "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "p_retire_boost": 0.135,
+      "category": "injury",
+      "headline": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
+      "source": "gnews_injury_en",
+      "severity": 0.75,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
+          "source": "gnews_injury_en",
+          "category": "injury",
+          "severity": 0.75,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_alert": {
       "pick_side": "A",
@@ -8886,23 +8899,36 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": false,
+        "has_alert": true,
         "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "p_retire_boost": 0.135,
+        "category": "injury",
+        "headline": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
+        "source": "gnews_injury_en",
+        "severity": 0.75,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
+            "source": "gnews_injury_en",
+            "category": "injury",
+            "severity": 0.75,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
-      "any_alert": false,
+      "any_alert": true,
       "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "headline": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
+      "category": "injury"
     },
-    "p_retire": 0.0473,
+    "p_retire": 0.0945,
     "retirement_context": {
-      "player_injury_risk": 0.04725,
-      "p_retire": 0.04725,
+      "player_injury_risk": 0.09455,
+      "p_retire": 0.09455,
       "news_boost": 0.04725
     }
   },
@@ -15656,21 +15682,12 @@
       "hard_block": false,
       "p_retire_boost": 0.135,
       "category": "injury",
-      "headline": "Paula Badosa says Wimbledon injury hurt more than Stefanos Tsitsipas split - \u61c2\u7403\u5e1d",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWXlIYVVVbkNCMGFJS0x1elRqYzNLSENOb0lvQVROWjV3R0NlZlVVMWYzNFQyMVlfdVNaSmNvejQyQXhTQUJTMXpmZ1VBTkU?oc=5",
-      "source": "gnews_injury_en",
+      "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
+      "source": "gnews_injury_it",
       "severity": 0.75,
-      "n_hits": 2,
+      "n_hits": 1,
       "hits": [
-        {
-          "title": "Paula Badosa says Wimbledon injury hurt more than Stefanos Tsitsipas split - \u61c2\u7403\u5e1d",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWXlIYVVVbkNCMGFJS0x1elRqYzNLSENOb0lvQVROWjV3R0NlZlVVMWYzNFQyMVlfdVNaSmNvejQyQXhTQUJTMXpmZ1VBTkU?oc=5",
-          "source": "gnews_injury_en",
-          "category": "injury",
-          "severity": 0.75,
-          "published": "",
-          "channel": "rss"
-        },
         {
           "title": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
@@ -15698,21 +15715,12 @@
         "hard_block": false,
         "p_retire_boost": 0.135,
         "category": "injury",
-        "headline": "Paula Badosa says Wimbledon injury hurt more than Stefanos Tsitsipas split - \u61c2\u7403\u5e1d",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWXlIYVVVbkNCMGFJS0x1elRqYzNLSENOb0lvQVROWjV3R0NlZlVVMWYzNFQyMVlfdVNaSmNvejQyQXhTQUJTMXpmZ1VBTkU?oc=5",
-        "source": "gnews_injury_en",
+        "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
+        "source": "gnews_injury_it",
         "severity": 0.75,
-        "n_hits": 2,
+        "n_hits": 1,
         "hits": [
-          {
-            "title": "Paula Badosa says Wimbledon injury hurt more than Stefanos Tsitsipas split - \u61c2\u7403\u5e1d",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWXlIYVVVbkNCMGFJS0x1elRqYzNLSENOb0lvQVROWjV3R0NlZlVVMWYzNFQyMVlfdVNaSmNvejQyQXhTQUJTMXpmZ1VBTkU?oc=5",
-            "source": "gnews_injury_en",
-            "category": "injury",
-            "severity": 0.75,
-            "published": "",
-            "channel": "rss"
-          },
           {
             "title": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
             "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
@@ -15726,7 +15734,7 @@
       },
       "any_alert": true,
       "hard_block_pick": false,
-      "headline": "Paula Badosa says Wimbledon injury hurt more than Stefanos Tsitsipas split - \u61c2\u7403\u5e1d",
+      "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
       "category": "injury"
     },
     "p_retire": 0.45,
@@ -21184,26 +21192,13 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": true,
+      "has_alert": false,
       "hard_block": false,
-      "p_retire_boost": 0.135,
-      "category": "injury",
-      "headline": "NBA, Kawhi Leonard non torner\u00e0 prima di Natale: le tempistiche dell'infortunio - Sky Sport",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56VUtTSnBiMzhKZWwxOHVrU2tvRzZkTFhmUjA1amVsb0dDZk1GT0Jnak9LSGZ5ZHlEaDYteWkzRFpwSXd4eGpiaWRRZ3hFZDR3NjR4cG5ZRzZmZEI5WWdic1dnSl8tdmdLQWEzOVlwcFF6a3Zwa04xUA?oc=5",
-      "source": "gnews_injury_it",
-      "severity": 0.75,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "NBA, Kawhi Leonard non torner\u00e0 prima di Natale: le tempistiche dell'infortunio - Sky Sport",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56VUtTSnBiMzhKZWwxOHVrU2tvRzZkTFhmUjA1amVsb0dDZk1GT0Jnak9LSGZ5ZHlEaDYteWkzRFpwSXd4eGpiaWRRZ3hFZDR3NjR4cG5ZRzZmZEI5WWdic1dnSl8tdmdLQWEzOVlwcFF6a3Zwa04xUA?oc=5",
-          "source": "gnews_injury_it",
-          "category": "injury",
-          "severity": 0.75,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_b": {
       "has_alert": false,
@@ -21217,26 +21212,13 @@
     "news_alert": {
       "pick_side": "A",
       "pick": {
-        "has_alert": true,
+        "has_alert": false,
         "hard_block": false,
-        "p_retire_boost": 0.135,
-        "category": "injury",
-        "headline": "NBA, Kawhi Leonard non torner\u00e0 prima di Natale: le tempistiche dell'infortunio - Sky Sport",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56VUtTSnBiMzhKZWwxOHVrU2tvRzZkTFhmUjA1amVsb0dDZk1GT0Jnak9LSGZ5ZHlEaDYteWkzRFpwSXd4eGpiaWRRZ3hFZDR3NjR4cG5ZRzZmZEI5WWdic1dnSl8tdmdLQWEzOVlwcFF6a3Zwa04xUA?oc=5",
-        "source": "gnews_injury_it",
-        "severity": 0.75,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "NBA, Kawhi Leonard non torner\u00e0 prima di Natale: le tempistiche dell'infortunio - Sky Sport",
-            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56VUtTSnBiMzhKZWwxOHVrU2tvRzZkTFhmUjA1amVsb0dDZk1GT0Jnak9LSGZ5ZHlEaDYteWkzRFpwSXd4eGpiaWRRZ3hFZDR3NjR4cG5ZRzZmZEI5WWdic1dnSl8tdmdLQWEzOVlwcFF6a3Zwa04xUA?oc=5",
-            "source": "gnews_injury_it",
-            "category": "injury",
-            "severity": 0.75,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
       "opponent": {
         "has_alert": false,
@@ -21247,10 +21229,10 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": true,
+      "any_alert": false,
       "hard_block_pick": false,
-      "headline": "NBA, Kawhi Leonard non torner\u00e0 prima di Natale: le tempistiche dell'infortunio - Sky Sport",
-      "category": "injury"
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.45,
     "retirement_context": {
@@ -40152,13 +40134,26 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": false,
+      "has_alert": true,
       "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "p_retire_boost": 0.135,
+      "category": "injury",
+      "headline": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
+      "source": "gnews_injury_en",
+      "severity": 0.75,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
+          "source": "gnews_injury_en",
+          "category": "injury",
+          "severity": 0.75,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_alert": {
       "pick_side": "A",
@@ -40172,23 +40167,36 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": false,
+        "has_alert": true,
         "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "p_retire_boost": 0.135,
+        "category": "injury",
+        "headline": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
+        "source": "gnews_injury_en",
+        "severity": 0.75,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
+            "source": "gnews_injury_en",
+            "category": "injury",
+            "severity": 0.75,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
-      "any_alert": false,
+      "any_alert": true,
       "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "headline": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
+      "category": "injury"
     },
-    "p_retire": 0.0473,
+    "p_retire": 0.0945,
     "retirement_context": {
-      "player_injury_risk": 0.04725,
-      "p_retire": 0.04725,
+      "player_injury_risk": 0.09455,
+      "p_retire": 0.09455,
       "news_boost": 0.04725
     }
   },
@@ -61711,21 +61719,12 @@
       "hard_block": false,
       "p_retire_boost": 0.135,
       "category": "injury",
-      "headline": "Paula Badosa says Wimbledon injury hurt more than Stefanos Tsitsipas split - \u61c2\u7403\u5e1d",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWXlIYVVVbkNCMGFJS0x1elRqYzNLSENOb0lvQVROWjV3R0NlZlVVMWYzNFQyMVlfdVNaSmNvejQyQXhTQUJTMXpmZ1VBTkU?oc=5",
-      "source": "gnews_injury_en",
+      "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
+      "source": "gnews_injury_it",
       "severity": 0.75,
-      "n_hits": 2,
+      "n_hits": 1,
       "hits": [
-        {
-          "title": "Paula Badosa says Wimbledon injury hurt more than Stefanos Tsitsipas split - \u61c2\u7403\u5e1d",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWXlIYVVVbkNCMGFJS0x1elRqYzNLSENOb0lvQVROWjV3R0NlZlVVMWYzNFQyMVlfdVNaSmNvejQyQXhTQUJTMXpmZ1VBTkU?oc=5",
-          "source": "gnews_injury_en",
-          "category": "injury",
-          "severity": 0.75,
-          "published": "",
-          "channel": "rss"
-        },
         {
           "title": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
@@ -61753,21 +61752,12 @@
         "hard_block": false,
         "p_retire_boost": 0.135,
         "category": "injury",
-        "headline": "Paula Badosa says Wimbledon injury hurt more than Stefanos Tsitsipas split - \u61c2\u7403\u5e1d",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWXlIYVVVbkNCMGFJS0x1elRqYzNLSENOb0lvQVROWjV3R0NlZlVVMWYzNFQyMVlfdVNaSmNvejQyQXhTQUJTMXpmZ1VBTkU?oc=5",
-        "source": "gnews_injury_en",
+        "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
+        "source": "gnews_injury_it",
         "severity": 0.75,
-        "n_hits": 2,
+        "n_hits": 1,
         "hits": [
-          {
-            "title": "Paula Badosa says Wimbledon injury hurt more than Stefanos Tsitsipas split - \u61c2\u7403\u5e1d",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWXlIYVVVbkNCMGFJS0x1elRqYzNLSENOb0lvQVROWjV3R0NlZlVVMWYzNFQyMVlfdVNaSmNvejQyQXhTQUJTMXpmZ1VBTkU?oc=5",
-            "source": "gnews_injury_en",
-            "category": "injury",
-            "severity": 0.75,
-            "published": "",
-            "channel": "rss"
-          },
           {
             "title": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
             "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
@@ -61781,7 +61771,7 @@
       },
       "any_alert": true,
       "hard_block_pick": false,
-      "headline": "Paula Badosa says Wimbledon injury hurt more than Stefanos Tsitsipas split - \u61c2\u7403\u5e1d",
+      "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
       "category": "injury"
     },
     "p_retire": 0.45,
@@ -70575,35 +70565,13 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": true,
-      "hard_block": true,
-      "p_retire_boost": 0.234,
-      "category": "withdrawal",
-      "headline": "Stefanos Tsitsipas withdraws from event because of shoulder injury - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmU1Tk1jaTlBTnlMY3R2Q3ZqbllmMDlHbzNMWFR2cmJRc045YWUtdm5tbG9vZzNwT0pTY3dWREJoTUloN1J2UzJqanB4NzUwMkd2QU5EVnY3MnNLeFUyUFRmeU5aOGNZUk1Ua3JrMm1Xbm5uOXFfZHpTM1pNZzVwZVh3Zm9HWnFaOVdKRmU1bEk3Q3VrenJWQ3dyc1pYYm8?oc=5",
-      "source": "gnews_injury_en",
-      "severity": 0.95,
-      "n_hits": 2,
-      "hits": [
-        {
-          "title": "Stefanos Tsitsipas withdraws from event because of shoulder injury - Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmU1Tk1jaTlBTnlMY3R2Q3ZqbllmMDlHbzNMWFR2cmJRc045YWUtdm5tbG9vZzNwT0pTY3dWREJoTUloN1J2UzJqanB4NzUwMkd2QU5EVnY3MnNLeFUyUFRmeU5aOGNZUk1Ua3JrMm1Xbm5uOXFfZHpTM1pNZzVwZVh3Zm9HWnFaOVdKRmU1bEk3Q3VrenJWQ3dyc1pYYm8?oc=5",
-          "source": "gnews_injury_en",
-          "category": "withdrawal",
-          "severity": 0.95,
-          "published": "",
-          "channel": "rss"
-        },
-        {
-          "title": "Paula Badosa says Wimbledon injury hurt more than Stefanos Tsitsipas split - \u61c2\u7403\u5e1d",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWXlIYVVVbkNCMGFJS0x1elRqYzNLSENOb0lvQVROWjV3R0NlZlVVMWYzNFQyMVlfdVNaSmNvejQyQXhTQUJTMXpmZ1VBTkU?oc=5",
-          "source": "gnews_injury_en",
-          "category": "injury",
-          "severity": 0.75,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "has_alert": false,
+      "hard_block": false,
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_alert": {
       "pick_side": "A",
@@ -70617,40 +70585,18 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": true,
-        "hard_block": true,
-        "p_retire_boost": 0.234,
-        "category": "withdrawal",
-        "headline": "Stefanos Tsitsipas withdraws from event because of shoulder injury - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmU1Tk1jaTlBTnlMY3R2Q3ZqbllmMDlHbzNMWFR2cmJRc045YWUtdm5tbG9vZzNwT0pTY3dWREJoTUloN1J2UzJqanB4NzUwMkd2QU5EVnY3MnNLeFUyUFRmeU5aOGNZUk1Ua3JrMm1Xbm5uOXFfZHpTM1pNZzVwZVh3Zm9HWnFaOVdKRmU1bEk3Q3VrenJWQ3dyc1pYYm8?oc=5",
-        "source": "gnews_injury_en",
-        "severity": 0.95,
-        "n_hits": 2,
-        "hits": [
-          {
-            "title": "Stefanos Tsitsipas withdraws from event because of shoulder injury - Yahoo Sports",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmU1Tk1jaTlBTnlMY3R2Q3ZqbllmMDlHbzNMWFR2cmJRc045YWUtdm5tbG9vZzNwT0pTY3dWREJoTUloN1J2UzJqanB4NzUwMkd2QU5EVnY3MnNLeFUyUFRmeU5aOGNZUk1Ua3JrMm1Xbm5uOXFfZHpTM1pNZzVwZVh3Zm9HWnFaOVdKRmU1bEk3Q3VrenJWQ3dyc1pYYm8?oc=5",
-            "source": "gnews_injury_en",
-            "category": "withdrawal",
-            "severity": 0.95,
-            "published": "",
-            "channel": "rss"
-          },
-          {
-            "title": "Paula Badosa says Wimbledon injury hurt more than Stefanos Tsitsipas split - \u61c2\u7403\u5e1d",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWXlIYVVVbkNCMGFJS0x1elRqYzNLSENOb0lvQVROWjV3R0NlZlVVMWYzNFQyMVlfdVNaSmNvejQyQXhTQUJTMXpmZ1VBTkU?oc=5",
-            "source": "gnews_injury_en",
-            "category": "injury",
-            "severity": 0.75,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "has_alert": false,
+        "hard_block": false,
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
-      "any_alert": true,
+      "any_alert": false,
       "hard_block_pick": false,
-      "headline": "Stefanos Tsitsipas withdraws from event because of shoulder injury - Yahoo Sports",
-      "category": "withdrawal"
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.45,
     "retirement_context": {
