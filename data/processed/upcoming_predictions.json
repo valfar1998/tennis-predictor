@@ -8866,26 +8866,13 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": true,
+      "has_alert": false,
       "hard_block": false,
-      "p_retire_boost": 0.135,
-      "category": "injury",
-      "headline": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
-      "source": "gnews_injury_en",
-      "severity": 0.75,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
-          "source": "gnews_injury_en",
-          "category": "injury",
-          "severity": 0.75,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_alert": {
       "pick_side": "A",
@@ -8899,31 +8886,18 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": true,
+        "has_alert": false,
         "hard_block": false,
-        "p_retire_boost": 0.135,
-        "category": "injury",
-        "headline": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
-        "source": "gnews_injury_en",
-        "severity": 0.75,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
-            "source": "gnews_injury_en",
-            "category": "injury",
-            "severity": 0.75,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
-      "any_alert": true,
+      "any_alert": false,
       "hard_block_pick": false,
-      "headline": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
-      "category": "injury"
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.1417,
     "retirement_context": {
@@ -40108,26 +40082,13 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": true,
+      "has_alert": false,
       "hard_block": false,
-      "p_retire_boost": 0.135,
-      "category": "injury",
-      "headline": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
-      "source": "gnews_injury_en",
-      "severity": 0.75,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
-          "source": "gnews_injury_en",
-          "category": "injury",
-          "severity": 0.75,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_alert": {
       "pick_side": "A",
@@ -40141,31 +40102,18 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": true,
+        "has_alert": false,
         "hard_block": false,
-        "p_retire_boost": 0.135,
-        "category": "injury",
-        "headline": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
-        "source": "gnews_injury_en",
-        "severity": 0.75,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UEVXUzZTVTBFbFNOeV9pNkRyeWljQU13TGhHb2htUmZ2cl9keG9XbjNUMXBGX3FkZzJiNmJTTGFCc0xhRFlVSS0tZWMxWUE?oc=5",
-            "source": "gnews_injury_en",
-            "category": "injury",
-            "severity": 0.75,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
-      "any_alert": true,
+      "any_alert": false,
       "hard_block_pick": false,
-      "headline": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
-      "category": "injury"
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.1417,
     "retirement_context": {
