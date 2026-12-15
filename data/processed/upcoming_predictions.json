@@ -8925,10 +8925,10 @@
       "headline": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
       "category": "injury"
     },
-    "p_retire": 0.0945,
+    "p_retire": 0.1417,
     "retirement_context": {
-      "player_injury_risk": 0.09455,
-      "p_retire": 0.09455,
+      "player_injury_risk": 0.14175,
+      "p_retire": 0.14175,
       "news_boost": 0.04725
     }
   },
@@ -15678,26 +15678,13 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": true,
+      "has_alert": false,
       "hard_block": false,
-      "p_retire_boost": 0.135,
-      "category": "injury",
-      "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
-      "source": "gnews_injury_it",
-      "severity": 0.75,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
-          "source": "gnews_injury_it",
-          "category": "injury",
-          "severity": 0.75,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_alert": {
       "pick_side": "A",
@@ -15711,31 +15698,18 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": true,
+        "has_alert": false,
         "hard_block": false,
-        "p_retire_boost": 0.135,
-        "category": "injury",
-        "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
-        "source": "gnews_injury_it",
-        "severity": 0.75,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
-            "source": "gnews_injury_it",
-            "category": "injury",
-            "severity": 0.75,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
-      "any_alert": true,
+      "any_alert": false,
       "hard_block_pick": false,
-      "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
-      "category": "injury"
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.45,
     "retirement_context": {
@@ -40193,10 +40167,10 @@
       "headline": "Filip Pieczonka wins Copenhagen Challenger match in 25 minutes as Jacopo Vasami reveals injury - \u61c2\u7403\u5e1d",
       "category": "injury"
     },
-    "p_retire": 0.0945,
+    "p_retire": 0.1417,
     "retirement_context": {
-      "player_injury_risk": 0.09455,
-      "p_retire": 0.09455,
+      "player_injury_risk": 0.14175,
+      "p_retire": 0.14175,
       "news_boost": 0.04725
     }
   },
@@ -61715,26 +61689,13 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": true,
+      "has_alert": false,
       "hard_block": false,
-      "p_retire_boost": 0.135,
-      "category": "injury",
-      "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
-      "source": "gnews_injury_it",
-      "severity": 0.75,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
-          "source": "gnews_injury_it",
-          "category": "injury",
-          "severity": 0.75,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_alert": {
       "pick_side": "A",
@@ -61748,31 +61709,18 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": true,
+        "has_alert": false,
         "hard_block": false,
-        "p_retire_boost": 0.135,
-        "category": "injury",
-        "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
-        "source": "gnews_injury_it",
-        "severity": 0.75,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByVWRnQkgyaUctR19jdTZLZjQzRWdKVlFuWFNlS1d5RjhvTWZhdTZYd0NqbFNaQjc0LXpaMVRxanpBX3hPVDRkZk83N1N6NEU?oc=5",
-            "source": "gnews_injury_it",
-            "category": "injury",
-            "severity": 0.75,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
-      "any_alert": true,
+      "any_alert": false,
       "hard_block_pick": false,
-      "headline": "Paula Badosa sulla rottura con Tsitsipas: \u00abL'infortunio mi ha fatto pi\u00f9 male\u00bb - \u61c2\u7403\u5e1d",
-      "category": "injury"
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.45,
     "retirement_context": {
