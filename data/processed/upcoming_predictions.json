@@ -57877,13 +57877,26 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": false,
+      "has_alert": true,
       "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "p_retire_boost": 0.135,
+      "category": "injury",
+      "headline": "Arab tennis in 2026: Jabeur's new chapter, Sherif's revival, rising stars and injury heartbreak - The National",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYUdSanRObVZiRzNxb29vTFNadWhnMGtUNHNDMUlPa09yWHlDcE01cWF4aXk5djhObFdjaHJZSjdvZlg5eXV3WlBJSGhlcnFCdFhVYmwwMTJmZ1hyS1gzYnBISFpPNkdYcW9GOFdpTHBURjd2b2JGZm94VlAtWkJ3MGtIVkgzV3lJMnhybzlEdnV0MGhZV3UwZzRzMzBBbmJMRnFjUll0STZIdm5WNGtPMkVFcWVjaVk4TkpFMjZYd3JHMUtXOWRYbDVndXFYSXRYbXVRMGh6WURLTUpIUnhMWQ?oc=5",
+      "source": "gnews_injury_en",
+      "severity": 0.75,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "Arab tennis in 2026: Jabeur's new chapter, Sherif's revival, rising stars and injury heartbreak - The National",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYUdSanRObVZiRzNxb29vTFNadWhnMGtUNHNDMUlPa09yWHlDcE01cWF4aXk5djhObFdjaHJZSjdvZlg5eXV3WlBJSGhlcnFCdFhVYmwwMTJmZ1hyS1gzYnBISFpPNkdYcW9GOFdpTHBURjd2b2JGZm94VlAtWkJ3MGtIVkgzV3lJMnhybzlEdnV0MGhZV3UwZzRzMzBBbmJMRnFjUll0STZIdm5WNGtPMkVFcWVjaVk4TkpFMjZYd3JHMUtXOWRYbDVndXFYSXRYbXVRMGh6WURLTUpIUnhMWQ?oc=5",
+          "source": "gnews_injury_en",
+          "category": "injury",
+          "severity": 0.75,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_b": {
       "has_alert": false,
@@ -57897,13 +57910,26 @@
     "news_alert": {
       "pick_side": "A",
       "pick": {
-        "has_alert": false,
+        "has_alert": true,
         "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "p_retire_boost": 0.135,
+        "category": "injury",
+        "headline": "Arab tennis in 2026: Jabeur's new chapter, Sherif's revival, rising stars and injury heartbreak - The National",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYUdSanRObVZiRzNxb29vTFNadWhnMGtUNHNDMUlPa09yWHlDcE01cWF4aXk5djhObFdjaHJZSjdvZlg5eXV3WlBJSGhlcnFCdFhVYmwwMTJmZ1hyS1gzYnBISFpPNkdYcW9GOFdpTHBURjd2b2JGZm94VlAtWkJ3MGtIVkgzV3lJMnhybzlEdnV0MGhZV3UwZzRzMzBBbmJMRnFjUll0STZIdm5WNGtPMkVFcWVjaVk4TkpFMjZYd3JHMUtXOWRYbDVndXFYSXRYbXVRMGh6WURLTUpIUnhMWQ?oc=5",
+        "source": "gnews_injury_en",
+        "severity": 0.75,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "Arab tennis in 2026: Jabeur's new chapter, Sherif's revival, rising stars and injury heartbreak - The National",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYUdSanRObVZiRzNxb29vTFNadWhnMGtUNHNDMUlPa09yWHlDcE01cWF4aXk5djhObFdjaHJZSjdvZlg5eXV3WlBJSGhlcnFCdFhVYmwwMTJmZ1hyS1gzYnBISFpPNkdYcW9GOFdpTHBURjd2b2JGZm94VlAtWkJ3MGtIVkgzV3lJMnhybzlEdnV0MGhZV3UwZzRzMzBBbmJMRnFjUll0STZIdm5WNGtPMkVFcWVjaVk4TkpFMjZYd3JHMUtXOWRYbDVndXFYSXRYbXVRMGh6WURLTUpIUnhMWQ?oc=5",
+            "source": "gnews_injury_en",
+            "category": "injury",
+            "severity": 0.75,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
       "opponent": {
         "has_alert": false,
@@ -57914,10 +57940,16 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": false,
+      "any_alert": true,
       "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "headline": "Arab tennis in 2026: Jabeur's new chapter, Sherif's revival, rising stars and injury heartbreak - The National",
+      "category": "injury"
+    },
+    "p_retire": 0.135,
+    "retirement_context": {
+      "player_injury_risk": 0.135,
+      "p_retire": 0.135,
+      "news_boost": 0.135
     }
   },
   {
