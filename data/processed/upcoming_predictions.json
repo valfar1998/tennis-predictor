@@ -57945,10 +57945,10 @@
       "headline": "Arab tennis in 2026: Jabeur's new chapter, Sherif's revival, rising stars and injury heartbreak - The National",
       "category": "injury"
     },
-    "p_retire": 0.135,
+    "p_retire": 0.27,
     "retirement_context": {
-      "player_injury_risk": 0.135,
-      "p_retire": 0.135,
+      "player_injury_risk": 0.27,
+      "p_retire": 0.27,
       "news_boost": 0.135
     }
   },

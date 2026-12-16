@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-16T07:40:49.395458+00:00",
-  "n_items": 51,
+  "fetched_at": "2026-12-16T14:59:34.486722+00:00",
+  "n_items": 52,
   "n_raw": 130,
   "errors": [
     "espn_tennis: fetch failed",
@@ -21,28 +21,18 @@
       "severity": 0.95
     },
     {
+      "title": "Madison Keys Withdraws From 2027 Australian Open - Last Word On Sports",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcUdxTWd3ZWtNU0N3SnN3M2Vya0FuX0NEdnlOdmRjSGhHREtYU2lHTlFZLXYxNVhVeTdXcExkc2ZGOENER040aEdZZDh4cmJYM1ZiQ19QYWZtWVVDclpHV0tSSDJqTEh0dEFVdXdJak5sbDltTU1YM0Jzek9haEhPM1REWmx4Ni1pd1ZvcFdOUWlHMGd1ZXJBbDNNOEs?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "withdrawal",
+      "severity": 0.95
+    },
+    {
       "title": "Australian Open champion lashes pregnancy rumours after withdrawal - Nine.com.au",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPb1VkU1lVWUd5UWpLQUhkNW1nTnN2T2NQMHhlMkhJbFNPaUltWDJIb0ZVbkxOc1YyNWg1WlFGYlJTN2hlbHowYllmTHN0NExJZ2FEQ3AyZlJhWG9oZ0pSdHNwbTJNNXVHSFk2NERjRlFWQkVzYWhIeVlTNG9pQ09TdUVzQzVIY3dfRWZRdFp1ZlJGdTVJai1zd2ZFUkNpNW5TN3FzWW1SX0tlZlVTZ08yYkhhQUV6ODJ0aUVZR3dUY0ZoQWM3TFNVWXh6WGFfTVRHY21YeA?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.95
-    },
-    {
-      "title": "Madison Keys out of Australian Open 2027 as Jannik Sinner also withdraws - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZdUNFU2l5cE9NcVdQTnJ3djdqYXRmN3M3Sm8yZFFvTjJ6ZWFFakRxLUIyM3Z0RHppSndqYUZSaEp0RjVGNzNzNjZSZHp2VTQ?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.95
-    },
-    {
-      "title": "Madison Keys withdraws from Australian Open 2027 and denies pregnancy rumours - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DdUVZYlZjc1JESkZFekpNb0x2YkNjUHl2UV9SQ0l1YkhkODlkTU9jbFpMM0RCaU8wNDJTU1NwYjR0ajRrZDZGdlBPMXY4VXc?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -61,8 +51,8 @@
       "severity": 0.92
     },
     {
-      "title": "Giovanni Franzoni dà forfait per la Val Gardena: un infortunio inatteso lo costringe ai box - OA Sport",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPblBvdE1xTlMwZE90TWxwcko2RGhpakFwXzJpWUFmNk9IeDYtYkJIOU02NFFSUGw4dFhrNHNtQWRpWUVsbTd4R2wxNTdjWTRhYi0zVzM1QmhiNEpFNmVIbmlmcFF6TUZkYlpidmVFMkxXN0taMnlzMnVsaFRUMEMtZmw0cDFoNnd3UWd6MHp0VDV2aG4ycDN3ZWpJSWxLR05YbkY5QUxmaEl2VHB6RVBaQjBzTmJvaXIxT2lYSXNJUdIBxAFBVV95cUxNR1dyYmdVNllKUUlCWm9CU0w3MVl0UUZ4T2xvTEdFUnozMmNvamdUd0JQd1FDc1lOelBmYWVSZEFNSl9EMFdrTEtlUF9mQWRYYmJITFNwRXNTOTRUYWlwQVhmMmhybnIwT1gwMEZjUDBWNGpwS2tKQ05NRGN3X2dtRDBsak9zOTZrVFlpVGgxUGQzdFFkRGJCY0tpdDh6bGFVNkRVTTVkbDRDUEZPaXZxZmktM0VNd0Y1SFF3TjdkQnpOdFZ5?oc=5",
+      "title": "Da Cirstea a Collins, due modi diversi di ripensarci dopo aver annunciato il ritiro - SuperTennis",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZVgyMUZGeW80S0MzV1V1WDBvblZrakhaQUEtenVvU0I3Q3RRbnFBczFkZjhjeHRNdlNDSWdELXVBdElpYUZiejAyWmJ6YWZpZGRjS0RXRXJ2MkNmb2lUWjVKUTVGVXEta25QUDRJbWo0c1NmRlNfYlVaU2NmX05VNTE2REVLOGRqSEs5M1ZhcFYxSGx3VWdYSHZSLTVvUVBjYmVWaEI3aVVKQ1AxTzBLT3h2eEpvYjlOSnk0WnVQQl9NZHlXZmNSZ0l1SDJlampOQUQ3TG5BS2dEUQ?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -71,8 +61,8 @@
       "severity": 0.92
     },
     {
-      "title": "Calcio, il danese Christian Eriksen annuncia il ritiro: \"Giusto dire basta\" - Sky TG24",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83Tkt2OFRVQTdIN2pJMVdNcWpMckwzZVlBZ2V4YmxqeFpYZDdoZzBoRko3WFRLbGItdDY0V3EtZE5wMmJEN1lZbk5BRWk3bE1IMTlWOVE3UERtLWFWQWJ6YnluMXVfbGFnOHJtNkhJN1JxZmN4MEU0?oc=5",
+      "title": "Giovanni Franzoni dà forfait per la Val Gardena: un infortunio inatteso lo costringe ai box - OA Sport",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPblBvdE1xTlMwZE90TWxwcko2RGhpakFwXzJpWUFmNk9IeDYtYkJIOU02NFFSUGw4dFhrNHNtQWRpWUVsbTd4R2wxNTdjWTRhYi0zVzM1QmhiNEpFNmVIbmlmcFF6TUZkYlpidmVFMkxXN0taMnlzMnVsaFRUMEMtZmw0cDFoNnd3UWd6MHp0VDV2aG4ycDN3ZWpJSWxLR05YbkY5QUxmaEl2VHB6RVBaQjBzTmJvaXIxT2lYSXNJUdIBxAFBVV95cUxNR1dyYmdVNllKUUlCWm9CU0w3MVl0UUZ4T2xvTEdFUnozMmNvamdUd0JQd1FDc1lOelBmYWVSZEFNSl9EMFdrTEtlUF9mQWRYYmJITFNwRXNTOTRUYWlwQVhmMmhybnIwT1gwMEZjUDBWNGpwS2tKQ05NRGN3X2dtRDBsak9zOTZrVFlpVGgxUGQzdFFkRGJCY0tpdDh6bGFVNkRVTTVkbDRDUEZPaXZxZmktM0VNd0Y1SFF3TjdkQnpOdFZ5?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -131,16 +121,6 @@
       "severity": 0.85
     },
     {
-      "title": "Filip Peliwo retires with leg injury in Nonthaburi quarter-final as Max Purcell advances - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TXzJ1TkZoeUtWWF9EQVdYdEpBQjctR1BJdFZudU1QcTdueDVLeEFvbWh5dE9ZUkdaX29xSHNPMUtSRUoyUnVtS1Z5ZlBTdG8?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "retirement",
-      "severity": 0.85
-    },
-    {
       "title": "ATP player who has beaten Carlos Alcaraz twice announces that he will likely retire in 2027 - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY3ZFbnpIb2NsSVdPeGx6cFNNQzg0Z0ctZnRWTDNocVJUZU03SUJsbXJ3YTZ2UGhtY29FRWZNdUZmRDRVSUlpZU0xaDIwMS02VW9sVFNLemdzM1FUbDJ1UzZmRHNLdENySmJmR29VdnFiQW1mSTc4d0xNOVBoWlZSZ1YzaXA5VTBONFpDQnNLZkJjdw?oc=5",
       "summary": "",
@@ -153,6 +133,46 @@
     {
       "title": "Former Grand Slam champion wants to play doubles with Alex Eala before she retires, ‘I’m a huge fan of her’ - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOWpidDhsYk1oc2RHY1lYbkNIdnNBLV9kbkV1cGNxdFkyX0ZZWk4zd0NqUHZlLS13RVRBS2lNV2NsQlR1dTZYTjdFcTBkVjg1U0FkYWdFSkZoRUhyazdDTFpfeE1uS3dsQkN0OFI4MHRKaUJvSjlCcG9tYjRYU3NRM2xIcVlfcjFnZmFfYjNIQjBCQQ?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "retirement",
+      "severity": 0.85
+    },
+    {
+      "title": "ATP star with a winning record against Carlos Alcaraz confirms plans to retire in 2027 - Tennis365",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91RzRUSkpYSXY1c1ZNc0ZBRkwxNUJhbTZzQlhDRTFGcnBGUWY0WFAwbDdBWkplRWJDaVY4SWFqdFR3UERFQ1cyM0RaTFhXZ3FPNWZZWG1ZUVV0NVlFMDBGc3FvNmo0bWRvVU5OU3lLWEFsZVZNRUJLelBBVUpKZw?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "retirement",
+      "severity": 0.85
+    },
+    {
+      "title": "Rafael Nadal opens up on ‘miracle’ and heartbreaking retirement admission - Daily Express",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGlUNTliajdtSklfM2R5UVhnMHU0TjY5RDZjZWl4S1ZkZ21DbHhJM3F1OTBiV25qemE3VDVqeUFFME9aWUJRcTc3SGZGLWQ3ckFTbWdsazlXU2d2OVNIRUxjYnl1VUxqYkR5aXhhaG9UUjVRbG5FUFV4MzFSS3JFY1ZLYjPSAYoBQVVfeXFMTzQyelJtQlVlMUlHODg0VC10Q3A3d0RMQ3BKVTZEUXRXNFZ4UVYwQ2MwQjlkeHhCWk5XcnEzcF94M3VPVThVTXZSOVlBZmJkLUNwQXQ2ZWJ6VFRPcXhnczZwc0R3NFZXMVA2a1lTank2SktjbVRJaUoyTVhRXzVjdm8zZnVsbExiY25R?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "retirement",
+      "severity": 0.85
+    },
+    {
+      "title": "Tennis world No. 16 announces retirement U-turn and returns to scene of Raducanu thrashing - Daily Express",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMFlvMjZ5anJjYTFXcXg3UjF5VlhId1JNN3hkTnBwMU94dDdPbjJlZUhGVFBmX1A0WE5STkxOU3dOZUhWSkdjNktILUtLUUpfZ0xPXzBTenpXbU1wUzZSclhEdGJFcmU1WTJYUFZHZC1Oa0lUSm9kRUprUWFQeWk4VUpjbWp6RnFWMkxudHB4cWtOeEpzbEIyY21xUktNVUZYUTZXVFRVQdIBrAFBVV95cUxPZnkxOU1nZkRTMk1aMXBKOU80Sm5VbEhjV3RHb09KcFZqaElBd2M0OHd0NmRucy1Bc1lsbHVVdDJVVDhLWUs1X3d2US16dzI0RG5KT3ZsNWdHTmhOZjN2UnhHYXN4VjktQWV6MWVLb0FqMUlxdkVhQloyV0N5dGtWV1hUeEh6VXhsZHJTWjNUbjc3ZXBsREdSQzdZYVlRSEx6VU9XTVd3REcxd25D?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "retirement",
+      "severity": 0.85
+    },
+    {
+      "title": "Filip Peliwo retires with leg injury in Nonthaburi quarter-final as Max Purcell advances - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TXzJ1TkZoeUtWWF9EQVdYdEpBQjctR1BJdFZudU1QcTdueDVLeEFvbWh5dE9ZUkdaX29xSHNPMUtSRUoyUnVtS1Z5ZlBTdG8?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -181,8 +201,8 @@
       "severity": 0.85
     },
     {
-      "title": "Sorana Cîrstea reverses retirement, will defend Transylvania Open title in 2027 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UQ3ljT2Y1TEl4U0FlVGN3QzJYMWdJYXVSak5pZDdoR1RwdGN2c3ZZckk1Nk9oVWVBUmNwNmo3X3NJUTJVVkprZkdYRVY0YVU?oc=5",
+      "title": "Dominic Thiem plays as midfielder for Badener AC in Austrian eighth tier after tennis retirement - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qR0JkNE5OY0JSTmEtcG5XTUdNX0hwUVpTWXZ4U0pnMjRXSmhqdFVDVEdZZGwwMXpaa3MzVlRhVmlidlpiT3NCTjd1aEVUUEk?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -201,26 +221,6 @@
       "severity": 0.85
     },
     {
-      "title": "Thiago Monteiro, former world No. 61, announces retirement; João Fonseca reacts - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zUENnY05CQjBFa19QR19aczhyc3VfRHl1YmR1dUN4MEs5a3BieGdBN0h3Nko2dEpaSGtiX2Vudkh2dzFWT2piLV9tNnlER3c?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "retirement",
-      "severity": 0.85
-    },
-    {
-      "title": "Moyà defends Alcaraz lifestyle, says he'd have seven Slams if he retired today - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13bUpsYWtlejJZQXJtbkNET3c4dUZIOG9Db3JxVEdLWENZLWZyU1RwakNITDZmc3lnV01qUjZVek9sOFBacmJTTnc4a1NyVzg?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "retirement",
-      "severity": 0.85
-    },
-    {
       "title": "Alcaraz continues winning run despite injury concern",
       "link": "https://www.bbc.co.uk/sport/tennis/articles/cmdx1erlpqkxo?at_medium=RSS&at_campaign=rss",
       "summary": "",
@@ -231,8 +231,8 @@
       "severity": 0.75
     },
     {
-      "title": "Months after biking around the world, Leon tennis coach injured in dog attack near home - WCTV",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTTdfMWVEdXBTMHI2RlNUWGpLUEVQX28zSV9XcjJGRmZURkJhYUFkbC1oaXhIUDlFZkJfZ1Q0YWlLd1hOQmV2eVcwdE5mVmxBYXRzaWd6Ykl1SFhoWC1qc3RIOEg0TmNrd3J2aFNvZENGei12UGZEM2VSdjJjTExmYkY4TFM0MlF6OTRfcTM4MUJaeWpUcW5rWkZicnE0MHdkdVo4UlVURFhvcjBKLVhHWXg5Y1cxX3E3?oc=5",
+      "title": "Injury expert raises concerns about tennis after Alcaraz and Sinner injuries - Tennis World USA",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE5tVE1vSHRLRXN3WTk3SmI4LTdLRS1DVkFJcUR1Q0FNenJwU3pkSDhYNUhZZmRvWVdScFV3ZmFHd0xVSF82UE5yRWtuekk5R25oeVVjRWZzZ21rZGpkYlBtczhzT0ptdzJnTDJNdmhUN2JESDV4SFhCZWJXT2tlTGF0UHA4ZTNFTjgwVFZqcF9xZVg3aDFnRXlxLXNMMjFPZDdVQnlGQjNuWTM4MkFCeGNzYjMxZlVoWFpUQWFXT3haczQ0U3VMTFhqanFmNW1tcWdlNHhrcXdudw?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -241,8 +241,28 @@
       "severity": 0.75
     },
     {
-      "title": "Emma Raducanu takes protected ranking for 2027 Australian Open as she bids to return from injury | Tennis News - Sky Sports",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMi1QVVhUZnowWGExTE90dXZSTDNsa1dfUDV4ZHZnUUh0d3RZLTR5OERCU2dSblNMVTN3VGxoeUNoVS1mdEdaM0tYMGF1cE9HWG1GZnlTOF9jRTEwbFpCX3FVZ1BSZ1V1dEY1em9UaU9SenhGY3VlcFY5ckFvS3lGMVFFMDRsZ1l5eUNSTk4wbU1rRlBMNFJEUnpvVWwzSGhOcGRvMDRyMkF2YzJvTmU3WWVaQzNEWjB1a3YwWHN2aDBadEpYaXlDcnZzWHVaTmlxdzNiU1N2Y19SOVU?oc=5",
+      "title": "Jannik Sinner breaks 53-year Italian tennis streak despite current injury issues - Tennis365",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEU5eGFyVTNlanVDR1lPR0pBakJodE40bUY4ZTMwbDFuSWszUjFGbkJfci1XQmkydzl1MHhTN2VJdkVKM1Q2QW9JQ2VMRVhWbWg4NlNzaUtqSUd3eVpwUk5XQUNSSk5DMHRUWlBHQzN5SjVMS0NpRG94LXFyOE9tdGpYTEJ6Z1dkR0tncHdnSVZKdw?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "Months after biking around the world, Leon tennis coach injured in dog attack near home - WCTV",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa2Rvd3h0OUpwbFdxSDdGTUhKbVk4Zk96ZnhIRldHNTVKZnU4OWVGM2xHdVBDQmpzYVZ4ZkVBVFRLMzFXSHpETE1CZzJNS0dRaG00endsdHNidWlsRVZkbU1XRUl2TVJRTmxJTWJHa3FOV1BiOTNvUXZ6ZGtDazNXSDNPd05oVWxUNDBGdVlXaUVFb3ZTTjcyTWhwLUpaSnZXSGNpX1lhSUtZajBqSldHdtIBxAFBVV95cUxNMS02d1pWV1RhVE9BTHFCZF9qUlQxaUpiNmdUSEN0aVJXQU51VWdyb3ZEMzY4RXc1TTF3T3F2VGpWWExndDVzMlhWUWd1aTRhOEF6V196dDZnNHNEYW14RlBJZHNtU251Z2pLRkZtY0MyTWNIa0d6UXctZG5LM3RMdHBBZFl0QnY0ZG95cEF6amU1QmNYMmtBU1hwTlgtcXNoMko2cmNvNWRsUG9YZ3NVSUFzOFB0MDhldWtfd0QzU04yOGFt?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "Jannik Sinner smashes tennis record that's stood for 53 years despite injury issues - SPORTbible",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWkpYblZNQzJ2U3JvdFFhUE5LSDJGSXVQYUpOT3dVSm9Hd2FWaEg3WnJPMHRob19lamVEOGVTZTVPbVdZVUdmN1U4N3U5QnlXVDlySFFjQTZkSTRGZzlwMFU3dDhLRGdUUWFueXU0SlJYdVh1NkdKUkxod1hycGFZdmEtbVM4anBYQmpGZ2RYNV95TUNDOWMzLWYtVTQ?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -261,8 +281,48 @@
       "severity": 0.75
     },
     {
+      "title": "Alexander Bublik comments on Jannik Sinner’s season and his injury, ‘I just feel bad for him’ - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN3VfY2U4UEV6bjNnTW9IekxpVWxyNW8tVDZ6LVJaZWhTX0tXaEdpYjBKWFo5N0xtXzNvcGxHTEFCREkxYlQ4NGx1YlRYOHI3Uk01SHRzdnFtb2JISVkwT1VBRWttNzJOMVBYM2IzMm1wazJwWnZ4czZWWXRPUmNXRXNNQjV6YlhuVzFVVHdHOVVIMG5EQ09JLVVEaw?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "Carlos Alcaraz & Jannik Sinner injuries leave leading expert worried tennis might not 'survive' - Tennis365",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQUJCWVZNbWtjTldwYmVOdVN3bEp3eENuampsQ1Nmb2J6Q09XSWdWSXFjcWl5NFNYQjk2Z1ZwVElBUFR5QXRvZFpSOF9WTk5QUE4tSkRvOVB2eVFBOU1aVkVpZ1VITWN1bXhVSlotS25RLXhkWTRxSGNxblVzMDdkUGhaajF6akFXSHpzb1hoc1ZYYi1SaXo4Z0gtTzR3NERIbTBabUFYTE1pZ2hwbC1qcw?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "Carlos Alcaraz's frank admission on positives of injury setback which saw him miss Wimbledon and French Open - SPORTbible",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN0pvdDRaQmxlVjJmSGx2WlB0UFJVNmQzTFplN2c0SlkxTHhHY0c2RVVZRkE2TXZFbzljSU1kUThfNFJfVE1kMmxISVZTMG5Ja0JrMENJT2xqdEpXcUdYOW41ZUhpYnN2elFDZTdWN3FHOVhiV3RpSHJ2TlUwcUxZYW9vYkVtbHBRdmJ3?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
       "title": "Joao Fonseca’s new plan ahead of the 2027 Australian Open has now been revealed after injury worry - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeTFIaDJXTVhHUDBKMXIwQmxRLXFrMDVVX0xPbFRpcnhueVdUZDFFbjllem5Pbnd4Z2FBeVoyV1lST1B4aE1sb0tCT0toM2hENklURXZ4eXhoa0c1RjF4QWxCUTBVZzE5OVp2NTNMNW1SSzZfS3I5UjlZOHR5bEhyRmhqTXpNR0lJdlQ5Uw?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "Patrick Mouratoglou shares his theory about the cause of Jannik Sinner's injury - Tennis World USA",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMm1aMHVUOENtZjBkbjJCamREamFJTm5peGpCenpYWTBDY29JQktsMDF0VElZT3lfclZUdk1sR21BSXJoWHFzaEQ3dERIbm5ISmIzU1FEbkYzSl9kY0ZnWU4wQ0hZQllNa1lFay1jTENYYzNBTmpVaXBjQmR4dWFpRFE1VXNxTzRuRzlRY1JKS0pPa3BQdTgybVBIQ2JFMGJwZ05hZ2RSc0hQclJDRkNUYTdFcGhYSUljSlNpdzBSUTVibG8zT01qN2JiYWlXTFF1UVAtSUZ3aWxjcEg4eUE?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -281,8 +341,8 @@
       "severity": 0.75
     },
     {
-      "title": "Holger Rune targets first Grand Slam title in 2027 after Achilles injury - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BNmdJdVFUYkppM24tY2Iwekh6bGdFdmV3TDVVU1BPV09uOTQyS09fbHdpMzRWOC1qRl9aTmZnekJnWlBvaGwySkJaMDROMW8?oc=5",
+      "title": "Jannik Sinner reveals how he spends his time during injury recovery - Tennis World USA",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaFdJaFhadnVXMjdzQkJfWUR4dXo1QUhNaGFoRTEwMXlMRUNwN295RFNUZERhNmRSS0RMX0xyZWd2MTNKZVF6M0liVTAzT0NOODFOZTJrb0Y3QjZ3QnJQZWlZODZiTUxEanNtd0VlOFU4cURMWGVFQVloSjRwM0RBU1ItZFgzcFZaZDkxY3B3M3hadC1HR2RIalh4QkhGbS1YOG1BZnRWXzRvdGVZLWVJZUp0QXd1b0hVVHQ5bGsxd2NXREM3Q0NZb1R1NGc?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -301,16 +361,6 @@
       "severity": 0.75
     },
     {
-      "title": "Emma Raducanu uses WTA rule to secure Australian Open place after injury layoff - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcDJnZEdnMTlnQ0ttYzcxUXFyOVBNcWp5bmdDbmdrVHZzTzFvZzVWQmJ5a1Z6VnhZSVgtMTFWSWFnSTdlUXJFRVg3QXVmbzhmNTU5R3lQS2NjcGhPSTZPZlpYcTVtTmJaYm1rX0pmYTlFcEVlN3h1LUFaVml2SmpYUTQtZDIxOHRMVXRUNXg4TEl6ZEo3bjgzVWZ0c0pLbHFEYkRzdHdYNXZjeWNFRFJ2dDFOc3hpZWtUY3c?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
       "title": "Rune targets first Grand Slam title in 2027 after Achilles injury return - 懂球帝",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRRm5oREVjSU9fSlBHeDgxbVU5bUtSa3MwNjZmMk91TlZUUGd6eHFFaGdTNl82Nm5Bbmd4ZzZkazJ3bUU0WmZyTHk4TWtzSTQ?oc=5",
       "summary": "",
@@ -321,28 +371,8 @@
       "severity": 0.75
     },
     {
-      "title": "Holger Rune faces Alexander Blockx at UTS Gothenburg after 11-month injury layoff - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwMEV2Z29Jc2lXcERrejVYeW5WS01vMFM2ZHE5TW9yTXE0S3dKN05MV21HaVA5SW1jYnZOTi14OFUxVG1zTlhhc1VkeHRxTDQ?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Mouratoglou: Jannik Sinner knee injury no career risk, backs Djokovic-style return - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16ZWNUYzdEUWM5SklHbjVIX2hXbW1idUgwXzFBQ3NpSjZtVEtQU0JnT2Rzcl9yZUFjWWlSS3NCNzBjVzV6eS13UkpWVWotTFE?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Alcaraz plans lighter 2027 schedule after wrist injury cost him Roland Garros and Wimbledon - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYc2Ztc1gxOENpem9TbEdkM0hwNzl5OVZSVEU1SWJFeURnOWdUeGFEVHZ1MTdsbHN6bDNxaFR3ME5yejhzbWdnZi1fa3A1Z0U?oc=5",
+      "title": "Holger Rune targets first Grand Slam title in 2027 after Achilles injury - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BNmdJdVFUYkppM24tY2Iwekh6bGdFdmV3TDVVU1BPV09uOTQyS09fbHdpMzRWOC1qRl9aTmZnekJnWlBvaGwySkJaMDROMW8?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -371,8 +401,8 @@
       "severity": 0.75
     },
     {
-      "title": "LE ULTIMISSIME. Il rientro di Miranda, l’infortunio di Vitik. E il solito rebus del \"9» - Il Resto del Carlino",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPel84blpldW1sU0hSdFdEbEJ1cE5Pci1YNEs2T0hMdFJTTWlnZzVjdGRTWkMwV2tnd1pXemo2Q0ZKQUxINng4Y04xZEplNXd1TzMzcUpZXzhCU005M1hISk1tUHV3amI0SFFRQkJWdjNpdlVyZV9aWmdsOUtOU2lKU0twV2hJdlg4a243N2pIS1lJZw?oc=5",
+      "title": "Sinner, l’infortunio al ginocchio oscura un record storico: meglio di Federer e Sampras. Jannik e Alcaraz “stangati” dall’ATP - Virgilio",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUhtQ21mOUJobXdzdjY1cktxczZEV1N1Z0FFbnFWd1VYNG1EdzRRdHpwMlhRTV9leUFFZzNZMkxWdjc3YzE1Tm91ODNheGRacTJtNV9ZVDVuVWFibXFkSVZMekpvMl9hUU95YW1fQ3ZxOWl5Rmk5SWFNc1BJVTA4OFZSdENGZVA3Z1A5YWxIRklmMld3VmluZUVBS3U2YW_SAaYBQVVfeXFMUHFwc1pZY09VXzlhQUJSaEdsY2RKdERqa0R5UXJ0LTdnR3ZXYndhQTR1S3Y5T3FsZ19tUXY5Yl9uVG0tc2d5X25BdWxsckRJWlRnQjNYeTFYQ2JVd3UzcVBrd1p2bEtMd1RPWm5PcU12d3AwS29wY0JxY0tVVjFLLXM1YWtQQXNwMjhqb0N6NUo0YjVacVExbVRyR0lQdldkZXU3S0JBZw?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -421,28 +451,8 @@
       "severity": 0.75
     },
     {
-      "title": "Sinner, l’infortunio al ginocchio oscura un record storico: meglio di Federer e Sampras. Jannik e Alcaraz “stangati” dall’ATP - Virgilio",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUhtQ21mOUJobXdzdjY1cktxczZEV1N1Z0FFbnFWd1VYNG1EdzRRdHpwMlhRTV9leUFFZzNZMkxWdjc3YzE1Tm91ODNheGRacTJtNV9ZVDVuVWFibXFkSVZMekpvMl9hUU95YW1fQ3ZxOWl5Rmk5SWFNc1BJVTA4OFZSdENGZVA3Z1A5YWxIRklmMld3VmluZUVBS3U2YW_SAaYBQVVfeXFMUHFwc1pZY09VXzlhQUJSaEdsY2RKdERqa0R5UXJ0LTdnR3ZXYndhQTR1S3Y5T3FsZ19tUXY5Yl9uVG0tc2d5X25BdWxsckRJWlRnQjNYeTFYQ2JVd3UzcVBrd1p2bEtMd1RPWm5PcU12d3AwS29wY0JxY0tVVjFLLXM1YWtQQXNwMjhqb0N6NUo0YjVacVExbVRyR0lQdldkZXU3S0JBZw?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
       "title": "Premier Padel Finals: Gemma Triay, che omaggio dopo l'infortunio - SuperTennis",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPam1nQ3l0WkNUNmdNWWp3M2Z6djg3WTdRblBCQ01pNDZVcDB6N3pCMmRiR2Y1azRuS1VmWXFXeUdmeXJRbDRWSHF6ZHhxMGlKc25xbmpHSlhPMU1JY2o5YTE2Ui1wSHlmNGRqTUt3XzBfSTFNelAxV0xST0l1TU5WY04yU1ZaTVZaRnNLemRQTURoMnZtd1ZDdFJ2NHg3eVhkeWNDNTZ3aFhHUQ?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Sci, infortunio per Martina Peterlini: rottura del crociato e stagione finita - Sky Sport",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlhteVE4RTcyS2JDbjkxR2NkTVdRdllCOTg1S3lDYzZGVC10cGNuc1FWMm1SMHRrbWJmQXBBZWw1VHRwUURJSk1EejJ5MUtsS2JiZHRZUG5sU3RfckI0QTdOT2JkZXdhU0FwYVhGTk90MzdNRHE0bW9Ia3pQeGNPeGJjbGN2TjEtN2ZCTXRR?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -461,6 +471,16 @@
       "severity": 0.75
     },
     {
+      "title": "LE ULTIMISSIME. Il rientro di Miranda, l’infortunio di Vitik. E il solito rebus del \"9» - Il Resto del Carlino",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPel84blpldW1sU0hSdFdEbEJ1cE5Pci1YNEs2T0hMdFJTTWlnZzVjdGRTWkMwV2tnd1pXemo2Q0ZKQUxINng4Y04xZEplNXd1TzMzcUpZXzhCU005M1hISk1tUHV3amI0SFFRQkJWdjNpdlVyZV9aWmdsOUtOU2lKU0twV2hJdlg4a243N2pIS1lJZw?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
       "title": "Gigante Val d’Isere, Pinheiro Braathen fa un altro sport: l’Italia sprofonda. Infortunio gravissimo per Haugan - Virgilio",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMWlsSUxKR2gxaGF6Mk4xay1DaTB0R2ZSUXJ2YzJ2VG9zb2p5OFRMZW1NdXlZaktnS3lKbTNKQy1JNXZDTkctZkJCUHRsUEtQNkdxQmw5clZlekxIYjBQUlhQaDhqa1VZWnA5VTVTY3ZvM3pveHN0dU52MExIT3hxQXpRdV91NUlmb2RUelNnbnVSc293eDdBSXJuYzZOdnpSeng40gGqAUFVX3lxTE1LeUQtMVFpN2l4SlZVMkV4eWhUNnQtUlVIRVJEMWQwQU5mdnBNUUo0TUJBS3Jrck5qUjRUd1FmVTJPRkJpZmpNSnRnWXlsN21CaHUwRVMybHVsczhEaVdEVV9IOUVmcFBLd1hibmdqcURlTkRSbGNKOFdmRDRkLVp4RUxqSGgtaTFGa0R4V1I3Y1NHc3RveTlUVmRIQVdjZWxxV29NdlBPSVRB?oc=5",
       "summary": "",
@@ -471,18 +491,8 @@
       "severity": 0.75
     },
     {
-      "title": "Martina Peterlini chiude la stagione: gravissimo infortunio al ginocchio - OA Sport",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTVFmUWh4YmMzOXIyMGlsY1BDRmZQZGpfclFuQ2pPVmRPdF9UU29ib3FjeTNpUUdIQy11TTNHTEY0SkR5TS1fbWVrVUdEZWI2ak1XUFhhaDh0ZHBvQ2tvMi15S2l4el93NF95N0dlYWs1WG9QVml3dGctRWlLV05qc0dnbEJYZ3N2V0hxd2EyVU1oV2Q4QVZxVDN4anowbDNBZnNLZWJB0gGrAUFVX3lxTE1WYU1sMHctOFRxVXUtN1ByRGlhRHYtdVltb0Y3OG1LNEdXMU43NWxHVllzVmtHUF9LZWZIWkJCWDNXWXVDOVBmOFR2YXFYWWktMjN1YTlDUzViN1l0NUFtUVIwZWtMZjlFU1V2LU4wdEc3Ml9HUTl3ZTJhOHg0dHJjODlIcUlIX1dzX3BTYWd3WUFOajJlOVR5RHczTzRqamdrNTlBZ0lpdDh0QQ?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Quando si è infortunato Sinner? Mouratoglou non ha dubbi: “Colpa di una caduta, ma non ha rimpianti” - OA Sport",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZGRlR0pkMDlsOXp1MGVwQ24yM0hpUWVRdXkxalNFQUMwZEU1U1BtbGdYX3BpUWJObHlmUUFJWmRmQXFmM1F2Z0MwdHVEN1Z3Qmlab3JJN1JwTUxoNmpZX0pKbFNkZm9ZckMyVTJ5Q2RPRE1aY3dVazRpMnZBWjZjY3lGNHdwckZaNndtWHlKTm53dHBtMEliWm50Qnk5UXlNa1NIUmw5R2RNajRsNHN1bGlnbWEyc1lJOEdzWURJV0VGdFVoLWfSAcsBQVVfeXFMUGZiOFU3LUhJMGJTZUo2djVkZnJZdXRtWTFSdGNrbWtkYnppeWFMdTZiX3NNN2ZndWJxMFpWVnNSVXhOdDd0elFibFdoajFpMWFNOUJVekFBdlBDa1VfWXc2Z3c2N1AxYUZwaXlCY09GYmNBd25zQkNjd0NLTzhGTmNFTzhHNUtzV3NKeW1NNndMaEFJTDJmaUFYNm85dlFqQ29URzU3SkxiVTdoOVRTX05SOEhOV05Eb3FURHhaUzlKVW4zcmllNlk0c0E?oc=5",
+      "title": "Juve, Yildiz torna tra i convocati per il Monza a più di tre mesi dal grave infortunio - Corriere dello Sport",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcjFUNnRyT2FHUTNLWHM3aEdqQmZyc3NrTFo1R0JMOUN4OXJBaU9BR1RWOER1OG5OVG5KenlmM2FsT1VQTktyc0NSUEpmR1FKRXMwbWxGTDZURU12dEozX2QwOExCdjhIZ0xlUk9wZmdpMmE3T0Rqd2lkSW5feHYzaXJKOXVjSk9mUklxNUJaYzFUUGdHSTRDeEhvVlUwY1NrWXhDWmdHOTZMdG5HUlNXdEV1MWdYeXFDN3cxWVVKMDlPZWlHR0pRbGtfOEpkM0xLbWpKOXZlU3Z4Q3FpZ0hrVFJwU2ZYZnpmTkQ1b1ZyaXNNRkQteHBn0gH6AUFVX3lxTE5jdldLMzUyVF9LSVZDU3dEVmJqOHRwNmg3X0FhWXJEcXdtYnFYMXExbWlnZWhxYWxmWHJzN3huYTVGaDA4M0xKanJpanc5UXdEQlV5RWJIX1JuenU4ZVVKV0pIdUFINjJBaVRlcm1lNkZpdzZlNnk3WVZRcnhHbV9GdkNCY2VHdVE5Mmcxdi16VFBZczVFQmhuM0RKMlI0bzJtdmZJaGlVZ3hCYkxLeDVkTjQzZkZOTE1FTnFnX3dkbVlzeWc5ZnBESk9XOEwtaUtHaURaQjA0SVZQaWIwdUJPanVWUGEtZnh6WUUtZ0ZsZVVBV1pRV2xYX3c?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -501,8 +511,8 @@
       "severity": 0.75
     },
     {
-      "title": "Brutta caduta per Alice Mollin a Beaver Creek: la dinamica, si teme un brutto infortunio - OA Sport",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU2xiQXR0RVplQWlLb1JLZ2Fwblo4WFBmZEdOTGJyNHVta0w3dGxiY0pQNk9WcldtbEVUZExreWt3dkZxSFhNOWVMN3RYY2ZucjJ0VEpoRnpGb0kySUhYTzhJb0tZYW9uc1FzdDZ1eVFPcmlIdzZ5eWw5c19NUjFvbVE0VE5PM1QzM1ByMDByeHYydE1UdllzZThCMXNRNVRpdDVJT2dKR0EwdzBqU29qVVhZZkVGMjFyQ0HSAb8BQVVfeXFMTnZ0cXNpQ0trN1RPWGxtYk10dEVaaGJUT2NYR1dNLTRHUUtHM1JleERhZjg2eksxekRGaEJmTzZnMDdkSW1MRDVjZkwzX0kzb01nUm0tQXlyTjJzOXpDa0twSHlQd2xaWUJ0TEZTZnZtOGVIR2M5VVIwZ05JSE5DOXVJdFlaQ2l5YXRaWTM1VFl1UVVqOVRRQ3Vrbm40R25Lb0NIVXoyLUlnTTdsUXNKLTRrU1R2Q2xHUE00UnpqZzA?oc=5",
+      "title": "Quando si è infortunato Sinner? Mouratoglou non ha dubbi: “Colpa di una caduta, ma non ha rimpianti” - OA Sport",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZGRlR0pkMDlsOXp1MGVwQ24yM0hpUWVRdXkxalNFQUMwZEU1U1BtbGdYX3BpUWJObHlmUUFJWmRmQXFmM1F2Z0MwdHVEN1Z3Qmlab3JJN1JwTUxoNmpZX0pKbFNkZm9ZckMyVTJ5Q2RPRE1aY3dVazRpMnZBWjZjY3lGNHdwckZaNndtWHlKTm53dHBtMEliWm50Qnk5UXlNa1NIUmw5R2RNajRsNHN1bGlnbWEyc1lJOEdzWURJV0VGdFVoLWfSAcsBQVVfeXFMUGZiOFU3LUhJMGJTZUo2djVkZnJZdXRtWTFSdGNrbWtkYnppeWFMdTZiX3NNN2ZndWJxMFpWVnNSVXhOdDd0elFibFdoajFpMWFNOUJVekFBdlBDa1VfWXc2Z3c2N1AxYUZwaXlCY09GYmNBd25zQkNjd0NLTzhGTmNFTzhHNUtzV3NKeW1NNndMaEFJTDJmaUFYNm85dlFqQ29URzU3SkxiVTdoOVRTX05SOEhOV05Eb3FURHhaUzlKVW4zcmllNlk0c0E?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
