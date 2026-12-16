@@ -10713,13 +10713,26 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": false,
+      "has_alert": true,
       "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "p_retire_boost": 0.135,
+      "category": "injury",
+      "headline": "Grave infortunio per Romane Miradoli: referto spaventoso che mette a rischio la carriera - OA Sport",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0xlSmh0aV9fWS1Gd1B1OUV1U0dpay1kYTJZTy0yQWVUdTkwR3VtUWRxSnFkaXplaVNFN21EdmhXQm5rc1JkdXFHR2xwVFNTRmZvUE9Yc2R0aVBndzA3RFV0TjNIOEJMU0hzdW9TbkllVXhVQThJejRxMkdYYnk4LW1VYVUwTFlBU3MyQXhfaDhMZ1J4ZktrajVwUm9sLWdpSHQxLWdDNmZSR0tRcUJjUjZhYjRIaTl5ekFv0gHAAUFVX3lxTE4yQXJ0ejRXZ0J5TkpRdE05ZWp3MndQN09FTWFxRFNlYmgzZjZLcVBBSU82dkRwQjJXMVJjT05tN3FJLTZ2eHVtWmIxZmdyQzB6MTBDUkdYZVJyWmNhN2RGSTVoWDc4VXhub01yNXhXcGpvbFp4eG04SldjSC1EQ2lWbTJyUDY0dUFhNmtWUGR4czVBT2gwWnBVdlZvX2hRbXN1MlZLbFQ4cHpZWTNjS29FbnJKTGZQV215b21UR1lnNA?oc=5",
+      "source": "gnews_injury_it",
+      "severity": 0.75,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "Grave infortunio per Romane Miradoli: referto spaventoso che mette a rischio la carriera - OA Sport",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0xlSmh0aV9fWS1Gd1B1OUV1U0dpay1kYTJZTy0yQWVUdTkwR3VtUWRxSnFkaXplaVNFN21EdmhXQm5rc1JkdXFHR2xwVFNTRmZvUE9Yc2R0aVBndzA3RFV0TjNIOEJMU0hzdW9TbkllVXhVQThJejRxMkdYYnk4LW1VYVUwTFlBU3MyQXhfaDhMZ1J4ZktrajVwUm9sLWdpSHQxLWdDNmZSR0tRcUJjUjZhYjRIaTl5ekFv0gHAAUFVX3lxTE4yQXJ0ejRXZ0J5TkpRdE05ZWp3MndQN09FTWFxRFNlYmgzZjZLcVBBSU82dkRwQjJXMVJjT05tN3FJLTZ2eHVtWmIxZmdyQzB6MTBDUkdYZVJyWmNhN2RGSTVoWDc4VXhub01yNXhXcGpvbFp4eG04SldjSC1EQ2lWbTJyUDY0dUFhNmtWUGR4czVBT2gwWnBVdlZvX2hRbXN1MlZLbFQ4cHpZWTNjS29FbnJKTGZQV215b21UR1lnNA?oc=5",
+          "source": "gnews_injury_it",
+          "category": "injury",
+          "severity": 0.75,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_b": {
       "has_alert": false,
@@ -10733,13 +10746,26 @@
     "news_alert": {
       "pick_side": "A",
       "pick": {
-        "has_alert": false,
+        "has_alert": true,
         "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "p_retire_boost": 0.135,
+        "category": "injury",
+        "headline": "Grave infortunio per Romane Miradoli: referto spaventoso che mette a rischio la carriera - OA Sport",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0xlSmh0aV9fWS1Gd1B1OUV1U0dpay1kYTJZTy0yQWVUdTkwR3VtUWRxSnFkaXplaVNFN21EdmhXQm5rc1JkdXFHR2xwVFNTRmZvUE9Yc2R0aVBndzA3RFV0TjNIOEJMU0hzdW9TbkllVXhVQThJejRxMkdYYnk4LW1VYVUwTFlBU3MyQXhfaDhMZ1J4ZktrajVwUm9sLWdpSHQxLWdDNmZSR0tRcUJjUjZhYjRIaTl5ekFv0gHAAUFVX3lxTE4yQXJ0ejRXZ0J5TkpRdE05ZWp3MndQN09FTWFxRFNlYmgzZjZLcVBBSU82dkRwQjJXMVJjT05tN3FJLTZ2eHVtWmIxZmdyQzB6MTBDUkdYZVJyWmNhN2RGSTVoWDc4VXhub01yNXhXcGpvbFp4eG04SldjSC1EQ2lWbTJyUDY0dUFhNmtWUGR4czVBT2gwWnBVdlZvX2hRbXN1MlZLbFQ4cHpZWTNjS29FbnJKTGZQV215b21UR1lnNA?oc=5",
+        "source": "gnews_injury_it",
+        "severity": 0.75,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "Grave infortunio per Romane Miradoli: referto spaventoso che mette a rischio la carriera - OA Sport",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0xlSmh0aV9fWS1Gd1B1OUV1U0dpay1kYTJZTy0yQWVUdTkwR3VtUWRxSnFkaXplaVNFN21EdmhXQm5rc1JkdXFHR2xwVFNTRmZvUE9Yc2R0aVBndzA3RFV0TjNIOEJMU0hzdW9TbkllVXhVQThJejRxMkdYYnk4LW1VYVUwTFlBU3MyQXhfaDhMZ1J4ZktrajVwUm9sLWdpSHQxLWdDNmZSR0tRcUJjUjZhYjRIaTl5ekFv0gHAAUFVX3lxTE4yQXJ0ejRXZ0J5TkpRdE05ZWp3MndQN09FTWFxRFNlYmgzZjZLcVBBSU82dkRwQjJXMVJjT05tN3FJLTZ2eHVtWmIxZmdyQzB6MTBDUkdYZVJyWmNhN2RGSTVoWDc4VXhub01yNXhXcGpvbFp4eG04SldjSC1EQ2lWbTJyUDY0dUFhNmtWUGR4czVBT2gwWnBVdlZvX2hRbXN1MlZLbFQ4cHpZWTNjS29FbnJKTGZQV215b21UR1lnNA?oc=5",
+            "source": "gnews_injury_it",
+            "category": "injury",
+            "severity": 0.75,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
       "opponent": {
         "has_alert": false,
@@ -10750,10 +10776,10 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": false,
+      "any_alert": true,
       "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "headline": "Grave infortunio per Romane Miradoli: referto spaventoso che mette a rischio la carriera - OA Sport",
+      "category": "injury"
     },
     "p_retire": 0.45,
     "retirement_context": {
@@ -57945,10 +57971,10 @@
       "headline": "Arab tennis in 2026: Jabeur's new chapter, Sherif's revival, rising stars and injury heartbreak - The National",
       "category": "injury"
     },
-    "p_retire": 0.27,
+    "p_retire": 0.405,
     "retirement_context": {
-      "player_injury_risk": 0.27,
-      "p_retire": 0.27,
+      "player_injury_risk": 0.405,
+      "p_retire": 0.405,
       "news_boost": 0.135
     }
   },
