@@ -58241,13 +58241,26 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": false,
+      "has_alert": true,
       "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "p_retire_boost": 0.135,
+      "category": "injury",
+      "headline": "NBA, non c'\u00e8 pace per Haliburton: nuovo infortunio contro Golden State. VIDEO - Sky Sport",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTI3dkkxeHhRX1QwLVJMT3NCMEdLT08zeGd2RWxqbTlsYnJQZFNWVllpTkRqbHBBYU1Qdmw5T1ZPOVR4V0pmVU5BaGJSaDIxYlo0Q1UwV0dzRGJJZkY4a3JHeVNkQnlDWllDTmxHQVhRWEdjaFpnc1VTRm9fSnhMUTVtZ3N0WURzMlE?oc=5",
+      "source": "gnews_injury_it",
+      "severity": 0.75,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "NBA, non c'\u00e8 pace per Haliburton: nuovo infortunio contro Golden State. VIDEO - Sky Sport",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTI3dkkxeHhRX1QwLVJMT3NCMEdLT08zeGd2RWxqbTlsYnJQZFNWVllpTkRqbHBBYU1Qdmw5T1ZPOVR4V0pmVU5BaGJSaDIxYlo0Q1UwV0dzRGJJZkY4a3JHeVNkQnlDWllDTmxHQVhRWEdjaFpnc1VTRm9fSnhMUTVtZ3N0WURzMlE?oc=5",
+          "source": "gnews_injury_it",
+          "category": "injury",
+          "severity": 0.75,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_b": {
       "has_alert": false,
@@ -58261,13 +58274,26 @@
     "news_alert": {
       "pick_side": "A",
       "pick": {
-        "has_alert": false,
+        "has_alert": true,
         "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "p_retire_boost": 0.135,
+        "category": "injury",
+        "headline": "NBA, non c'\u00e8 pace per Haliburton: nuovo infortunio contro Golden State. VIDEO - Sky Sport",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTI3dkkxeHhRX1QwLVJMT3NCMEdLT08zeGd2RWxqbTlsYnJQZFNWVllpTkRqbHBBYU1Qdmw5T1ZPOVR4V0pmVU5BaGJSaDIxYlo0Q1UwV0dzRGJJZkY4a3JHeVNkQnlDWllDTmxHQVhRWEdjaFpnc1VTRm9fSnhMUTVtZ3N0WURzMlE?oc=5",
+        "source": "gnews_injury_it",
+        "severity": 0.75,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "NBA, non c'\u00e8 pace per Haliburton: nuovo infortunio contro Golden State. VIDEO - Sky Sport",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTI3dkkxeHhRX1QwLVJMT3NCMEdLT08zeGd2RWxqbTlsYnJQZFNWVllpTkRqbHBBYU1Qdmw5T1ZPOVR4V0pmVU5BaGJSaDIxYlo0Q1UwV0dzRGJJZkY4a3JHeVNkQnlDWllDTmxHQVhRWEdjaFpnc1VTRm9fSnhMUTVtZ3N0WURzMlE?oc=5",
+            "source": "gnews_injury_it",
+            "category": "injury",
+            "severity": 0.75,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
       "opponent": {
         "has_alert": false,
@@ -58278,10 +58304,16 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": false,
+      "any_alert": true,
       "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "headline": "NBA, non c'\u00e8 pace per Haliburton: nuovo infortunio contro Golden State. VIDEO - Sky Sport",
+      "category": "injury"
+    },
+    "p_retire": 0.135,
+    "retirement_context": {
+      "player_injury_risk": 0.135,
+      "p_retire": 0.135,
+      "news_boost": 0.135
     }
   },
   {
