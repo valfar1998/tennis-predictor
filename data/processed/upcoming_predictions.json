@@ -10713,26 +10713,13 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": true,
+      "has_alert": false,
       "hard_block": false,
-      "p_retire_boost": 0.135,
-      "category": "injury",
-      "headline": "Grave infortunio per Romane Miradoli: referto spaventoso che mette a rischio la carriera - OA Sport",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0xlSmh0aV9fWS1Gd1B1OUV1U0dpay1kYTJZTy0yQWVUdTkwR3VtUWRxSnFkaXplaVNFN21EdmhXQm5rc1JkdXFHR2xwVFNTRmZvUE9Yc2R0aVBndzA3RFV0TjNIOEJMU0hzdW9TbkllVXhVQThJejRxMkdYYnk4LW1VYVUwTFlBU3MyQXhfaDhMZ1J4ZktrajVwUm9sLWdpSHQxLWdDNmZSR0tRcUJjUjZhYjRIaTl5ekFv0gHAAUFVX3lxTE4yQXJ0ejRXZ0J5TkpRdE05ZWp3MndQN09FTWFxRFNlYmgzZjZLcVBBSU82dkRwQjJXMVJjT05tN3FJLTZ2eHVtWmIxZmdyQzB6MTBDUkdYZVJyWmNhN2RGSTVoWDc4VXhub01yNXhXcGpvbFp4eG04SldjSC1EQ2lWbTJyUDY0dUFhNmtWUGR4czVBT2gwWnBVdlZvX2hRbXN1MlZLbFQ4cHpZWTNjS29FbnJKTGZQV215b21UR1lnNA?oc=5",
-      "source": "gnews_injury_it",
-      "severity": 0.75,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "Grave infortunio per Romane Miradoli: referto spaventoso che mette a rischio la carriera - OA Sport",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0xlSmh0aV9fWS1Gd1B1OUV1U0dpay1kYTJZTy0yQWVUdTkwR3VtUWRxSnFkaXplaVNFN21EdmhXQm5rc1JkdXFHR2xwVFNTRmZvUE9Yc2R0aVBndzA3RFV0TjNIOEJMU0hzdW9TbkllVXhVQThJejRxMkdYYnk4LW1VYVUwTFlBU3MyQXhfaDhMZ1J4ZktrajVwUm9sLWdpSHQxLWdDNmZSR0tRcUJjUjZhYjRIaTl5ekFv0gHAAUFVX3lxTE4yQXJ0ejRXZ0J5TkpRdE05ZWp3MndQN09FTWFxRFNlYmgzZjZLcVBBSU82dkRwQjJXMVJjT05tN3FJLTZ2eHVtWmIxZmdyQzB6MTBDUkdYZVJyWmNhN2RGSTVoWDc4VXhub01yNXhXcGpvbFp4eG04SldjSC1EQ2lWbTJyUDY0dUFhNmtWUGR4czVBT2gwWnBVdlZvX2hRbXN1MlZLbFQ4cHpZWTNjS29FbnJKTGZQV215b21UR1lnNA?oc=5",
-          "source": "gnews_injury_it",
-          "category": "injury",
-          "severity": 0.75,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_b": {
       "has_alert": false,
@@ -10746,26 +10733,13 @@
     "news_alert": {
       "pick_side": "A",
       "pick": {
-        "has_alert": true,
+        "has_alert": false,
         "hard_block": false,
-        "p_retire_boost": 0.135,
-        "category": "injury",
-        "headline": "Grave infortunio per Romane Miradoli: referto spaventoso che mette a rischio la carriera - OA Sport",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0xlSmh0aV9fWS1Gd1B1OUV1U0dpay1kYTJZTy0yQWVUdTkwR3VtUWRxSnFkaXplaVNFN21EdmhXQm5rc1JkdXFHR2xwVFNTRmZvUE9Yc2R0aVBndzA3RFV0TjNIOEJMU0hzdW9TbkllVXhVQThJejRxMkdYYnk4LW1VYVUwTFlBU3MyQXhfaDhMZ1J4ZktrajVwUm9sLWdpSHQxLWdDNmZSR0tRcUJjUjZhYjRIaTl5ekFv0gHAAUFVX3lxTE4yQXJ0ejRXZ0J5TkpRdE05ZWp3MndQN09FTWFxRFNlYmgzZjZLcVBBSU82dkRwQjJXMVJjT05tN3FJLTZ2eHVtWmIxZmdyQzB6MTBDUkdYZVJyWmNhN2RGSTVoWDc4VXhub01yNXhXcGpvbFp4eG04SldjSC1EQ2lWbTJyUDY0dUFhNmtWUGR4czVBT2gwWnBVdlZvX2hRbXN1MlZLbFQ4cHpZWTNjS29FbnJKTGZQV215b21UR1lnNA?oc=5",
-        "source": "gnews_injury_it",
-        "severity": 0.75,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "Grave infortunio per Romane Miradoli: referto spaventoso che mette a rischio la carriera - OA Sport",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0xlSmh0aV9fWS1Gd1B1OUV1U0dpay1kYTJZTy0yQWVUdTkwR3VtUWRxSnFkaXplaVNFN21EdmhXQm5rc1JkdXFHR2xwVFNTRmZvUE9Yc2R0aVBndzA3RFV0TjNIOEJMU0hzdW9TbkllVXhVQThJejRxMkdYYnk4LW1VYVUwTFlBU3MyQXhfaDhMZ1J4ZktrajVwUm9sLWdpSHQxLWdDNmZSR0tRcUJjUjZhYjRIaTl5ekFv0gHAAUFVX3lxTE4yQXJ0ejRXZ0J5TkpRdE05ZWp3MndQN09FTWFxRFNlYmgzZjZLcVBBSU82dkRwQjJXMVJjT05tN3FJLTZ2eHVtWmIxZmdyQzB6MTBDUkdYZVJyWmNhN2RGSTVoWDc4VXhub01yNXhXcGpvbFp4eG04SldjSC1EQ2lWbTJyUDY0dUFhNmtWUGR4czVBT2gwWnBVdlZvX2hRbXN1MlZLbFQ4cHpZWTNjS29FbnJKTGZQV215b21UR1lnNA?oc=5",
-            "source": "gnews_injury_it",
-            "category": "injury",
-            "severity": 0.75,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
       "opponent": {
         "has_alert": false,
@@ -10776,10 +10750,10 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": true,
+      "any_alert": false,
       "hard_block_pick": false,
-      "headline": "Grave infortunio per Romane Miradoli: referto spaventoso che mette a rischio la carriera - OA Sport",
-      "category": "injury"
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.45,
     "retirement_context": {
@@ -58215,26 +58189,13 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": true,
+      "has_alert": false,
       "hard_block": false,
-      "p_retire_boost": 0.135,
-      "category": "injury",
-      "headline": "NBA, non c'\u00e8 pace per Haliburton: nuovo infortunio contro Golden State. VIDEO - Sky Sport",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTI3dkkxeHhRX1QwLVJMT3NCMEdLT08zeGd2RWxqbTlsYnJQZFNWVllpTkRqbHBBYU1Qdmw5T1ZPOVR4V0pmVU5BaGJSaDIxYlo0Q1UwV0dzRGJJZkY4a3JHeVNkQnlDWllDTmxHQVhRWEdjaFpnc1VTRm9fSnhMUTVtZ3N0WURzMlE?oc=5",
-      "source": "gnews_injury_it",
-      "severity": 0.75,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "NBA, non c'\u00e8 pace per Haliburton: nuovo infortunio contro Golden State. VIDEO - Sky Sport",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTI3dkkxeHhRX1QwLVJMT3NCMEdLT08zeGd2RWxqbTlsYnJQZFNWVllpTkRqbHBBYU1Qdmw5T1ZPOVR4V0pmVU5BaGJSaDIxYlo0Q1UwV0dzRGJJZkY4a3JHeVNkQnlDWllDTmxHQVhRWEdjaFpnc1VTRm9fSnhMUTVtZ3N0WURzMlE?oc=5",
-          "source": "gnews_injury_it",
-          "category": "injury",
-          "severity": 0.75,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_b": {
       "has_alert": false,
@@ -58248,26 +58209,13 @@
     "news_alert": {
       "pick_side": "A",
       "pick": {
-        "has_alert": true,
+        "has_alert": false,
         "hard_block": false,
-        "p_retire_boost": 0.135,
-        "category": "injury",
-        "headline": "NBA, non c'\u00e8 pace per Haliburton: nuovo infortunio contro Golden State. VIDEO - Sky Sport",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTI3dkkxeHhRX1QwLVJMT3NCMEdLT08zeGd2RWxqbTlsYnJQZFNWVllpTkRqbHBBYU1Qdmw5T1ZPOVR4V0pmVU5BaGJSaDIxYlo0Q1UwV0dzRGJJZkY4a3JHeVNkQnlDWllDTmxHQVhRWEdjaFpnc1VTRm9fSnhMUTVtZ3N0WURzMlE?oc=5",
-        "source": "gnews_injury_it",
-        "severity": 0.75,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "NBA, non c'\u00e8 pace per Haliburton: nuovo infortunio contro Golden State. VIDEO - Sky Sport",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTI3dkkxeHhRX1QwLVJMT3NCMEdLT08zeGd2RWxqbTlsYnJQZFNWVllpTkRqbHBBYU1Qdmw5T1ZPOVR4V0pmVU5BaGJSaDIxYlo0Q1UwV0dzRGJJZkY4a3JHeVNkQnlDWllDTmxHQVhRWEdjaFpnc1VTRm9fSnhMUTVtZ3N0WURzMlE?oc=5",
-            "source": "gnews_injury_it",
-            "category": "injury",
-            "severity": 0.75,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
       "opponent": {
         "has_alert": false,
@@ -58278,10 +58226,10 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": true,
+      "any_alert": false,
       "hard_block_pick": false,
-      "headline": "NBA, non c'\u00e8 pace per Haliburton: nuovo infortunio contro Golden State. VIDEO - Sky Sport",
-      "category": "injury"
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.27,
     "retirement_context": {
