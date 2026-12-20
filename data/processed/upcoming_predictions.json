@@ -2712,7 +2712,8 @@
         "news: withdrawal \u2014 Stagione finita per Bublik? Il kazako svela i tempi di recupero dopo il ritiro all\u2019ATP Almaty 2026 - Lottomatica.Sport",
         "news: withdrawal \u2014 Stagione finita per Bublik? Il kazako svela i tempi di recupero dopo il ritiro all\u2019ATP Almaty 2026 - Lottomatica.Sport",
         "news: withdrawal \u2014 Stagione finita per Bublik? Il kazako svela i tempi di recupero dopo il ritiro all\u2019ATP Almaty 2026 - Lottomatica.Sport",
-        "news: withdrawal \u2014 Stagione finita per Bublik? Il kazako svela i tempi di recupero dopo il ritiro all\u2019ATP Almaty 2026 - Lottomatica.Sport"
+        "news: withdrawal \u2014 Stagione finita per Bublik? Il kazako svela i tempi di recupero dopo il ritiro all\u2019ATP Almaty 2026 - Lottomatica.Sport",
+        "news: withdrawal \u2014 Stan Wawrinka svela i progetti dopo il ritiro: \u00abSci, fondue e vino\u00bb. Quale il pi\u00f9 bel ricordo dei suoi genitori? - blue News"
       ],
       "review_reasons": []
     },
@@ -2745,13 +2746,26 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": false,
-      "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "has_alert": true,
+      "hard_block": true,
+      "p_retire_boost": 0.2304,
+      "category": "withdrawal",
+      "headline": "Stan Wawrinka svela i progetti dopo il ritiro: \u00abSci, fondue e vino\u00bb. Quale il pi\u00f9 bel ricordo dei suoi genitori? - blue News",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdWVaY0lFc05nRzV5UWIzUGpqMGtSRjBjRHRfdzFQZW5KQjF5MmJuUFhfN0ozV29IYlBSczNEaU1NWjFWMFU2bTBZMWVmaXBnRndqNHNlQ2lVTV9ZenNzMENuYno1MTdlX2lYd1N1YTkydVlTUUlCVVJHbWJ0MExsazBMOWVxbklzVVc5Ui1UeTgyUExQaTJTcFR0SlVMbDVoWHZfUnpvbExVWGt5ZGNJUnBWZmRSOVdDaGNDWXFlSThQVzlYRVpjU1lTc3BQT2Z6QzV6RXJRUXc4MXBoS0g0Vk1MUno0N0RRVVB3eQ?oc=5",
+      "source": "gnews_injury_it",
+      "severity": 0.92,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "Stan Wawrinka svela i progetti dopo il ritiro: \u00abSci, fondue e vino\u00bb. Quale il pi\u00f9 bel ricordo dei suoi genitori? - blue News",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdWVaY0lFc05nRzV5UWIzUGpqMGtSRjBjRHRfdzFQZW5KQjF5MmJuUFhfN0ozV29IYlBSczNEaU1NWjFWMFU2bTBZMWVmaXBnRndqNHNlQ2lVTV9ZenNzMENuYno1MTdlX2lYd1N1YTkydVlTUUlCVVJHbWJ0MExsazBMOWVxbklzVVc5Ui1UeTgyUExQaTJTcFR0SlVMbDVoWHZfUnpvbExVWGt5ZGNJUnBWZmRSOVdDaGNDWXFlSThQVzlYRVpjU1lTc3BQT2Z6QzV6RXJRUXc4MXBoS0g0Vk1MUno0N0RRVVB3eQ?oc=5",
+          "source": "gnews_injury_it",
+          "category": "withdrawal",
+          "severity": 0.92,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_b": {
       "has_alert": false,
@@ -2765,13 +2779,26 @@
     "news_alert": {
       "pick_side": "A",
       "pick": {
-        "has_alert": false,
-        "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "has_alert": true,
+        "hard_block": true,
+        "p_retire_boost": 0.2304,
+        "category": "withdrawal",
+        "headline": "Stan Wawrinka svela i progetti dopo il ritiro: \u00abSci, fondue e vino\u00bb. Quale il pi\u00f9 bel ricordo dei suoi genitori? - blue News",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdWVaY0lFc05nRzV5UWIzUGpqMGtSRjBjRHRfdzFQZW5KQjF5MmJuUFhfN0ozV29IYlBSczNEaU1NWjFWMFU2bTBZMWVmaXBnRndqNHNlQ2lVTV9ZenNzMENuYno1MTdlX2lYd1N1YTkydVlTUUlCVVJHbWJ0MExsazBMOWVxbklzVVc5Ui1UeTgyUExQaTJTcFR0SlVMbDVoWHZfUnpvbExVWGt5ZGNJUnBWZmRSOVdDaGNDWXFlSThQVzlYRVpjU1lTc3BQT2Z6QzV6RXJRUXc4MXBoS0g0Vk1MUno0N0RRVVB3eQ?oc=5",
+        "source": "gnews_injury_it",
+        "severity": 0.92,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "Stan Wawrinka svela i progetti dopo il ritiro: \u00abSci, fondue e vino\u00bb. Quale il pi\u00f9 bel ricordo dei suoi genitori? - blue News",
+            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdWVaY0lFc05nRzV5UWIzUGpqMGtSRjBjRHRfdzFQZW5KQjF5MmJuUFhfN0ozV29IYlBSczNEaU1NWjFWMFU2bTBZMWVmaXBnRndqNHNlQ2lVTV9ZenNzMENuYno1MTdlX2lYd1N1YTkydVlTUUlCVVJHbWJ0MExsazBMOWVxbklzVVc5Ui1UeTgyUExQaTJTcFR0SlVMbDVoWHZfUnpvbExVWGt5ZGNJUnBWZmRSOVdDaGNDWXFlSThQVzlYRVpjU1lTc3BQT2Z6QzV6RXJRUXc4MXBoS0g0Vk1MUno0N0RRVVB3eQ?oc=5",
+            "source": "gnews_injury_it",
+            "category": "withdrawal",
+            "severity": 0.92,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
       "opponent": {
         "has_alert": false,
@@ -2782,16 +2809,16 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": false,
-      "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "any_alert": true,
+      "hard_block_pick": true,
+      "headline": "Stan Wawrinka svela i progetti dopo il ritiro: \u00abSci, fondue e vino\u00bb. Quale il pi\u00f9 bel ricordo dei suoi genitori? - blue News",
+      "category": "withdrawal"
     },
     "p_retire": 0.45,
     "retirement_context": {
       "player_injury_risk": 0.45,
       "p_retire": 0.45,
-      "news_boost": 0.135
+      "news_boost": 0.2304
     },
     "shadow": false,
     "news_hard_block": true
@@ -33007,7 +33034,8 @@
         "news: withdrawal \u2014 Stagione finita per Bublik? Il kazako svela i tempi di recupero dopo il ritiro all\u2019ATP Almaty 2026 - Lottomatica.Sport",
         "news: withdrawal \u2014 Stagione finita per Bublik? Il kazako svela i tempi di recupero dopo il ritiro all\u2019ATP Almaty 2026 - Lottomatica.Sport",
         "news: withdrawal \u2014 Stagione finita per Bublik? Il kazako svela i tempi di recupero dopo il ritiro all\u2019ATP Almaty 2026 - Lottomatica.Sport",
-        "news: withdrawal \u2014 Stagione finita per Bublik? Il kazako svela i tempi di recupero dopo il ritiro all\u2019ATP Almaty 2026 - Lottomatica.Sport"
+        "news: withdrawal \u2014 Stagione finita per Bublik? Il kazako svela i tempi di recupero dopo il ritiro all\u2019ATP Almaty 2026 - Lottomatica.Sport",
+        "news: withdrawal \u2014 Stan Wawrinka svela i progetti dopo il ritiro: \u00abSci, fondue e vino\u00bb. Quale il pi\u00f9 bel ricordo dei suoi genitori? - blue News"
       ],
       "review_reasons": []
     },
@@ -33040,13 +33068,26 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": false,
-      "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "has_alert": true,
+      "hard_block": true,
+      "p_retire_boost": 0.2304,
+      "category": "withdrawal",
+      "headline": "Stan Wawrinka svela i progetti dopo il ritiro: \u00abSci, fondue e vino\u00bb. Quale il pi\u00f9 bel ricordo dei suoi genitori? - blue News",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdWVaY0lFc05nRzV5UWIzUGpqMGtSRjBjRHRfdzFQZW5KQjF5MmJuUFhfN0ozV29IYlBSczNEaU1NWjFWMFU2bTBZMWVmaXBnRndqNHNlQ2lVTV9ZenNzMENuYno1MTdlX2lYd1N1YTkydVlTUUlCVVJHbWJ0MExsazBMOWVxbklzVVc5Ui1UeTgyUExQaTJTcFR0SlVMbDVoWHZfUnpvbExVWGt5ZGNJUnBWZmRSOVdDaGNDWXFlSThQVzlYRVpjU1lTc3BQT2Z6QzV6RXJRUXc4MXBoS0g0Vk1MUno0N0RRVVB3eQ?oc=5",
+      "source": "gnews_injury_it",
+      "severity": 0.92,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "Stan Wawrinka svela i progetti dopo il ritiro: \u00abSci, fondue e vino\u00bb. Quale il pi\u00f9 bel ricordo dei suoi genitori? - blue News",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdWVaY0lFc05nRzV5UWIzUGpqMGtSRjBjRHRfdzFQZW5KQjF5MmJuUFhfN0ozV29IYlBSczNEaU1NWjFWMFU2bTBZMWVmaXBnRndqNHNlQ2lVTV9ZenNzMENuYno1MTdlX2lYd1N1YTkydVlTUUlCVVJHbWJ0MExsazBMOWVxbklzVVc5Ui1UeTgyUExQaTJTcFR0SlVMbDVoWHZfUnpvbExVWGt5ZGNJUnBWZmRSOVdDaGNDWXFlSThQVzlYRVpjU1lTc3BQT2Z6QzV6RXJRUXc4MXBoS0g0Vk1MUno0N0RRVVB3eQ?oc=5",
+          "source": "gnews_injury_it",
+          "category": "withdrawal",
+          "severity": 0.92,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_b": {
       "has_alert": false,
@@ -33060,13 +33101,26 @@
     "news_alert": {
       "pick_side": "A",
       "pick": {
-        "has_alert": false,
-        "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "has_alert": true,
+        "hard_block": true,
+        "p_retire_boost": 0.2304,
+        "category": "withdrawal",
+        "headline": "Stan Wawrinka svela i progetti dopo il ritiro: \u00abSci, fondue e vino\u00bb. Quale il pi\u00f9 bel ricordo dei suoi genitori? - blue News",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdWVaY0lFc05nRzV5UWIzUGpqMGtSRjBjRHRfdzFQZW5KQjF5MmJuUFhfN0ozV29IYlBSczNEaU1NWjFWMFU2bTBZMWVmaXBnRndqNHNlQ2lVTV9ZenNzMENuYno1MTdlX2lYd1N1YTkydVlTUUlCVVJHbWJ0MExsazBMOWVxbklzVVc5Ui1UeTgyUExQaTJTcFR0SlVMbDVoWHZfUnpvbExVWGt5ZGNJUnBWZmRSOVdDaGNDWXFlSThQVzlYRVpjU1lTc3BQT2Z6QzV6RXJRUXc4MXBoS0g0Vk1MUno0N0RRVVB3eQ?oc=5",
+        "source": "gnews_injury_it",
+        "severity": 0.92,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "Stan Wawrinka svela i progetti dopo il ritiro: \u00abSci, fondue e vino\u00bb. Quale il pi\u00f9 bel ricordo dei suoi genitori? - blue News",
+            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdWVaY0lFc05nRzV5UWIzUGpqMGtSRjBjRHRfdzFQZW5KQjF5MmJuUFhfN0ozV29IYlBSczNEaU1NWjFWMFU2bTBZMWVmaXBnRndqNHNlQ2lVTV9ZenNzMENuYno1MTdlX2lYd1N1YTkydVlTUUlCVVJHbWJ0MExsazBMOWVxbklzVVc5Ui1UeTgyUExQaTJTcFR0SlVMbDVoWHZfUnpvbExVWGt5ZGNJUnBWZmRSOVdDaGNDWXFlSThQVzlYRVpjU1lTc3BQT2Z6QzV6RXJRUXc4MXBoS0g0Vk1MUno0N0RRVVB3eQ?oc=5",
+            "source": "gnews_injury_it",
+            "category": "withdrawal",
+            "severity": 0.92,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
       "opponent": {
         "has_alert": false,
@@ -33077,16 +33131,16 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": false,
-      "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "any_alert": true,
+      "hard_block_pick": true,
+      "headline": "Stan Wawrinka svela i progetti dopo il ritiro: \u00abSci, fondue e vino\u00bb. Quale il pi\u00f9 bel ricordo dei suoi genitori? - blue News",
+      "category": "withdrawal"
     },
     "p_retire": 0.45,
     "retirement_context": {
       "player_injury_risk": 0.45,
       "p_retire": 0.45,
-      "news_boost": 0.135
+      "news_boost": 0.2304
     },
     "shadow": false,
     "news_hard_block": true
