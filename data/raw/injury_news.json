@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-21T11:22:18.586137+00:00",
-  "n_items": 57,
+  "fetched_at": "2026-12-21T22:56:09.917153+00:00",
+  "n_items": 62,
   "n_raw": 130,
   "errors": [
     "espn_tennis: fetch failed",
@@ -21,6 +21,16 @@
       "severity": 0.95
     },
     {
+      "title": "Berrettini withdraws from the 2027 Australian Open: “The elbow injury is still not 100%” - Tennis Majors",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGdHS0JzU0gwWndwRndkX3NlNy1maEJsdkh3WjRDMk9ieWJTYkhOejJDd1l6cG5jTU5ETkk1MTI1TlcwQ210cmxKSno5cHFGNnVpYnNIWjBDaVB2ZlpMZ2J1RkJZcVMwMjhSTzdvX0NSV3FRaHQtZ0pXYmJ3OU5vYktuRTJ2TDFVT3Y2NGJHcjdCcnQxczFDZko5TTZqSE1LZ1VFX0NlX1RTZlVQMjBLTlIwOHRnLUlLX2JaTnRWTTIxSnhibTctVg?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "withdrawal",
+      "severity": 0.95
+    },
+    {
       "title": "Italy's Berrettini withdraws from Australian Open - Reuters",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaDZqVGp5MVphU2szSHptaHU3NlJheVVQUENkQmFKRFE5djVObWRPc01KOEdfRHNvb04zNzZhZ190bDJDYTk2Z3Fab0ZTTXlMNVVjcG5yT1hwSWJ0Q1BnNHZYNGJMMy04dmhLWldEV2plOF9DeTdhQzJlVHB1MENCd2J6c3B3R3VYVkFadlIzeF8yNUdGSzVaWA?oc=5",
       "summary": "",
@@ -31,8 +41,8 @@
       "severity": 0.95
     },
     {
-      "title": "Tennis-Italy's Berrettini withdraws from Australian Open - The Daily News | Texas' Oldest Newspaper",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTnhYTnZURDdQam8teWZ0R3B6WFB5NENnTndkSVY1QTJDdXdGd3ZlWW5xUjFtWDEtbEdFZGtqRXZkVm5hZ3FiSkR3LTAzeHVCeWJ0dU1nNUE1Vm55ZG1QREtvbVdHQnUwTmszWlpzZHJ5eDFWUHNYNi1UenF6VWJJd2hjTFhIaVNMdGE0QVVMZ09QNk1GbzRBM3BBZ2tGQWIyaHZ6MFdwUzduU0xSVktJYm9EZWhXS01EdEJWWmlMQnBRTlUzRkJWMjhWcWoxb0JsbmEzVDFkdXBxblMwOHlyNWtLaUg?oc=5",
+      "title": "Taylor Fritz Withdraws from Six Kings Slam - Tennis Now",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OMXAxNU52OURjRVlqZ1NrWXU5cmxRNGJHQ25PR0dmNnRSbTdxbzV1MUdvSnNISVg4LU1laTQweUVmNVU3T2x6Rzc0NXdzM0VCWlN3WmtSMUZoS2laMjFlYTU3MGJLWXBDNTZzLTBFNEZaVmc?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -81,8 +91,38 @@
       "severity": 0.95
     },
     {
+      "title": "Beleaguered Six Kings Slam suffers double blow as two more ATP stars pull out - Tennis365",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR0QwMVZCaUhlX1U1ZXVrdHRoTVZORjlTbklNOW9Xd3RvVmZqUm1UMkZ2SkpWWi0zSFc4SnBiX3lzU0Z2UXgxbEVTN3dVSlVCZ1hRWDVMd002U2p0YWVBdzlHOE9EeU1YZzdWWnBWZ0JtNERQYWtzOXNLa0pLSFh2U2IwRXhhN2dFaWdQZ2VSLXo3SmsybXRWc1JEbzN3QVhDYzJsVE8yLWJhbk0?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "withdrawal",
+      "severity": 0.92
+    },
+    {
+      "title": "Six Kings Slam 2026, forfait di Sinner e De Minaur: Lorenzo Musetti vola a Riyadh - Sportface.it",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa05NRjVWa1VWbUhKak5RaERoN1pQZ2RmT2xrX1JxUHhvWmRpdzRnOTI4ZHBIYUpZMExoSjNMa1Z2NUJJQmlUSTZXbFIzdUhaeGFNYXRweU11SEtUbzY3R2Z2NzdOS19rby1kTXVFenhObE44V0dSQWtjanlobXlnbmdhTjVqbXBHOVY1cFltRnBVRGZNN3QtVS1WQnUwYWZnYjYtdWhYdmZyenlz?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "withdrawal",
+      "severity": 0.92
+    },
+    {
       "title": "Le ragioni del forfait di Sinner a Montreal - SuperTennis",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM3FqbUUzaU9vcFp6aEhTQ2xqeldBa0tueFFhVlBQZlBicDVJUHJ1WWhSYm5QQXR5eVVwTHlOTUlMMThBaU1JaVU1empEWUxDdkhOalhYaXEybVRpX3ZkMUtpN3NCMTlXMS1kX1pWdFhkckszWmpLREJYYllxd1dmNzhDSEc5Z3hwTGJHazZOX1pOWDZfYlkwX090dDliODFNM1hGaENLNTcxMW9PNlJYOENHSDA4ZWZhT1FVbjE3b09xSmVrTDE3SlJrb3pDOTZYSE5ERkQyVUY?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "withdrawal",
+      "severity": 0.92
+    },
+    {
+      "title": "Fritz rinuncia al SixKingsSlam, infortunio in allenamento: anche De Minaur verso il forfait, Musetti al suo posto - Il Tennis Italiano",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSUpmVmFWR1BBSHZHSXBLU0ozYjJ1T1N1T2JOSXNiLWFaWERXWExoMW5sczl0a2ZJVEVfZ2dGa1AxX0RvYlpvdlJ4aFE1eHBLWVF0bFpiYnVQdC1NcTFKNHNIVDVwM1F0cnJudlVvSXJRY3pTd0wwZ2hBMVBGVDhQVFNaUnZTLTAtRFlWZ3NzYlpYM2ZlbTdWaXFzTHE2clpVMmVNVXYyWEJWYzA4SGhRRFhLU1hZZUFrYzBHRVZwMThKUmY2YmpsZTBOVTFJeVBMeHZLX3FCaUw?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -101,16 +141,6 @@
       "severity": 0.92
     },
     {
-      "title": "Napoli, squadra in ritiro anticipato prima dell'Atalanta - Sky Sport",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS1NmN2xmRGhFekpIcF91M2E3TE5EWnZrcWhhWXN5ZmxVbTd5Yko3RndGNnM3T2JWT3k2a2F1bGxCNVQ0Q09WZ0FSZ21PQnAzcnE2Tk1jTjFtbE1BUnFQOFJnSml4UElMWUFldjZVMXY1YldEUlNzTVRxcXRuTTBBcE9HMzJZdTlJQ1lmcVUtUFFSX1h5eUN5MnBn?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.92
-    },
-    {
       "title": "Napoli in ritiro, Allegri sul filo: la verità su Tudor, Pioli e Conceição - Corriere dello Sport",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSXY2RUthZFRaRHFmekx5aC10TkZKbGEzVjlDWlhwOE9rSTF1dG94cURPR05pM2JOM04zYzNaektQRGdGcm5TdjhQelJNaEFaeExuUTlXRFBDR19MRjloLUo0Z1c5dWZzR1BNWUVFRm9EWnpQcFR3Rlhzdk9IRlhOZFpJcVRsdXBYOUNiemlYWG5XbXBTNTlSQ1piSmVpa2VndWtqa2h2UDNQZDBPbjJsam15a3JtRmNxMzlSMHRmN1Q2SUwtTnRVZkptMDlTS2NkMU5odjI3VVB5eFJXQTdFUGRFONIB5gFBVV95cUxOak0yOEJsY2s1TmxyallqbXNING1RT2NrOU1mYzlvMEw3d29xTndWU1REXzdReXFVUlp2YjNjQ2praXVDYzhyYmNMbzlKcDVsc1JiN1VVVy0wZEZQUzVZUUw4ZjJfZXRhX1JXdTZlMnBiYURTS2NYaGtCNmZEVTBUQXNNWGI4ZkxCeFNPTXNCT1BIUktDbEw0cTE1NmpEaWZRLUUzU09XSWRTYUtUbFB6WjNXSnVFb2RfOTlGZ3pCQVlDcWR3dnR4NnBVWUcyYnM5SHcxdWlWdVFrWW1VejVQMUZTbnk2QQ?oc=5",
       "summary": "",
@@ -121,38 +151,8 @@
       "severity": 0.92
     },
     {
-      "title": "Giovanni Franzoni dà forfait per la Val Gardena: un infortunio inatteso lo costringe ai box - OA Sport",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPblBvdE1xTlMwZE90TWxwcko2RGhpakFwXzJpWUFmNk9IeDYtYkJIOU02NFFSUGw4dFhrNHNtQWRpWUVsbTd4R2wxNTdjWTRhYi0zVzM1QmhiNEpFNmVIbmlmcFF6TUZkYlpidmVFMkxXN0taMnlzMnVsaFRUMEMtZmw0cDFoNnd3UWd6MHp0VDV2aG4ycDN3ZWpJSWxLR05YbkY5QUxmaEl2VHB6RVBaQjBzTmJvaXIxT2lYSXNJUdIBxAFBVV95cUxNR1dyYmdVNllKUUlCWm9CU0w3MVl0UUZ4T2xvTEdFUnozMmNvamdUd0JQd1FDc1lOelBmYWVSZEFNSl9EMFdrTEtlUF9mQWRYYmJITFNwRXNTOTRUYWlwQVhmMmhybnIwT1gwMEZjUDBWNGpwS2tKQ05NRGN3X2dtRDBsak9zOTZrVFlpVGgxUGQzdFFkRGJCY0tpdDh6bGFVNkRVTTVkbDRDUEZPaXZxZmktM0VNd0Y1SFF3TjdkQnpOdFZ5?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.92
-    },
-    {
-      "title": "Australian Open, c’è il forfait di Matteo Berrettini: “Gomito non ancora al 100%” - il Giornale",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVnBwcVJNOTExUVVjOUZfTTR1ZGI3UGVzZEhVR2wyNFhISnk0and0STFVNnJkcVQtU1I1TG1RQUlYYVJxU2E5cjJTVjk3eTNwdkxnZlBGVmpMdlBySXRPQ1h4Q2N4WDU4TVMwX2luaEZIMjN0cmF3NmxremtWYk1kUG9lOFdLeVBWaURTOHhJT2FneXRRZWtpQl9GWlBJYUZuSG5jam5RYVU1aHllYndKYUtOdjA?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.92
-    },
-    {
-      "title": "Australian Open, Berrettini dà forfait: \"Il gomito non è ancora al 100%, ho bisogno di più riposo\" - Ubitennis",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOEpxY09EMExpdUJCelJNZnNNWnphaEJsWTUwZDg0SHJuR2RmZ3pFQVRQUURDNlhwcEdmWWdjY05yX1dXWk5ZTHRHc2s0bmo0bDlYVF9hOEUzbzIxNDBLUkNEX2JYOTJ5cF9UejdYY2RXNG5pcE4ya1RUWU5XazJvRlhmQVFvZ0FEUmVZY3UwMS1UdElydzRFRXZsMWtWLWpKa0tNVGtZMFVSbmlDQXdZa243d19tV0laaHJPa2ppQmxFcEpjZmlCTFE2NTN3S3Vt?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.92
-    },
-    {
-      "title": "Stan Wawrinka svela i progetti dopo il ritiro: «Sci, fondue e vino». Quale il più bel ricordo dei suoi genitori? - blue News",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdWVaY0lFc05nRzV5UWIzUGpqMGtSRjBjRHRfdzFQZW5KQjF5MmJuUFhfN0ozV29IYlBSczNEaU1NWjFWMFU2bTBZMWVmaXBnRndqNHNlQ2lVTV9ZenNzMENuYno1MTdlX2lYd1N1YTkydVlTUUlCVVJHbWJ0MExsazBMOWVxbklzVVc5Ui1UeTgyUExQaTJTcFR0SlVMbDVoWHZfUnpvbExVWGt5ZGNJUnBWZmRSOVdDaGNDWXFlSThQVzlYRVpjU1lTc3BQT2Z6QzV6RXJRUXc4MXBoS0g0Vk1MUno0N0RRVVB3eQ?oc=5",
+      "title": "Rafa Nadal torna in campo due anni dopo il ritiro: contro chi giocherà e la data - Corriere dello Sport",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONjRMeXE5Y2J3bXRzaGRnNXYxQkMzUk9ucXNpb0ljM1RoVFdjS1Jtd2RJcDVxSVMwTzdHWVhQRGZkbjZDVkE2cGFwU1B3MlFvX1VzQVozakZoZHpxbW9Xa3EyRkUwVlhPajFoLVUteXd5SVRoZFQwNF9vZ0M4WnM5elZrak1Ecy00SllXTHFCVEtqZTI4RHFjWFVPaVB2bGsySWdIYVN4RHRsckszcFlZSzU0UDh2LUtfT2F0LXJUbGJfakV6NVUyN0lnU09aYkNSN3Y0Ul91anBFM2JkZ1HSAeABQVVfeXFMTnJscTM2VWMxVUpNbFoxbDZJWkE2XzZnaEhzTUJJcXpEbF9PRFJ5X1h3N2JTa2V4RGVWaDV5TTlmRFdtaDByU3dJc0Q3NXlTcENSR3llSi1UNWFPbGxsN09jVXVjaTByemN5WG1pTkRDV09mTkVvV1NjSGVlT0R2LUY5bFBUNUxhTDlMRlpQZnhLV0xHOHo2ZThKMzRlb29hZGVmdnp4VnN1TU1XbF9CRkJER1FBai1LaUZ5Y1Y2QTBhYzFTaExMWElhZzZXMFRmOGs0NERSRHFSRmxmOHV3QTE?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -171,8 +171,8 @@
       "severity": 0.92
     },
     {
-      "title": "Acerbi lascia il calcio giocato: il difensore ha annunciato il ritiro - Corriere dello Sport",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWUxFdlkzTGs4QndDT3BrdlVFSUxqS1REQXlpTHBnUGY5RjBWXzlCZmlKS1g0ZXJQTU5tN0lZX2pDYXRaeDhtU2Rsdi1DZFRHNXVieDI3WHdiZnVXT0JoNGUxZ2FNVjBNRHBoUDRsaVIzMGtNbGZpWWJTQnpUUlNVWUhVMDFrN3U2SnVLbmVpb3hQZlhFVFB1bDZjeU12S0xhRlQ0N0lIaUZteVlvdzdjdjA0NmNnMS11anJQempkcGQxWWdWSm91OG5TMy1XWTRB0gHTAUFVX3lxTE9VMU5NS1dMcnQ1WVhYRzhud1RQTUFfZzNzRXFLZVVZT1o2SFQxSUYtUGJTa2tJWGVlc3VFTkZJakhXYkVEdG00dFdJenRma3dmb0VvZ1NmeFBPLXN0b0lZQzN0UFIzaV9wcjNRZXdEZmZ3QXVyUTRLcThVdVI4QUc4YU5ybDNQRmhiWm9IbVkyTVBWQjZKVWJUenlZd3VBeFB6czZZVHBNcE5STGVBSHRmWF9WS0pMUVB1TUNrNjBpLXFTLWxGQi1MeUwxei1nR1hWajg?oc=5",
+      "title": "Musetti in Arabia Saudita per il Six Kings Slam, il torneo di tennis più ricco della storia: la chiamata dopo due forfait dell’ultimo minuto - Il Fatto Quotidiano",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2Y5eXVjSEUxc0hwbTdnaVZaZThJb1FmZWZVRy11bThyMTJfc1dEdDJncWU3UFNsU01NR3Y1R2ZiaURaV3dTZXZRN3VlQlUwNzBqek5XTVBJN1pKeVhGOERBVGZFemg2YXcyMkRmRTJDclRLWTVSQWxVOG9uSWdiaTBXTS1td0tGYzZ3TlVGTmU1VDg4RHY3M1RDdTlIV0Nm?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -201,8 +201,8 @@
       "severity": 0.92
     },
     {
-      "title": "Fritz rinuncia al SixKingsSlam, infortunio in allenamento: anche De Minaur verso il forfait, Musetti al suo posto - Il Tennis Italiano",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSUpmVmFWR1BBSHZHSXBLU0ozYjJ1T1N1T2JOSXNiLWFaWERXWExoMW5sczl0a2ZJVEVfZ2dGa1AxX0RvYlpvdlJ4aFE1eHBLWVF0bFpiYnVQdC1NcTFKNHNIVDVwM1F0cnJudlVvSXJRY3pTd0wwZ2hBMVBGVDhQVFNaUnZTLTAtRFlWZ3NzYlpYM2ZlbTdWaXFzTHE2clpVMmVNVXYyWEJWYzA4SGhRRFhLU1hZZUFrYzBHRVZwMThKUmY2YmpsZTBOVTFJeVBMeHZLX3FCaUw?oc=5",
+      "title": "Cirstea: “Ecco perché ho cambiato idea sul ritiro” - Lottomatica.Sport",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLU1oSEdLVF9US1RHUk56UUZPRHlYUmlHTjJ6aWRpdUs1bkxIU0FSRm5KV2x2VkFia2thbEpZWERSTUJTOEE0TWF4Umt0SkNKRVRoLTdVUHlsNTlZNjJSOEFJQ3g1TGczZTk5bVA2WkNvM0JtMjFyWHZESmNnX3EtSDNTZU5zTEUySHJKQ1ZYQzZtZDhH?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -211,8 +211,58 @@
       "severity": 0.92
     },
     {
-      "title": "Cirstea: “Ecco perché ho cambiato idea sul ritiro” - Lottomatica.Sport",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLU1oSEdLVF9US1RHUk56UUZPRHlYUmlHTjJ6aWRpdUs1bkxIU0FSRm5KV2x2VkFia2thbEpZWERSTUJTOEE0TWF4Umt0SkNKRVRoLTdVUHlsNTlZNjJSOEFJQ3g1TGczZTk5bVA2WkNvM0JtMjFyWHZESmNnX3EtSDNTZU5zTEUySHJKQ1ZYQzZtZDhH?oc=5",
+      "title": "Australian Open, c’è il forfait di Matteo Berrettini: “Gomito non ancora al 100%” - il Giornale",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVnBwcVJNOTExUVVjOUZfTTR1ZGI3UGVzZEhVR2wyNFhISnk0and0STFVNnJkcVQtU1I1TG1RQUlYYVJxU2E5cjJTVjk3eTNwdkxnZlBGVmpMdlBySXRPQ1h4Q2N4WDU4TVMwX2luaEZIMjN0cmF3NmxremtWYk1kUG9lOFdLeVBWaURTOHhJT2FneXRRZWtpQl9GWlBJYUZuSG5jam5RYVU1aHllYndKYUtOdjA?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "withdrawal",
+      "severity": 0.92
+    },
+    {
+      "title": "Sarri: \"Ascolto i giocatori un po' di più. Il ritiro ci ha fatto bene\" - Eurosport.it",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPM1Y5VWVpLUYxWjBvQ1JGUVJJamM4d1h1cXNlRXM3enlZbzk5ZWFkcmxXdXBvSDJoclZ5QnlrTTI1TjRhLVFra1I0bkNvc3VyTWZrdFR4ODA5bzZpbk9hNS1Rb21pVDR5NHJGOUhCdm9FeFlycFZ1TEcxZFlWT3pPRmQyeFhNUi1NVjVYN21sVDFhR3AzWU9JY1lJX2hQWWUxbGQ1YXhWRU5DazR6Z0lhYTBRSjVINldjaE9ueGZXQ0luTlFobGxNWGx6bV9sUEJPa0Z3eV9lbVllNlRUaTRnVms2MzJXOVphOHBoY2gwd2R4emFsSXBKajF5QVh0YWU2SjA0N3FzOVBFaWhYSUJCNURZa3N4MXN3b1pwU3h2UHlRUHlvTWE1RnRsT29CbHlxU0R0UTFYTDVyaDR4SG5admJMcU9ISzEyT2c?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "withdrawal",
+      "severity": 0.92
+    },
+    {
+      "title": "M25 Lima 2026, sfuma il primo titolo per Vito Darderi: arriva il ritiro in finale. Il motivo - Lottomatica.Sport",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQzZrODFYZzdSeW1DZ1VSM3NfaS1ZcVF0ZHQyRGROLVF2ckk3bzhpSElGWFIxdGJDTy0tQm05WEhqWjc0ZmJmdWhWamNMRmJTd3dzOHFYU25qTzN5NDJzSmZuSnpHeGdWaVJkUU5VV3BHOWk3ZW5kMjNYbXRLeDZwajE0bmFBRnNEMmJNY1B1LVpMa1lDaUJxeHUwOU9xUEtkY0xnLXhoNGRMRmNoejI0azktckY0aWZ0M24zSW9qOWVObnhYMEdDVlc5LXU?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "withdrawal",
+      "severity": 0.92
+    },
+    {
+      "title": "Matteo Berrettini dà forfait agli Australian Open per un infortunio al gomito - San Marino Rtv",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS3RxQ2RZUEI0X213V082MFVJV1E0MG8xYTY3ck1VQko5VFBtdGQtZE8tSG1BSjA5UDBYUldLSzFTRzJHWWYwUWFLcERNY3RkejFfTElQY09ycnpwd2tNSGJrMDF0MW9KNVBGZkpRYlhVVFdwdDVXUGk3Yms1WlAxOUN0S1V4N0VzQ0V3QlV5Slp5bW1keUxWMGZvVXMxVnhlbkpEZmw1bkpsd1ZYWkdNY0MzNmVCU01XN2UtVHJhOFltdUd1bU5wcVh3LUNTVV9I?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "withdrawal",
+      "severity": 0.92
+    },
+    {
+      "title": "Stan Wawrinka svela i progetti dopo il ritiro: «Sci, fondue e vino». Quale il più bel ricordo dei suoi genitori? - blue News",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdWVaY0lFc05nRzV5UWIzUGpqMGtSRjBjRHRfdzFQZW5KQjF5MmJuUFhfN0ozV29IYlBSczNEaU1NWjFWMFU2bTBZMWVmaXBnRndqNHNlQ2lVTV9ZenNzMENuYno1MTdlX2lYd1N1YTkydVlTUUlCVVJHbWJ0MExsazBMOWVxbklzVVc5Ui1UeTgyUExQaTJTcFR0SlVMbDVoWHZfUnpvbExVWGt5ZGNJUnBWZmRSOVdDaGNDWXFlSThQVzlYRVpjU1lTc3BQT2Z6QzV6RXJRUXc4MXBoS0g0Vk1MUno0N0RRVVB3eQ?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "withdrawal",
+      "severity": 0.92
+    },
+    {
+      "title": "Australian Open, Berrettini dà forfait: \"Il gomito non è ancora al 100%, ho bisogno di più riposo\" - Ubitennis",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOEpxY09EMExpdUJCelJNZnNNWnphaEJsWTUwZDg0SHJuR2RmZ3pFQVRQUURDNlhwcEdmWWdjY05yX1dXWk5ZTHRHc2s0bmo0bDlYVF9hOEUzbzIxNDBLUkNEX2JYOTJ5cF9UejdYY2RXNG5pcE4ya1RUWU5XazJvRlhmQVFvZ0FEUmVZY3UwMS1UdElydzRFRXZsMWtWLWpKa0tNVGtZMFVSbmlDQXdZa243d19tV0laaHJPa2ppQmxFcEpjZmlCTFE2NTN3S3Vt?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -241,8 +291,8 @@
       "severity": 0.85
     },
     {
-      "title": "Karen Khachanov gives his opinion on Stan Wawrinka after attending his retirement event in Bucharest - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX25BT09zcHBqN3h1Nml2TWpyVFM1YUxlRDhPeW1Yem5hdTU5bkdRbm9FUzFsUkdpOHpTcDB0TVpEZEphd3R6RFVHbmFqeFJyczlJUFphV1BzTnV6X2RLTmlfbWFRdzRnMVBubjBLLWlROTU3cnV2QTJCWWZhWWlQbHRjLXpFVjJSQWNoRUV5alNDSzNY?oc=5",
+      "title": "Tennis star who was banned over match-fixing announces sudden retirement at boxing match - Daily Express",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWRfRDVGbjVOcnUxRXZiNU95SWd1M1B6U09QeU5fLWZkcGdzX19hWkRNTTBzazBJckRCa2Jyc3ktRm5iNldfYmVwYmVqRWRiVVoyYXlVYk52UUxqTnVpaG5wc1RjV3VTVnVld0FCekxqTlVDS0h1Vk9hTVBQd2ZHNnJB0gGHAUFVX3lxTE5JUzktTncxb1ZjUi03MjdERHZrX29GcWNvb3E0TElVY3VRckg1ZV9xZlJsRUE5X2gyTG1YLUdiQmJUUmlBZDI2SjVzRmNMa0pLWk8ySW5SQ0UxeEJvSk4wYUVXRG5zNGRPdEJLOEhaTXZyRkJXblRreDdpLWFacVgxc2JwWVNuUQ?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -253,16 +303,6 @@
     {
       "title": "Gael Monfils reveals the first moment he knew he wanted to quit tennis after recent retirement - Tennis365",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MZnJ5VEY3bjhBYnR5RWFxMDNJY0RpNHo3WXJuenV3dm10TTlGdzlpQkNpelEwQU1pdThCRXNGTVFCU0o2eV9qWXRIRDdSRU9lVkozczh2cTd4ZXBTVUFNUHN0S3h0Y2pQTXAzbmJvdThJa1hFZUtmbW4tSkEyUQ?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "retirement",
-      "severity": 0.85
-    },
-    {
-      "title": "ATP star with a winning record against Carlos Alcaraz confirms plans to retire in 2027 - Tennis365",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91RzRUSkpYSXY1c1ZNc0ZBRkwxNUJhbTZzQlhDRTFGcnBGUWY0WFAwbDdBWkplRWJDaVY4SWFqdFR3UERFQ1cyM0RaTFhXZ3FPNWZZWG1ZUVV0NVlFMDBGc3FvNmo0bWRvVU5OU3lLWEFsZVZNRUJLelBBVUpKZw?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -289,16 +329,6 @@
       "channel": "rss",
       "category": "retirement",
       "severity": 0.85
-    },
-    {
-      "title": "Alcaraz continues winning run despite injury concern",
-      "link": "https://www.bbc.co.uk/sport/tennis/articles/cmdx1erlpqkxo?at_medium=RSS&at_campaign=rss",
-      "summary": "",
-      "published": "",
-      "source": "bbc_tennis",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
     },
     {
       "title": "Carlos Alcaraz on how his wrist injury changed his priorities in tennis - Tennis World USA",
@@ -331,8 +361,8 @@
       "severity": 0.75
     },
     {
-      "title": "'Blessing in disguise' - Nick Kyrgios grateful for horrific injury run - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEVRUXpGaEc0OTVVZDI5UGs2anowRE4tVnByNk5naGtCa3pRWWJkMjdEcTdXTUx2dC1HWjFMV1NtLU1CQXVmd3dMaTZkdFNKR1B0cDZqaUFmRTZSS0hfSTRyNzEwU29mV3M5dENHTXBnQWJsZ0V3Z1VMTmJHb005WkdzemNxVkM1Q3dIenh5NlBLSWVVZldVcjR0dw?oc=5",
+      "title": "Jannik Sinner Gets Major Return Update After Encouraging Injury Development - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnVkdTUyeDJVZThXLWcteWc4Zk9LOVJQNVRMZGI3T3l0bkZHanpGbUJuSVFfVGRZQmF0WEw0WWtkRnJEcmZNSlZpRzVVUDJkZVktUS1zdXMzYUtqM0hYOTBjM2x6ckdFLTlMb09WcjVJWkFxdU80M3JIZHZESERQR2NPQUZaTmJtTkw3WWhmRlI?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -341,8 +371,18 @@
       "severity": 0.75
     },
     {
-      "title": "Jannik Sinner Injury Rumors Take Terrifying Turn Ahead of 2027 ATP Season - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWJiWnV0bm1wWVZldGdWVDl2MkVlMUVOcUw4TklGZjR1UHk1cmhtVjhIUHBJU3JVS1hTMnZ3bHY4Tnd6bC00Z25CMmhPTUs0V0JpT0FZQUF3NXlHNHE2TUdTbjg2cmFzNEdjdThkQUM3TjZ1VFZYOENQZFl1NnYzUkhaVDZ5TDdvcGxqV19Id2FGYUF1Nkg3R29B?oc=5",
+      "title": "Amanda Anisimova Needs to Rebound in 2027 After Injury-Riddled Season - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU0FQYVZTTmZoVkR3SDR3QnRRTXdpaXNDOEpWeGdvdnN2aGtFaTZmVnh6M2FpbVRQNF9SS2ppOGE3Q0gtbVVzOFByMGlhY2NERDNMZWpUYWlyaGgzSVZqdDZhaENhRXJjbV9KejVNRktUd2dMREtkdFpVUXY1S2VJc256V1BTbE9VSVoxOV8tY3NDdFhTSXc?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "'Blessing in disguise' - Nick Kyrgios grateful for horrific injury run - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEVRUXpGaEc0OTVVZDI5UGs2anowRE4tVnByNk5naGtCa3pRWWJkMjdEcTdXTUx2dC1HWjFMV1NtLU1CQXVmd3dMaTZkdFNKR1B0cDZqaUFmRTZSS0hfSTRyNzEwU29mV3M5dENHTXBnQWJsZ0V3Z1VMTmJHb005WkdzemNxVkM1Q3dIenh5NlBLSWVVZldVcjR0dw?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -391,8 +431,8 @@
       "severity": 0.75
     },
     {
-      "title": "Matteo Berrettini will miss the 2027 Australian Open due to injury - Tennis World USA",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdUx3OG8yOGpSWS1CSnJhZzdyYWtwLWhPcGhxZ2l2bmVlcHVnS3lHdGQydXdPNElENHJhY194bGJ2TmM0T3RLY0RudkhQb2Fld1QxbmhMZm0zc1lBTmR6ajNsNHQ1TEFaNE5EVWlNT2RuRHR1V19BYzZoYm1YVTJCRERDVXVxZ1E2Y3g0QmJabmNjcnBVLXRRdXNnbndkWU4yRFU0aWtON2czZXUtdjhzWDA0aGtMbzhFbjZ4WkZOS282c2REcFZJ?oc=5",
+      "title": "Jannik Sinner Injury Rumors Take Terrifying Turn Ahead of 2027 ATP Season - Athlon Sports",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZi11SnRkQzNzZXBWbERnSTBNOUgyWExfTGxWY0NDRlNHZExQcE5UMmFyc09QdzhseGJwYWxhME4yekNfWUdUcGRSSVF5M1ZQOE0tWVpkSnNZMm8weC1maWs0WDdJbVppR1pQQmFVNWVPbGNpR1poZGhTcVJXWUdmUEpVNEl0VW1wajhsSg?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -401,8 +441,8 @@
       "severity": 0.75
     },
     {
-      "title": "Jannik Sinner reveals how he spends his time during injury recovery - Tennis World USA",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaFdJaFhadnVXMjdzQkJfWUR4dXo1QUhNaGFoRTEwMXlMRUNwN295RFNUZERhNmRSS0RMX0xyZWd2MTNKZVF6M0liVTAzT0NOODFOZTJrb0Y3QjZ3QnJQZWlZODZiTUxEanNtd0VlOFU4cURMWGVFQVloSjRwM0RBU1ItZFgzcFZaZDkxY3B3M3hadC1HR2RIalh4QkhGbS1YOG1BZnRWXzRvdGVZLWVJZUp0QXd1b0hVVHQ5bGsxd2NXREM3Q0NZb1R1NGc?oc=5",
+      "title": "Matteo Berrettini will miss the 2027 Australian Open due to injury - Tennis World USA",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdUx3OG8yOGpSWS1CSnJhZzdyYWtwLWhPcGhxZ2l2bmVlcHVnS3lHdGQydXdPNElENHJhY194bGJ2TmM0T3RLY0RudkhQb2Fld1QxbmhMZm0zc1lBTmR6ajNsNHQ1TEFaNE5EVWlNT2RuRHR1V19BYzZoYm1YVTJCRERDVXVxZ1E2Y3g0QmJabmNjcnBVLXRRdXNnbndkWU4yRFU0aWtON2czZXUtdjhzWDA0aGtMbzhFbjZ4WkZOS282c2REcFZJ?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -416,16 +456,6 @@
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Tennis, Matteo Berrettini salta gli Australian Open: “Infortunio al gomito non guarito” - Sportface.it",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPenhDdVZmRTcxQXRuNG9jcC0yY2dQbTY2VWIxTW9KTnoxVGNGcXpRU2FmYUMxbDBpWjg0Y2FrOFBFdnlzbUVNbndPVURJaG8zSHh0NmxGSmxWWFhydkJDRXJub0FxRHJlWERIOW1VSWh5c3g3UFVrTDliLXhlU0F1dWE3WVBoMWE3WjZkNFE4Y29fTnpGS3dKM3lKMi0zMkNqZ3c?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
       "channel": "rss",
       "category": "injury",
       "severity": 0.75
@@ -451,8 +481,8 @@
       "severity": 0.75
     },
     {
-      "title": "Berrettini, nuovo infortunio: salta gli Australian Open. Il gomito lo costringe a fermarsi ancora - Il Messaggero",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY2ZpbEdZdkVCd0xMQTdkN0JWdDVVYlppWm92ekpPWkp4cDhDaUhnU2VvTWQ2UmtUWUNPZGVwQkotUUt4X3pHNTJNYkNTXzhmMFEwbzZpZXdKUXZfUEh3MmFmWEMzc0dyeTJiTzVod1BVSzVJSlhZQ0ZMdzNkYUZFZEx6UGxNNTNBZWVic01ha1Jua0Q1N2l3MnVDeEFmczdvenJMcnlqd3ltLUpiMTlrM0s5XzdVVmtKM3hjOVhOVEdHMTJxbDRsUVhR0gHGAUFVX3lxTE8yaU9yNXVsOVl3dEhQc011LWMxVjd1V2U2bnl2dG1HUFk3Mng3djVMZEN3U19VcDd1VmswOVQ2NmRyLXN0Y2ZwZ2h0bHJFU1YzR1g1c3FSdWUwUnhEOXh3STYwcFdyTjU5R2NQazVIWHl2TGk5Q0V6UVBlRVIxcnFGQUFaNlVXcEZmZHhiQTFKRTdvNFpUWDFjblJSOWtvSFZPbjdmckV2aXBaUHJOUFlkU3cyUVpMY0V2RlRwc1E2Y3JsS3RoUQ?oc=5",
+      "title": "Berrettini salta l'Australian Open: «L'infortunio al gomito non è risolto, serve tempo». Come sta e quando può rientrare - Corriere della Sera",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSWZIXy1ONDFJZm9XemVGckJiTURjMWxYYWRsSjlSNVlvY1VaNkdpVXVQcnk5QWJGWVROeUZzRTZJejM2OXl5b042S3BRci0wTWRuWFhUYlc1VDN4U3JlbW5RX21lWF9wRlgwd3lEVFk3SGhHNDBxbVdtN3Zfd2hNWGVLNTRLUS00Tm92eTRHZEwyWk1wTWlQdUVTWllNaGloeUN3Zjg2TDZGb2pFNEtJSEpWLWZSVTZmLWFFMi1xdUh5SV9tTWpSS1JwNHPSAdIBQVVfeXFMUC1BV3ZSMTVEdmFUdXZ4eFlDa1h5cXh5ZlpYcTVKS0JuNmFfYjZwYzVzckpySVZtWktvdEpBR3lCazJYYTlkdWxUX0xYaXlZOFJYNXlEUXVfUWVMWS0xeW9aRlJtbGc2Nmc0Rm9Jc25aUEZZSnRRM2F1aUhzQUw0TGZBSXBESDF2WlN1TWFrYWRFN0NvVms3MS1iWWt2TjUtNU9xR09mZ0pVY0M5WHJvT21BdHdUTEtuY1BZdGxCcm9pdTBVWm5QZW1fUTBiXzJnS0Fn?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -461,8 +491,8 @@
       "severity": 0.75
     },
     {
-      "title": "Sinner, l’infortunio al ginocchio oscura un record storico: meglio di Federer e Sampras. Jannik e Alcaraz “stangati” dall’ATP - Virgilio",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUhtQ21mOUJobXdzdjY1cktxczZEV1N1Z0FFbnFWd1VYNG1EdzRRdHpwMlhRTV9leUFFZzNZMkxWdjc3YzE1Tm91ODNheGRacTJtNV9ZVDVuVWFibXFkSVZMekpvMl9hUU95YW1fQ3ZxOWl5Rmk5SWFNc1BJVTA4OFZSdENGZVA3Z1A5YWxIRklmMld3VmluZUVBS3U2YW_SAaYBQVVfeXFMUHFwc1pZY09VXzlhQUJSaEdsY2RKdERqa0R5UXJ0LTdnR3ZXYndhQTR1S3Y5T3FsZ19tUXY5Yl9uVG0tc2d5X25BdWxsckRJWlRnQjNYeTFYQ2JVd3UzcVBrd1p2bEtMd1RPWm5PcU12d3AwS29wY0JxY0tVVjFLLXM1YWtQQXNwMjhqb0N6NUo0YjVacVExbVRyR0lQdldkZXU3S0JBZw?oc=5",
+      "title": "Berrettini, nuovo infortunio: salta gli Australian Open. Il gomito lo costringe a fermarsi ancora - Il Messaggero",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY2ZpbEdZdkVCd0xMQTdkN0JWdDVVYlppWm92ekpPWkp4cDhDaUhnU2VvTWQ2UmtUWUNPZGVwQkotUUt4X3pHNTJNYkNTXzhmMFEwbzZpZXdKUXZfUEh3MmFmWEMzc0dyeTJiTzVod1BVSzVJSlhZQ0ZMdzNkYUZFZEx6UGxNNTNBZWVic01ha1Jua0Q1N2l3MnVDeEFmczdvenJMcnlqd3ltLUpiMTlrM0s5XzdVVmtKM3hjOVhOVEdHMTJxbDRsUVhR0gHGAUFVX3lxTE8yaU9yNXVsOVl3dEhQc011LWMxVjd1V2U2bnl2dG1HUFk3Mng3djVMZEN3U19VcDd1VmswOVQ2NmRyLXN0Y2ZwZ2h0bHJFU1YzR1g1c3FSdWUwUnhEOXh3STYwcFdyTjU5R2NQazVIWHl2TGk5Q0V6UVBlRVIxcnFGQUFaNlVXcEZmZHhiQTFKRTdvNFpUWDFjblJSOWtvSFZPbjdmckV2aXBaUHJOUFlkU3cyUVpMY0V2RlRwc1E2Y3JsS3RoUQ?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -501,18 +531,8 @@
       "severity": 0.75
     },
     {
-      "title": "Infortunio Gila, operato oggi al ginocchio: news dal Milan e tempi di recupero - Sky Sport",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WdFVobWxtTkFGdlhVbXE3LTBGa3drOTNHUnNBXzBCTmFheHZLQm03ZnpDU0gyV2p3eVdOZEpVZGFZLUJ2NUlWSzhYSmRVQUJVdlc3RU9Jc21HNUdFZjZkTUFZU0J3M05wY05HcEkxMVFha3JRQjhVZ29icEdwUQ?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Cagliari, la follia di Mina costa il rigore: poi l'infortunio. VIDEO - Sky Sport",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalc5NXRJU05zdEcwXzlHdUc3eEo1NHFPNlBFZ1djaHVmOGh4ejhRdW9oaS0xeHBwUm92bXk4aGh6V3hSZEw3d0Z5NTRaZFU4NlcydXdDY05XXzJNYkxBQ3VEak9MbjM2OXBDNFg4N1ktUG9vVGpkMVFPWER6MWFheWdBdmY4VFFtU0drVTVxRGtZNHhtNXc?oc=5",
+      "title": "Infortunio Gila, la replica di Orsato a Maignan - Sky Sport",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVEVfRjVfNTNmRW9ZZVlCRl94TWFCYlFjVGFSWlhMVS1GaDdaNDliZGpCMTJpWGE1ajB1OGpTVGQ3TUtiTmtNYm1QOENZa0NPZTY1dkJ3dkRPemQyS3RsYnA1R2NSUDNrNE1oRFRQTUtXZS1ldXVDNjRUX1I5MHg2ZHIxZkdEeFhDY2hiQllINmxhcS1WY2NWWWZGUWVQTkdfazVLWnZfMU4yVjg?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -531,8 +551,38 @@
       "severity": 0.75
     },
     {
-      "title": "Fabregas sconsolato per l'infortunio di Gila: \"Lo volevo già due anni fa, vedere queste cose fa male\" - Corriere dello Sport",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSVFLY2NRb2ZFdjhqaDNWbHREb3VTbm9BRWtmSUFpOXVzTEx3c2YtM1ItMXA3WFdsN0RRRTR5OXA2VFJiTzhIVWNDNjRxUnd0WE05Mk1ZMU85UnNxNmRwdTRIY1BZT0FYTlRwR2w1Vkg1VXI0MHZDb3NXc1JDcWl0MGZyVGNyQWo4Nnh6dU4yY0dpb0d1dFV4d1pKdnJyTnFZclFOQXo1WE9IdXY2WUtwZ1oxVHduTmdxQ25FN1piVnRyaldZNG5CZkhKZzJBWkUzM0h5ZlYtS09JTFZqaThzYnVFRmxmYmpMbWhuUTZuY1JfMDZXSU1sZkhwTTFtZlhKclZ5dFhKONIBigJBVV95cUxQbTVHUjFTbFJab3Z5aWdlV0F6VEphbU5paGNROHZwQVVoUW15U3U4ZWVmNkhHaTUwa3BLWmhJb05wNHFmbnpWWWI0ZjZmZkVybWhpWVI3R1l0SFlCRG9mb1IzZ2YtLWZyMDF1bDg2dElVd010NTB4MlphYmxNbm1rQTRZaHAtNHpOdzVhSGQtU1dabEhndllqUnBmSExSQnBzSDRiX1lNYlNzNUszV3hMSWFiZDF5bmgtMUN3M0ZJTXc2M1lXU3dwbU5Ma1lTbG14RU1MQkR0WGJ3b2FzVmRrMXAzTDJpYnJ0YWItNmhlUWQzUW5lenEwUUJEU2N4Z0VTZjdPS19GTDNwdw?oc=5",
+      "title": "Infortunio Gila, operato oggi al ginocchio: news dal Milan e tempi di recupero - Sky Sport",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WdFVobWxtTkFGdlhVbXE3LTBGa3drOTNHUnNBXzBCTmFheHZLQm03ZnpDU0gyV2p3eVdOZEpVZGFZLUJ2NUlWSzhYSmRVQUJVdlc3RU9Jc21HNUdFZjZkTUFZU0J3M05wY05HcEkxMVFha3JRQjhVZ29icEdwUQ?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "Sinner, l’infortunio al ginocchio oscura un record storico: meglio di Federer e Sampras. Jannik e Alcaraz “stangati” dall’ATP - Virgilio",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUhtQ21mOUJobXdzdjY1cktxczZEV1N1Z0FFbnFWd1VYNG1EdzRRdHpwMlhRTV9leUFFZzNZMkxWdjc3YzE1Tm91ODNheGRacTJtNV9ZVDVuVWFibXFkSVZMekpvMl9hUU95YW1fQ3ZxOWl5Rmk5SWFNc1BJVTA4OFZSdENGZVA3Z1A5YWxIRklmMld3VmluZUVBS3U2YW_SAaYBQVVfeXFMUHFwc1pZY09VXzlhQUJSaEdsY2RKdERqa0R5UXJ0LTdnR3ZXYndhQTR1S3Y5T3FsZ19tUXY5Yl9uVG0tc2d5X25BdWxsckRJWlRnQjNYeTFYQ2JVd3UzcVBrd1p2bEtMd1RPWm5PcU12d3AwS29wY0JxY0tVVjFLLXM1YWtQQXNwMjhqb0N6NUo0YjVacVExbVRyR0lQdldkZXU3S0JBZw?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "Maignan punta il dito contro Marinelli per l'infortunio di Gila: \"Non sarebbe successo se...\" - Corriere dello Sport",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSXUybjJtTnRyRGhUYU4zdDh1NFFxbFZDaGtQTkZVekpTcldXbzAyVlBzY29jWW96ajF0LXd1NGxDcjlXbWRfTlg5N0hfYVNZRTVvNFg0SnFhVEI0TFE3eHZydFN3Z2hjZ2VPQjhlaFcyNjhVTTBmeVRTSnZiOHhHY1RSUnh0cXJEWFlHTElGYUZaVFR5X1Y4MEpLZjc1a0pWdk5EYUVIT25sR1dZalY0X2Eyd1dZLUJVQ05PTDhLaUxQV1FrSm84WkZpeGl5U24yWXBSOE40bDJpLVdnMkxiZDNkY2N4S3pOSWJBZ3Y5MV9nWk1KRVhGT2x1Ni1PUdIBgAJBVV95cUxOQ3RCWm51czlvTlUxcDZ3XzFtY1VKeXQ5TDhLdGZvYzFiSVRHZTVsNWxlQlRhNzRnWmNBQ0cxNklGZHQ1NWw3Qm41OGlFTDJhdWxRMDdxSTUtc3NHb1RFR09Od0tGRGI1aXhRSEdYZXlCb3JfN1duSHByNlpXaG1DY1VDSU54cVBWQXhLdjBhSm1DWlczZHJ4dkFaYUpoLUxxTkh2SXk3QVY3dlBlZ2ZQRW5tbFB4YkhoQktqcTZKZ3kybG8ya3dEMVZxQnM3cmRXdGJmTWx4M0RsMk1iNGI0cUVRRkl2ZmplNVlOUnJ1dS1LQUM0NE5WdkRUV1JzTnM1?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "“Sarà molto difficile per Sinner”, l’ex n°1 spiega la differenza con l’infortunio di Alcaraz e lancia l’allarme sul rientro - Virgilio",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGNYdHk3ejIzRHlvbXd4dEtCSVRESnRBNnFWV1ZxREsyRkR4THpueW5vMF9JU2ppS0JiVFd6ajFlS2o4a3lGZ1FBSkxGVXl6Wm9YOXBWY1hOb0VBT2YyUFJyUXFPZDIxV050QWYtRnNIOGZQTGc5eEY5RWdsQmdfUkdiRWE4eVdKYUFOTm1NYTfSAZcBQVVfeXFMTjRfRmRUR1VtUHFVOGlwRC0tNm1iVG9XUmRUWTluWTNUQzQ1US0ydEhVNjNwVnlRZkgwaXA1LTNVMnd3Vnh3d0dJajVLcGJZZHZRX1RUMTRGTU9IMEMxcEVKWHlnZWpmVmlZUlN1R201dE5BRTBwQ1N3TkVqcTktU3M2RFdSTUdMcS1EOGNQUGgzX3JITnRrOA?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -551,8 +601,8 @@
       "severity": 0.75
     },
     {
-      "title": "“Sarà molto difficile per Sinner”, l’ex n°1 spiega la differenza con l’infortunio di Alcaraz e lancia l’allarme sul rientro - Virgilio",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGNYdHk3ejIzRHlvbXd4dEtCSVRESnRBNnFWV1ZxREsyRkR4THpueW5vMF9JU2ppS0JiVFd6ajFlS2o4a3lGZ1FBSkxGVXl6Wm9YOXBWY1hOb0VBT2YyUFJyUXFPZDIxV050QWYtRnNIOGZQTGc5eEY5RWdsQmdfUkdiRWE4eVdKYUFOTm1NYTfSAZcBQVVfeXFMTjRfRmRUR1VtUHFVOGlwRC0tNm1iVG9XUmRUWTluWTNUQzQ1US0ydEhVNjNwVnlRZkgwaXA1LTNVMnd3Vnh3d0dJajVLcGJZZHZRX1RUMTRGTU9IMEMxcEVKWHlnZWpmVmlZUlN1R201dE5BRTBwQ1N3TkVqcTktU3M2RFdSTUdMcS1EOGNQUGgzX3JITnRrOA?oc=5",
+      "title": "Incubo Berrettini, niente Australian Open: dopo Sinner l’Italia perde un altro protagonista per infortunio - Virgilio",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWNjSzJ5OXFwM1pTaUtzX0l3SXhLZ2tObzBoT3ZPZ3lqTC11UDJ0WXJvdFdfUzlLU2stNWw2a3dBaFdZeUt5MTRXeWkxRnA2cEE4Qk5KZXlONlVsYTFadDdkTFkyR01wV3dFQWJNMXQ2ZXBxNGYwYTZTQUJJNEE3SEhlTTMxUUQ50gGPAUFVX3lxTFBmTUZUcm1IcHZQOXphZ3JuanNQamtEVktESGJNcVNGcmZacnM2UDlVS1c0eEl2ZlhheHNUVGRfMG1naXpramVkdVlCd2d4ZHNPZjNIOVVWWl9wR2VPNDQza0RUQjRZaVhIcllONTlzYWYwNnhNSFJEaTZOOXJEMm1waVFPT1BrVjFwTHRKS2k0?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
