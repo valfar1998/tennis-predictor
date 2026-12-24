@@ -120,7 +120,7 @@
     "steam_threshold_pct": 3.0,
     "recommendation": null
   },
-  "updated_at": "2026-12-23T21:14:12.964838+00:00",
+  "updated_at": "2026-12-24T11:04:10.178325+00:00",
   "governance": {
     "validation_freeze": {
       "active": true,
@@ -153,7 +153,7 @@
       "bcr_pass": null,
       "policy": "Nessuna modifica strutturale a pesi, feature o retrain ML fino al completamento della finestra. Solo settle + metriche BCR Betfair."
     },
-    "updated_at": "2026-12-23T21:14:12.999490+00:00"
+    "updated_at": "2026-12-24T11:04:10.200569+00:00"
   },
   "itf_governance": {
     "shrink_w_itf": 0.22,
