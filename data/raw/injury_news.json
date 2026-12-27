@@ -1,11 +1,10 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-26T20:02:50.111920+00:00",
-  "n_items": 55,
-  "n_raw": 120,
+  "fetched_at": "2026-12-27T10:49:59.341855+00:00",
+  "n_items": 56,
+  "n_raw": 130,
   "errors": [
     "espn_tennis: fetch failed",
-    "tennis_abstract: fetch failed",
     "atp_news: fetch failed",
     "wta_news: fetch failed",
     "reddit: fetch failed"
@@ -57,6 +56,16 @@
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "withdrawal",
+      "severity": 0.92
+    },
+    {
+      "title": "Six Kings Slam 2026, forfait di Sinner e De Minaur: Lorenzo Musetti vola a Riyadh - Sportface.it",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa05NRjVWa1VWbUhKak5RaERoN1pQZ2RmT2xrX1JxUHhvWmRpdzRnOTI4ZHBIYUpZMExoSjNMa1Z2NUJJQmlUSTZXbFIzdUhaeGFNYXRweU11SEtUbzY3R2Z2NzdOS19rby1kTXVFenhObE44V0dSQWtjanlobXlnbmdhTjVqbXBHOVY1cFltRnBVRGZNN3QtVS1WQnUwYWZnYjYtdWhYdmZyenlz?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
       "channel": "rss",
       "category": "withdrawal",
       "severity": 0.92
@@ -122,6 +131,16 @@
       "severity": 0.92
     },
     {
+      "title": "Dal ‘caso’ Zhang al forfait di Draper: le 5 notizie che (forse) vi siete persi a natale - Il Tennis Italiano",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdV8zb2d1MVFkUUJNMEhmS0E5RVU0WjV3Z2U0eko4M1cxcS1Ha25LUTdvcnBlay1DeFZqLV9aR0UtdFBRMnJkMW9OclRyUWFrZFprSDNGNVVvRmhNdVFSalE0emx1TWNlWl8xVXR5LXJrOElHVm0zX19XZzJBUUQ3RlBlWEhISEZCcWttcndhTWNQbFdmUl9MWWIyTDgxVXFIOUxvMkFvT1g5b0E5X0RfTHp5cw?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "withdrawal",
+      "severity": 0.92
+    },
+    {
       "title": "Fonseca, arriva il forfait all’ATP Brisbane 2027: Australian Open a rischio? - Lottomatica.Sport",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUWE0c3VLQ0NuM28zOHk2ZjBEVGNRaUF4NmpOZEVPcURvdXQxT0hiV0pDRmtvdmlZV3ZxRkdxMDlLcldQT3c2RktsUU42ZEEwWHJ1aUMwRjhfSzA0Z2JPX2R0cWw4dUFuSnd3NVBxWC1Bd2Y5dndaekNub3NTdjk4Z3hiUzJSem1EVlAyQkRoS0xTOHNMRmxjQzJtajJrUXhzYW45Q3o3M0p4eWxtMGREWjF1TmhEQQ?oc=5",
       "summary": "",
@@ -142,16 +161,6 @@
       "severity": 0.92
     },
     {
-      "title": "Tennis, João Fonseca dà forfait all’ATP 250 di Brisbane: dubbio Australian Open 2027 per il problema al ginocchio - sport2u.tv",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFBXaS1yWHZoOWNwelczaHZGaEpUWHp2TzBDdmtMckdadjZNM1pxZ3NubFRVYUdwbWdyQktMQnVuSW9GNGNDWUlEWGE1SXlFOV9QUEk3YlF0aTNBUy1tWDkzQlc3S2NHWXFCT1BtMVloX3FCQWlhTGpGUmdwS0g3bnR4NkZFVFZjMHNqcEUzZjFMTnZrZTF1T0cydEswRUl1cFNPLWQ1b3JWZHltM1M3a2hPbVBqX1l6cEItWjZlb0tUQVQwdDhtdGlR?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.92
-    },
-    {
       "title": "Tennis, il recupero di Jannik Sinner: da Montecarlo al ritiro in Qatar, ecco il piano per il rientro al Masters 1000 di aprile - sport2u.tv",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObWhqSzhOQ095UUNPcDIwcFdJNHBzc3lXSm1LQXpESGhmazZvZEJ0MlRMUFZ0UmFnZUU5eFNnZWUzZFhaX0NZVjlNMVEzNC1sanRxSmp5OUFGeDd5NTdOaXZWOEZKVWZWZXN4SjZ5NWthRmdZM0lVTWp0RFktRDF4T2V2RUVMSjQ3LW96TFB1MWs0eVZfcmpmT052T29NMk1HckpiMWJGX3VVUnl3c0FMelBmV0dXSjUwdFdSTXFITk9tM0FURFluc2tvLUFxNFFQbFRwSEF4dGdqZHc?oc=5",
       "summary": "",
@@ -162,8 +171,18 @@
       "severity": 0.92
     },
     {
-      "title": "Tennis, Six Kings Slam 2026: forfait di Taylor Fritz per infortunio, Alexander Zverev attende un nuovo avversario a Riad - sport2u.tv",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeHNJSkg2TnlKbjRxVmxjV1FuakxucUktSEswU0h1LTJhSGU5d0ZPdzFOTktZUndOVVktRWlTQmZSOG51OE5yLXB5X0dMdXU1WEdWMGN3RG1KRFBSd1pqZ2JxU2dTYzYtRHJGSnhPcHIzM1hyZVdJUjl3UUNyV2x5T2k3WVBKd241NUM5VE1weE1EYkNTQTJVOGtmWmZnZ1NLclFXTXZid1hWMHdEWEJWc2owODBWREpMMWkxUEZtaENRYlZvUEo3OXAtMGN0TERjRC1n?oc=5",
+      "title": "Tennis, João Fonseca dà forfait all’ATP 250 di Brisbane: dubbio Australian Open 2027 per il problema al ginocchio - sport2u.tv",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFBXaS1yWHZoOWNwelczaHZGaEpUWHp2TzBDdmtMckdadjZNM1pxZ3NubFRVYUdwbWdyQktMQnVuSW9GNGNDWUlEWGE1SXlFOV9QUEk3YlF0aTNBUy1tWDkzQlc3S2NHWXFCT1BtMVloX3FCQWlhTGpGUmdwS0g3bnR4NkZFVFZjMHNqcEUzZjFMTnZrZTF1T0cydEswRUl1cFNPLWQ1b3JWZHltM1M3a2hPbVBqX1l6cEItWjZlb0tUQVQwdDhtdGlR?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "withdrawal",
+      "severity": 0.92
+    },
+    {
+      "title": "Basile: “Da quando si è ritirato Federer guardo poco tennis”. Poi svela l’erede di Roger - Lottomatica.Sport",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -192,16 +211,6 @@
       "severity": 0.92
     },
     {
-      "title": "Tennis, Lorenzo Musetti chiamato al Six Kings Slam 2026: debutto a Riad contro Daniil Medvedev dopo i forfait di Taylor Fritz e Alex De Minaur - sport2u.tv",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPT01zQkxVamlzSUwtczkwa1Z6ZGhpd0NzckJrR011S1VCQTNYLWlsTlpZZjlpN183OVZpN0VlTG9reFM4dWdkZkFPSE9UdFktd01aVjM2NUVZdkNJeHlrZU5ZUFIwYmJkNkRRbFh3VDVRWmFTS3pZWHRaMnRxWmdORVFWb2xpRDE5V3dabHpCN3NzSElSRmR3T1RPcmx5ZWxDQmZldFFCaEY2SkFBR0w3Y3BXa3J2WTdUTXhDSTViYk1ZWVZpM25HMUZMNVNTemx6ZzV3RXBNcHQxM2VlQ3pXeEZXMjRILWYyQ2ViemNKYkVYdw?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.92
-    },
-    {
       "title": "Safin: «Non ho mai amato il tennis». Il ritiro tra Big 3 e problemi al ginocchio - Bottadiculo",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcTVUTERDbWFoaWw2aFBzemlsajZRXzFSbHlnWjhtazVpUHdnOTVOUFVuVHptYjFBTHFOR09ZbU11ZlRqLXNpVlkxbzFtWFpUZ2ZKNnl5Tk90Q1FYQmJ0M0J3eW5QSGVZMTlVV0pENmotdFNETnFSekdES3lVZmItR2ZJaTJjOE5JZ1ktaklKV3drRlgtamlTMXNKUVFoU1B1UHd3RDlERQ?oc=5",
       "summary": "",
@@ -217,6 +226,16 @@
       "summary": "",
       "published": "",
       "source": "bbc_tennis",
+      "channel": "rss",
+      "category": "retirement",
+      "severity": 0.85
+    },
+    {
+      "title": "Paris Olympics doubles gold medalist Peers to retire from tennis after the Australian Open - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLVlpMFZuV1ZTOE9PbUFTWmVIN3ctSTBjbVFFelZiREZoUGhWVG9sMHNzcFhZem02NWlEUXJVdkU3blh3Y2k1M2tNTEotZkdNWW9tZlBYVFE4ak5SLVNZbmx3V3RJZUxqYVFRR2luWENBVF9pOXFnSlpDWVFFR0NwWkUzd1ZsejhxRFppMUJ2X1VlbEJmRTFCbC1MNkRQemF1c1ZmdmZtRHhUbGsteFl1cDV2d3dyY3p3aW82S2FlQzBPN1hQTS1tR3d1OUYxYkxBX0pRV3RFT0VEZXY4RmpuQUpwWUM?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
       "channel": "rss",
       "category": "retirement",
       "severity": 0.85
@@ -242,28 +261,8 @@
       "severity": 0.85
     },
     {
-      "title": "Paris Olympics doubles gold medalist Peers to retire from tennis after the Australian Open - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLVlpMFZuV1ZTOE9PbUFTWmVIN3ctSTBjbVFFelZiREZoUGhWVG9sMHNzcFhZem02NWlEUXJVdkU3blh3Y2k1M2tNTEotZkdNWW9tZlBYVFE4ak5SLVNZbmx3V3RJZUxqYVFRR2luWENBVF9pOXFnSlpDWVFFR0NwWkUzd1ZsejhxRFppMUJ2X1VlbEJmRTFCbC1MNkRQemF1c1ZmdmZtRHhUbGsteFl1cDV2d3dyY3p3aW82S2FlQzBPN1hQTS1tR3d1OUYxYkxBX0pRV3RFT0VEZXY4RmpuQUpwWUM?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "retirement",
-      "severity": 0.85
-    },
-    {
       "title": "Olympic doubles medalist Peers to retire from tennis - Taipei Times",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIdXREM1E5MjJKZDRSYl95NnpzVDNudzJRdExWWnlxMHN3QkdxclBzVlBXRm5LQTBESGM3U0h2dFFqQzF3VkYwSE1iaGZKY1l6ejlYUlg3QWhDQjI2c2pCZEZzVS1taVBXQ192TEhDX291UHdvWVZyQw?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "retirement",
-      "severity": 0.85
-    },
-    {
-      "title": "“Just Retire Already” – Fans Express Frustration Over Serena Williams Reportedly Playing Australian Open 2027 Doubles - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTGUwVFhtWFloYnk1ZFRYaWoweHE4ZHdTWERIUFNSWWx2NTNJOHZkNmJxS0dqODlGRnpGUzFUQVNDejZTUHRHUzBjd3lJU3hIcExubUNfV0lZejVTYzN6THNYLWl6cTBlX2lQTnFpa2NfcHhsc3FzNVNBT0pfOVR5dW91UUlPNlBNcU93ejl6OE9zQQ?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -282,8 +281,8 @@
       "severity": 0.85
     },
     {
-      "title": "Sorana Cirstea explains why she has delayed her retirement from tennis - Tennishead",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVBidnMxWGIxSTFacXNzSGtLZXJMRldiWUhLRklxeDN0aElnM0ZSblNzN3g0emxkemJfbzA0ZFc3dVhteVZkRE04cmEtblotM0N4Qll5eHdOYVBKQzlEdnNpWVFIZ0p6Ulk1c2R2MG9IWVFSdEhscmhkbzk0ZnBrWDVSemZxc1c0RGlBcW90dV9ETWdmRmJPS3RyU0NRLTdJbHBWblp0MXZFc0ls?oc=5",
+      "title": "“Just Retire Already” – Fans Express Frustration Over Serena Williams Reportedly Playing Australian Open 2027 Doubles - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTGUwVFhtWFloYnk1ZFRYaWoweHE4ZHdTWERIUFNSWWx2NTNJOHZkNmJxS0dqODlGRnpGUzFUQVNDejZTUHRHUzBjd3lJU3hIcExubUNfV0lZejVTYzN6THNYLWl6cTBlX2lQTnFpa2NfcHhsc3FzNVNBT0pfOVR5dW91UUlPNlBNcU93ejl6OE9zQQ?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -292,8 +291,8 @@
       "severity": 0.85
     },
     {
-      "title": "Tennis star who was banned over match-fixing announces sudden retirement at boxing match - Daily Express",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWRfRDVGbjVOcnUxRXZiNU95SWd1M1B6U09QeU5fLWZkcGdzX19hWkRNTTBzazBJckRCa2Jyc3ktRm5iNldfYmVwYmVqRWRiVVoyYXlVYk52UUxqTnVpaG5wc1RjV3VTVnVld0FCekxqTlVDS0h1Vk9hTVBQd2ZHNnJB0gGHAUFVX3lxTE5JUzktTncxb1ZjUi03MjdERHZrX29GcWNvb3E0TElVY3VRckg1ZV9xZlJsRUE5X2gyTG1YLUdiQmJUUmlBZDI2SjVzRmNMa0pLWk8ySW5SQ0UxeEJvSk4wYUVXRG5zNGRPdEJLOEhaTXZyRkJXblRreDdpLWFacVgxc2JwWVNuUQ?oc=5",
+      "title": "Sorana Cirstea explains why she has delayed her retirement from tennis - Tennishead",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVBidnMxWGIxSTFacXNzSGtLZXJMRldiWUhLRklxeDN0aElnM0ZSblNzN3g0emxkemJfbzA0ZFc3dVhteVZkRE04cmEtblotM0N4Qll5eHdOYVBKQzlEdnNpWVFIZ0p6Ulk1c2R2MG9IWVFSdEhscmhkbzk0ZnBrWDVSemZxc1c0RGlBcW90dV9ETWdmRmJPS3RyU0NRLTdJbHBWblp0MXZFc0ls?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -312,8 +311,18 @@
       "severity": 0.85
     },
     {
-      "title": "Gael Monfils reveals the first moment he knew he wanted to quit tennis after recent retirement - Tennis365",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MZnJ5VEY3bjhBYnR5RWFxMDNJY0RpNHo3WXJuenV3dm10TTlGdzlpQkNpelEwQU1pdThCRXNGTVFCU0o2eV9qWXRIRDdSRU9lVkozczh2cTd4ZXBTVUFNUHN0S3h0Y2pQTXAzbmJvdThJa1hFZUtmbW4tSkEyUQ?oc=5",
+      "title": "Tennis star who was banned over match-fixing announces sudden retirement at boxing match - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uWHNBeEJMbFRmT0NxelFLRU5NeUZZb1JJRjMybDl5eFpTWFNlcXJCOHpZcVVMMG93OW9aeGhic29SajNlQUk5Rk1NNnBRY0hNaE1JY0NLT21PTGo2N284aDBvT1FhOHp2MDRVS3FxSHYwU2FhZHFZMGtfY0c2QQ?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "retirement",
+      "severity": 0.85
+    },
+    {
+      "title": "Paris Olympics doubles gold medalist Peers to retire from tennis after the Australian Open - The Spec",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOeFZDVDJ3eDg1YzVjQ3hRMnBoRGxTODBPWEh4MVRUcVdZbGFGcnd2M216dDZYX0VGcnNxdGV6eldPX3RZRXBVVW9sY25vZmRWXzA0OW9BQzFrZ1BmaVl6SVNsaFI5dU12cFM4UnhVcUNJaTBFN1lNc2FHVEhkQjllTk9KWEcyNTRfZW8xV0ZxaGlWZkJkemJuSlZscG1LTFV4cjQzbVExZTdtdUZSbnU3UFB5OUllYWk2cDNTNHRaYXMwYS05QVNNb0F0Vy1Udk5rVWhwLU83WWFNUU5HTENSdDU4cUdrdm1sSkx3ZllFNVpVV3M0dGh3QVpSdXIzN3dKaHRPU2RWR0xjdw?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -432,16 +441,6 @@
       "severity": 0.75
     },
     {
-      "title": "Jannik Sinner Injury Rumors Take Terrifying Turn Ahead of 2027 ATP Season - Athlon Sports",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZi11SnRkQzNzZXBWbERnSTBNOUgyWExfTGxWY0NDRlNHZExQcE5UMmFyc09QdzhseGJwYWxhME4yekNfWUdUcGRSSVF5M1ZQOE0tWVpkSnNZMm8weC1maWs0WDdJbVppR1pQQmFVNWVPbGNpR1poZGhTcVJXWUdmUEpVNEl0VW1wajhsSg?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
       "title": "Jannik Sinner posts a two-word message that appears to hit back at alarming injury claims - Tennis365",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbmMtd1pfdVZJOUs2XzRnN1o1eVpJSEpMOWlJVXdkN1kzSDFKeWtoel9pS2QxXzhNRE1sMjVxVHoxRDhTOXhQc1drX3VMZ1VGWDd6QS1xaTJTRFB6Z2lKQ3A4aldPWHFWcE51bE9oRm1yYXlGNFl6U01SczBGcEVLcC1ackVHQU9acVE?oc=5",
       "summary": "",
@@ -452,8 +451,28 @@
       "severity": 0.75
     },
     {
+      "title": "2026 Re-imagined: What if Alcaraz and Sinner weren’t injured - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdnA1RWhoX2I5aVJWWEVvak9NX2hfYnd6ZGhza193bTdmTnJoNlhGWVVsSl9DYTY1R1Mxb0JoOHh5QTFtdE5CN092SHNKOW0zenVTTkNQZ1NYeVd2VHVJRGNWX1lsLWtuY0hPU3pRX0lOc3FfNGxINEtRYnBTTTZsZHFBa3hmZ21OWWstRXBuUHBBXzJFSV9OZHhuQkxDVHNEYmZYTnVvaXdHaFVKcFdlbVVWZGxqdnR3MGJWWWxIR1JSRGppN1NJUVl4eDYtUdIB1AFBVV95cUxOQWpqdjlQYlV4QWhuSWRmNFY0Vi15bDNvTk1hZFUzbTVNOFM1b3Zzek1tRDU0ckNJNGltQnN1WE9oblJZeGNTRUJnb2NoS1BjX2VPSkFCcGdWRUlkQXhVenQyZklhRkxTR0wwTThubzdjaFhxWXIwaTg4VHMyMlFUUmNMWFBBY2dDTFNvQTUxYjFrN1AyS3ZGd2ZrdFg1ai1ZcWo4ZUVOcXZqN1FYazc4M1k4Z1l5ZV9iZzA0VGtCOEhrTVYzdDFNREJoRGJRckpOSFF2cw?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
       "title": "Jack Draper enters Australian Open qualifying as former British No 1 eyes return from long injury layoff in 2027's first Grand Slam - Sky Sports",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTVZkSVJUT21qVUlQSk5FZkZqMXFvWmVHRm1zVlBYMkg0OGxhUFpaYmQ5ell0TXVZMzE5MmdhajRzMFlicUU5RW5iR1RpRG1pdnlpLURvckJ6S29EcnE1eWlrQUZtTXRSSUU3eVFDSDZfNzVoRlEzaVdSb3FMT05RUWt5b2lDS0dRcm1tb242eGRMS0RLenRONTBNMG12T2l6M0dBMVljZFlNSkVYdnpNSnRIQXlaTlRfR2tOVjdmU3YyVlV1cnpNV2dsS1QyU3ZpbDVhUGNYaUt4WmdIYmRYTFY2VTVvZUZ6cFVIOWxkZVlUcG5UdU1nSUROa25YV0N1NUR6aDR4TnU?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "Novak Djokovic vanquisher suffers injury setback as 'regrettable' error leaves ATP star out of Australian Open - Tennis365",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQandxREFBV2hwVTc5aVc2dEJBSEMxVXU3R1JtRzNYOEkzU1VjcUMwcERtV2JETTI3TUNzbS0xLUxaZFBCUVE4RVRDMGZVQk9FVVBTaVFHRFJ1YThkbHBzM0RBZ1JKRFl0VlFsRU9pY005azc0ZVU5ZkZ4b1RsQ21pVDZWSGx6QUxySkVxZHJzVUVTeXIzSXNRT2xWNUVZZ1drWTZsRzNYdXFOWDFZZXRSUWtHYw?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -502,8 +521,8 @@
       "severity": 0.75
     },
     {
-      "title": "Gila, l'infortunio è grave: rottura completa del tendine rotuleo del ginocchio sinistro - Eurosport.it",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOTHU0eVhmVW9yWHJwbzFCUm43d0dYdXNEWDRldnZqTjlEZGdBbnZLb2Y4VUJaTFdWbUtCZ1M1cW5hSXhMT3gzNGVBZ0k1aWZoNWMwa2NWOVlFdkxrdm5MeG84R0VtTWhBQmo0V2h3Q3RDcFVEN0ZGbVBGUWQ1cjZqb0FCUmhEaUNuRWExZ3dqRzhjOWc2M2lSLUlqWDZmOEdNTDZqcVpQbk4yYUh5UVlQQTFJNHc1UXA2UUpTWFNDcUVvRDlnOFFRTEM5cUZreXBHZ2tmUFdhTEpQUnM5Q1NqeHNNeW91aHFsOTJ1VFI5dmlTRHVQUFd2cmo4VjFoZ0twQUtxRENHbVd1dnM0YVN3ZWZ0NGhlZ3NwNF9rYmQwUjZuRktEdDFn?oc=5",
+      "title": "Infortunio Bolmaro, Dokossi ammette il contatto: \"Non volevo fargli male. È successo in un attimo\" - Eurosport.it",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVng1RUZXbUlsTERwblJJTk9UbGFfX0Mydk1vYTlybXlsVGQ4N3RfalZ4OWs5bTdhbUhwTkRWcnZVMDctZ0ZwUlUtOGxCbmxUdTdncE1PSFhSTDg5TlJta091RVljRzk2S05JUjVIdGdXcmx2TVJnOUtaY1V2MmZrR2ZXUmYzR2V0bTNTV2hyWmdxYjVLQUlnblRGekk1VVJlTDB1RW5FckJ0am12NHpKa2xIZ3F1LVMtLXBndklDX1lKODB6a1NITklndmtrTTAzcjg5S2pUc3k2TThhRTI4b0lETTFPZm1CTGV3MmxlRTNmWDdrMy1kcExSRklhdw?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -512,8 +531,8 @@
       "severity": 0.75
     },
     {
-      "title": "Infortunio Bolmaro, Dokossi ammette il contatto: \"Non volevo fargli male. È successo in un attimo\" - Eurosport.it",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVng1RUZXbUlsTERwblJJTk9UbGFfX0Mydk1vYTlybXlsVGQ4N3RfalZ4OWs5bTdhbUhwTkRWcnZVMDctZ0ZwUlUtOGxCbmxUdTdncE1PSFhSTDg5TlJta091RVljRzk2S05JUjVIdGdXcmx2TVJnOUtaY1V2MmZrR2ZXUmYzR2V0bTNTV2hyWmdxYjVLQUlnblRGekk1VVJlTDB1RW5FckJ0am12NHpKa2xIZ3F1LVMtLXBndklDX1lKODB6a1NITklndmtrTTAzcjg5S2pUc3k2TThhRTI4b0lETTFPZm1CTGV3MmxlRTNmWDdrMy1kcExSRklhdw?oc=5",
+      "title": "Inter, infortunio Dimarco: cosa filtra sulle sue condizioni - SNAI sportnews",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWlhVWTBfWHlDLXFiVlRuWTJiQl95cllhYS1HS1ZYQWdyZlV6bTBtN0VMcXQzMzNKNF9nNGc5djZjMHJKekl5dGRPQm5Ta1RrckdIQmt2a0M5cEhxbG1Jalk5eG13SzRSLVBRUjlTOXJhY1FqSEctb2hKNk1KUjlCb01sdTJ3WGtFU2J2QUJHMnhfbnR4?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -532,18 +551,8 @@
       "severity": 0.75
     },
     {
-      "title": "Medvedev: \"Senza l’infortunio di Alcaraz, Zverev non sarebbe numero 1. E Sinner...\" - Tennis World Italia",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjJwTHVQVXRKVllpQWIyV3c0eGcxR05Xc1hRbmxHaVpfWTJOUUxMbzRLczZVbmNLYXJjcjhIUzRsNGFHSTBnbmVVb0J1ZnZfak55VzZHZlY4ZzQtYUp1c1hKNlVGU1Fjc2ZjZVVaUElHQUZldjg3MzQtcnhNZ1dnRVJ6a2hVZk1NUE9zZDA1NHpmTUZWdUNkMlJvalNtMFZPXy1GdTNfdDA3TDZhdUtXbk1YeUtYMXptSU5WTDNrMlI5RTdGcFhiNXZMOHRRNnhtMENYVl82Z3lxR3ZWNnBseg?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Barazzutti preoccupato: \"Sinner, infortunio molto serio e tempi di recupero incerti\" - Tennis World Italia",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQelJVNWtLdmlBbmdISkRkS25KOUE3STdTcWRYa2t1dHRScjlxdmNVcWt2UUQzOXg2akxnekNib0FKZUptR2JJSGVEMHdLeUZPeGdmYzRIVGFiaUN4R09ta2FGWmVyUXE4N0RubFBtcmR5dVhKV2IyblltY09Cc0xwSGhqaHR4VWtqMlJrdGx0VE1JcjRsWEhrbHJHSnRyNkZsQUtBTWx0Y2RMb0YzSmtrR3RWVEtYakRWS1RCdExlWmV4c0dBZUZGbnJzTjFKdTdLbzBrenZZVEFzME5SRzBYQnhmTQ?oc=5",
+      "title": "Jannik Sinner, nuova sentenza sull’infortunio: “Un dettaglio ha fatto crack” - Sportal.it",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORktXU3NTUWVDdkRIY3gzdXBBbEE0czB4cEE5VHlfTXc2Q3RZYzFkcFlEYmt3MlJIV0g2UWt2RnY3M0tzSEN2Y0pBdVY0SjQzbFIzVXpNYXd2eHFaYjZyUTBUS0VYcDJBem85eTV1TzlfZUF0ZFdqcEhHX21KNmRXY2lQdGxENjRiaFNyNmVKQl9aWUR0LW80MHpSQ2k2ZXpTTVlzUTJabFU1bnc?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
