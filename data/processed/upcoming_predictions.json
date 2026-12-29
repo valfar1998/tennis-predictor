@@ -2762,26 +2762,13 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": true,
-      "hard_block": true,
-      "p_retire_boost": 0.2304,
-      "category": "withdrawal",
-      "headline": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
-      "source": "gnews_injury_it",
-      "severity": 0.92,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
-          "source": "gnews_injury_it",
-          "category": "withdrawal",
-          "severity": 0.92,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "has_alert": false,
+      "hard_block": false,
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_b": {
       "has_alert": false,
@@ -2795,26 +2782,13 @@
     "news_alert": {
       "pick_side": "A",
       "pick": {
-        "has_alert": true,
-        "hard_block": true,
-        "p_retire_boost": 0.2304,
-        "category": "withdrawal",
-        "headline": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
-        "source": "gnews_injury_it",
-        "severity": 0.92,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
-            "source": "gnews_injury_it",
-            "category": "withdrawal",
-            "severity": 0.92,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "has_alert": false,
+        "hard_block": false,
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
       "opponent": {
         "has_alert": false,
@@ -2825,10 +2799,10 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": true,
-      "hard_block_pick": true,
-      "headline": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
-      "category": "withdrawal"
+      "any_alert": false,
+      "hard_block_pick": false,
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.45,
     "retirement_context": {
@@ -33100,26 +33074,13 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": true,
-      "hard_block": true,
-      "p_retire_boost": 0.2304,
-      "category": "withdrawal",
-      "headline": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
-      "source": "gnews_injury_it",
-      "severity": 0.92,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
-          "source": "gnews_injury_it",
-          "category": "withdrawal",
-          "severity": 0.92,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "has_alert": false,
+      "hard_block": false,
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_b": {
       "has_alert": false,
@@ -33133,26 +33094,13 @@
     "news_alert": {
       "pick_side": "A",
       "pick": {
-        "has_alert": true,
-        "hard_block": true,
-        "p_retire_boost": 0.2304,
-        "category": "withdrawal",
-        "headline": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
-        "source": "gnews_injury_it",
-        "severity": 0.92,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
-            "source": "gnews_injury_it",
-            "category": "withdrawal",
-            "severity": 0.92,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "has_alert": false,
+        "hard_block": false,
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
       "opponent": {
         "has_alert": false,
@@ -33163,10 +33111,10 @@
         "n_hits": 0,
         "hits": []
       },
-      "any_alert": true,
-      "hard_block_pick": true,
-      "headline": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
-      "category": "withdrawal"
+      "any_alert": false,
+      "hard_block_pick": false,
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.45,
     "retirement_context": {
