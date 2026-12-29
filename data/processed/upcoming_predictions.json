@@ -2728,7 +2728,8 @@
         "news: withdrawal \u2014 Stan Wawrinka svela i progetti dopo il ritiro: \u00abSci, fondue e vino\u00bb. Quale il pi\u00f9 bel ricordo dei suoi genitori? - blue News",
         "news: withdrawal \u2014 Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
         "news: withdrawal \u2014 Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
-        "news: withdrawal \u2014 Verstappen rivela: \"Ho pensato seriamente al ritiro. Ne ho parlato con FIA e F1\" - Eurosport.it"
+        "news: withdrawal \u2014 Verstappen rivela: \"Ho pensato seriamente al ritiro. Ne ho parlato con FIA e F1\" - Eurosport.it",
+        "news: withdrawal \u2014 Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport"
       ],
       "review_reasons": []
     },
@@ -2765,21 +2766,12 @@
       "hard_block": true,
       "p_retire_boost": 0.2304,
       "category": "withdrawal",
-      "headline": "Verstappen rivela: \"Ho pensato seriamente al ritiro. Ne ho parlato con FIA e F1\" - Eurosport.it",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMTZFT2F3ZHJ2NkxJTmQ4cnBvVG9jZFlPZkFZVXZRLWdreXZxam56TWIwd0FFRzR5Nkg3Q096V0RXNTNmVGRUT1JMN1RKaWNhQlZHQ2FNWjN1S1JrcUNtX3J2c2V3d1N0ak5hMUZOSmp3aXh2ejhVTUFpWUVpbEhjRkxWQ3M2cW5EX1B1X19vVktYN1FocTJSMG81dlRjTEd6U3dRRHBhTFV1dkVsdkJEbjk3M0VhSGRVaWRUWnlmZ1puMVJJRDFfU3pTS0xiYzBxUWZucVp0WG5PemZySVVpRU5CUkhSUkFSWGFNbzdnYTNUNm1ZTzE4b0wzYlVUdG5rX2hnTnJRX1VuT2hhT2pqSERoRFFBcTUxWnRwSFE2RlJVQ1JuUGN4MQ?oc=5",
+      "headline": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
       "source": "gnews_injury_it",
       "severity": 0.92,
-      "n_hits": 2,
+      "n_hits": 1,
       "hits": [
-        {
-          "title": "Verstappen rivela: \"Ho pensato seriamente al ritiro. Ne ho parlato con FIA e F1\" - Eurosport.it",
-          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMTZFT2F3ZHJ2NkxJTmQ4cnBvVG9jZFlPZkFZVXZRLWdreXZxam56TWIwd0FFRzR5Nkg3Q096V0RXNTNmVGRUT1JMN1RKaWNhQlZHQ2FNWjN1S1JrcUNtX3J2c2V3d1N0ak5hMUZOSmp3aXh2ejhVTUFpWUVpbEhjRkxWQ3M2cW5EX1B1X19vVktYN1FocTJSMG81dlRjTEd6U3dRRHBhTFV1dkVsdkJEbjk3M0VhSGRVaWRUWnlmZ1puMVJJRDFfU3pTS0xiYzBxUWZucVp0WG5PemZySVVpRU5CUkhSUkFSWGFNbzdnYTNUNm1ZTzE4b0wzYlVUdG5rX2hnTnJRX1VuT2hhT2pqSERoRFFBcTUxWnRwSFE2RlJVQ1JuUGN4MQ?oc=5",
-          "source": "gnews_injury_it",
-          "category": "withdrawal",
-          "severity": 0.92,
-          "published": "",
-          "channel": "rss"
-        },
         {
           "title": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
@@ -2807,21 +2799,12 @@
         "hard_block": true,
         "p_retire_boost": 0.2304,
         "category": "withdrawal",
-        "headline": "Verstappen rivela: \"Ho pensato seriamente al ritiro. Ne ho parlato con FIA e F1\" - Eurosport.it",
-        "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMTZFT2F3ZHJ2NkxJTmQ4cnBvVG9jZFlPZkFZVXZRLWdreXZxam56TWIwd0FFRzR5Nkg3Q096V0RXNTNmVGRUT1JMN1RKaWNhQlZHQ2FNWjN1S1JrcUNtX3J2c2V3d1N0ak5hMUZOSmp3aXh2ejhVTUFpWUVpbEhjRkxWQ3M2cW5EX1B1X19vVktYN1FocTJSMG81dlRjTEd6U3dRRHBhTFV1dkVsdkJEbjk3M0VhSGRVaWRUWnlmZ1puMVJJRDFfU3pTS0xiYzBxUWZucVp0WG5PemZySVVpRU5CUkhSUkFSWGFNbzdnYTNUNm1ZTzE4b0wzYlVUdG5rX2hnTnJRX1VuT2hhT2pqSERoRFFBcTUxWnRwSFE2RlJVQ1JuUGN4MQ?oc=5",
+        "headline": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
         "source": "gnews_injury_it",
         "severity": 0.92,
-        "n_hits": 2,
+        "n_hits": 1,
         "hits": [
-          {
-            "title": "Verstappen rivela: \"Ho pensato seriamente al ritiro. Ne ho parlato con FIA e F1\" - Eurosport.it",
-            "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMTZFT2F3ZHJ2NkxJTmQ4cnBvVG9jZFlPZkFZVXZRLWdreXZxam56TWIwd0FFRzR5Nkg3Q096V0RXNTNmVGRUT1JMN1RKaWNhQlZHQ2FNWjN1S1JrcUNtX3J2c2V3d1N0ak5hMUZOSmp3aXh2ejhVTUFpWUVpbEhjRkxWQ3M2cW5EX1B1X19vVktYN1FocTJSMG81dlRjTEd6U3dRRHBhTFV1dkVsdkJEbjk3M0VhSGRVaWRUWnlmZ1puMVJJRDFfU3pTS0xiYzBxUWZucVp0WG5PemZySVVpRU5CUkhSUkFSWGFNbzdnYTNUNm1ZTzE4b0wzYlVUdG5rX2hnTnJRX1VuT2hhT2pqSERoRFFBcTUxWnRwSFE2RlJVQ1JuUGN4MQ?oc=5",
-            "source": "gnews_injury_it",
-            "category": "withdrawal",
-            "severity": 0.92,
-            "published": "",
-            "channel": "rss"
-          },
           {
             "title": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
             "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
@@ -2844,7 +2827,7 @@
       },
       "any_alert": true,
       "hard_block_pick": true,
-      "headline": "Verstappen rivela: \"Ho pensato seriamente al ritiro. Ne ho parlato con FIA e F1\" - Eurosport.it",
+      "headline": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
       "category": "withdrawal"
     },
     "p_retire": 0.45,
@@ -33083,7 +33066,8 @@
         "news: withdrawal \u2014 Stan Wawrinka svela i progetti dopo il ritiro: \u00abSci, fondue e vino\u00bb. Quale il pi\u00f9 bel ricordo dei suoi genitori? - blue News",
         "news: withdrawal \u2014 Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
         "news: withdrawal \u2014 Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
-        "news: withdrawal \u2014 Verstappen rivela: \"Ho pensato seriamente al ritiro. Ne ho parlato con FIA e F1\" - Eurosport.it"
+        "news: withdrawal \u2014 Verstappen rivela: \"Ho pensato seriamente al ritiro. Ne ho parlato con FIA e F1\" - Eurosport.it",
+        "news: withdrawal \u2014 Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport"
       ],
       "review_reasons": []
     },
@@ -33120,21 +33104,12 @@
       "hard_block": true,
       "p_retire_boost": 0.2304,
       "category": "withdrawal",
-      "headline": "Verstappen rivela: \"Ho pensato seriamente al ritiro. Ne ho parlato con FIA e F1\" - Eurosport.it",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMTZFT2F3ZHJ2NkxJTmQ4cnBvVG9jZFlPZkFZVXZRLWdreXZxam56TWIwd0FFRzR5Nkg3Q096V0RXNTNmVGRUT1JMN1RKaWNhQlZHQ2FNWjN1S1JrcUNtX3J2c2V3d1N0ak5hMUZOSmp3aXh2ejhVTUFpWUVpbEhjRkxWQ3M2cW5EX1B1X19vVktYN1FocTJSMG81dlRjTEd6U3dRRHBhTFV1dkVsdkJEbjk3M0VhSGRVaWRUWnlmZ1puMVJJRDFfU3pTS0xiYzBxUWZucVp0WG5PemZySVVpRU5CUkhSUkFSWGFNbzdnYTNUNm1ZTzE4b0wzYlVUdG5rX2hnTnJRX1VuT2hhT2pqSERoRFFBcTUxWnRwSFE2RlJVQ1JuUGN4MQ?oc=5",
+      "headline": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
       "source": "gnews_injury_it",
       "severity": 0.92,
-      "n_hits": 2,
+      "n_hits": 1,
       "hits": [
-        {
-          "title": "Verstappen rivela: \"Ho pensato seriamente al ritiro. Ne ho parlato con FIA e F1\" - Eurosport.it",
-          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMTZFT2F3ZHJ2NkxJTmQ4cnBvVG9jZFlPZkFZVXZRLWdreXZxam56TWIwd0FFRzR5Nkg3Q096V0RXNTNmVGRUT1JMN1RKaWNhQlZHQ2FNWjN1S1JrcUNtX3J2c2V3d1N0ak5hMUZOSmp3aXh2ejhVTUFpWUVpbEhjRkxWQ3M2cW5EX1B1X19vVktYN1FocTJSMG81dlRjTEd6U3dRRHBhTFV1dkVsdkJEbjk3M0VhSGRVaWRUWnlmZ1puMVJJRDFfU3pTS0xiYzBxUWZucVp0WG5PemZySVVpRU5CUkhSUkFSWGFNbzdnYTNUNm1ZTzE4b0wzYlVUdG5rX2hnTnJRX1VuT2hhT2pqSERoRFFBcTUxWnRwSFE2RlJVQ1JuUGN4MQ?oc=5",
-          "source": "gnews_injury_it",
-          "category": "withdrawal",
-          "severity": 0.92,
-          "published": "",
-          "channel": "rss"
-        },
         {
           "title": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
@@ -33162,21 +33137,12 @@
         "hard_block": true,
         "p_retire_boost": 0.2304,
         "category": "withdrawal",
-        "headline": "Verstappen rivela: \"Ho pensato seriamente al ritiro. Ne ho parlato con FIA e F1\" - Eurosport.it",
-        "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMTZFT2F3ZHJ2NkxJTmQ4cnBvVG9jZFlPZkFZVXZRLWdreXZxam56TWIwd0FFRzR5Nkg3Q096V0RXNTNmVGRUT1JMN1RKaWNhQlZHQ2FNWjN1S1JrcUNtX3J2c2V3d1N0ak5hMUZOSmp3aXh2ejhVTUFpWUVpbEhjRkxWQ3M2cW5EX1B1X19vVktYN1FocTJSMG81dlRjTEd6U3dRRHBhTFV1dkVsdkJEbjk3M0VhSGRVaWRUWnlmZ1puMVJJRDFfU3pTS0xiYzBxUWZucVp0WG5PemZySVVpRU5CUkhSUkFSWGFNbzdnYTNUNm1ZTzE4b0wzYlVUdG5rX2hnTnJRX1VuT2hhT2pqSERoRFFBcTUxWnRwSFE2RlJVQ1JuUGN4MQ?oc=5",
+        "headline": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
         "source": "gnews_injury_it",
         "severity": 0.92,
-        "n_hits": 2,
+        "n_hits": 1,
         "hits": [
-          {
-            "title": "Verstappen rivela: \"Ho pensato seriamente al ritiro. Ne ho parlato con FIA e F1\" - Eurosport.it",
-            "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMTZFT2F3ZHJ2NkxJTmQ4cnBvVG9jZFlPZkFZVXZRLWdreXZxam56TWIwd0FFRzR5Nkg3Q096V0RXNTNmVGRUT1JMN1RKaWNhQlZHQ2FNWjN1S1JrcUNtX3J2c2V3d1N0ak5hMUZOSmp3aXh2ejhVTUFpWUVpbEhjRkxWQ3M2cW5EX1B1X19vVktYN1FocTJSMG81dlRjTEd6U3dRRHBhTFV1dkVsdkJEbjk3M0VhSGRVaWRUWnlmZ1puMVJJRDFfU3pTS0xiYzBxUWZucVp0WG5PemZySVVpRU5CUkhSUkFSWGFNbzdnYTNUNm1ZTzE4b0wzYlVUdG5rX2hnTnJRX1VuT2hhT2pqSERoRFFBcTUxWnRwSFE2RlJVQ1JuUGN4MQ?oc=5",
-            "source": "gnews_injury_it",
-            "category": "withdrawal",
-            "severity": 0.92,
-            "published": "",
-            "channel": "rss"
-          },
           {
             "title": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
             "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekRfbi1PcHRkNGNhbzFtUHVZX3VZTE5sc05fclBzMFYzdFB6ZUJaTUZWRWZZZVFCYWNOQ3A1WVlKSEJmYUZBb0FhWlFyLUoxdzlzWHZCdjE0T2pXZzdTdzBld1ZMczBjcy1WVWNfVHV4R2o3T0JaSXpMeURUNVRKTVhYM0t4RWN2TThvamxXRktNS0V4aWRCTmdQTGJLYTA2b0NpUkVUVDlROFpQQ29zWDFLN1o2cFVwdVdlVGNHM2RRVC1M?oc=5",
@@ -33199,7 +33165,7 @@
       },
       "any_alert": true,
       "hard_block_pick": true,
-      "headline": "Verstappen rivela: \"Ho pensato seriamente al ritiro. Ne ho parlato con FIA e F1\" - Eurosport.it",
+      "headline": "Basile: \u201cDa quando si \u00e8 ritirato Federer guardo poco tennis\u201d. Poi svela l\u2019erede di Roger - Lottomatica.Sport",
       "category": "withdrawal"
     },
     "p_retire": 0.45,
