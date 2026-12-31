@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-31T11:45:28.558751+00:00",
+  "fetched_at": "2026-12-31T21:49:04.902662+00:00",
   "n_items": 50,
   "n_raw": 130,
   "errors": [
@@ -10,16 +10,6 @@
     "reddit: fetch failed"
   ],
   "items": [
-    {
-      "title": "Jack Draper withdraws from Australian Open to manage latest tennis comeback - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWkZLVENVcjBGTkhMMEduVXVGb1c4WE1ibGM2TzFodDJzWEk5VTRfMWpMUUl4a0dTUm40WFdQTDRVbWxQdFhuZS02TlYxbzg4ZHQzSWtNT3lqVDQySTNoRjBBNlc2OEJyVzVfS1hwd05haE9kSW5xWDB2TW81NFgtUGUtOEVWejhVcE90cDlUdVF0YzlzOEE?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.95
-    },
     {
       "title": "Eva Lys Leads Australian Open Withdrawal Wave With Heartbreaking End to 18-Grand Slam Streak - EssentiallySports",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTmxGM1piVDQxaDllZFFBYzVkN1dWYlZYY0NmWjJLTjFEZmpMSzBHR3duZ3NpY3kyNnFKVm9pNDZkMEl4WDZIS1RtSnFZTElsQXlJLVRmTml4RS12Z3FDYzl2VjFQUFlsbUlLY3R4ZVI3X2NSWlpGR0ZPU3loYXJPZHBNRnluMmowbWJUNzFaWDgyMnY4dVJialFvc08zV1JtRVpIemtYakxJNG9WYUhiWUttVzVDdHZYT0ZzbFlpakJxN0dfbDE2Y2Rpa2VkdjNRRjFMYXJ5MnFwWW1GSnc?oc=5",
@@ -101,6 +91,16 @@
       "severity": 0.85
     },
     {
+      "title": "John Peers gearing up for final month before retirement - Tennis Australia",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMDJlSmF0b0ZNS3UwdGtHYkN0RGRMaU9jd010dXB5UklYbU5DWXNfUmdONDdkaXY2SDk4bDE5VlVrRmpBREZtWlBTODlMTUYwaVctcjdaa2xSczQyVmRYd0JZVVZzT1diTHI2c0Vnbm1BbDVOZ2NpNllIbDFFSzFhR1V0bDk1dw?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "retirement",
+      "severity": 0.85
+    },
+    {
       "title": "Draper will not make injury comeback in Australia",
       "link": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
       "summary": "",
@@ -113,16 +113,6 @@
     {
       "title": "“I can compete and play”: Tsitsipas set for United Cup return after shoulder injury - Tennis Majors",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM3hzQVdESzF1c29JRHpLSGxaaGU5eHlBYWZhelRBVndiVFNvdC1oMWY2VU54Z09UQ2FMWnBvMFl4NU9pb0JTUjdjWFphX21MNkltRWJON3E1a1FaSFFnVl91cFpSNThKLVkwcmdSREotZUtwNWwzRVVaR2dsWG9rSjNRejd4amJWLVdVQlVyVQ?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Jack Draper to miss Australian Open as he continues recovery from arm injury - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZzNHR3hXRExEcDBvVEJoQzFvS1E5Q0JyalZCdE5HdHZSZUZZUUhTSlppZmdtNVdLS0I5NkNqMjZVNXNEQUVyZ1NHR2UyWndpREtiV3ZmUzFIU19sdW90QkFDWnpLS1FZY3dvaVNoVElpT1FxYU9xRFpJTXBGNm5qUDZaVzIwUkdLcVlveTVQMWxoSkUzZ09KMzlIZmhGQ2s?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -151,16 +141,6 @@
       "severity": 0.75
     },
     {
-      "title": "Greg Rusedski explains why Jannik Sinner's injury situation is concerning him - Tennis World USA",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcnB3ZFlkZTBxbFI0SEJNSzhxd01NUFR3N21LZmFjc1dscHFXbllKbGZ2aWVGNHNCcUZ2QklpYUpFdmNPNl9LbWtwYkF5RkxlSTJ2cWRKc2N2TEdTOTBHZ3lqRFM5aV9kUGpXVDJOZHREa2tZcXV6Um8xbHN4U2I3ZklTVE41d1Q4cGY4RGFPTXVEZk9WSDZ3a0x3eFVYLUVDNlktMGoyUVAzMTR5alk1NVg5Q2xsdXM5ZUdRWjJtckJ1M0kyeU1tai1rYjVCa2V5Snd1ejlBVXFHUQ?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
       "title": "Lopez says Alcaraz's wrist injury actually made him a better player - www.tenniswatcher.com",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV2VyZzBWSlc5UVRQNTZJalBLR1pMQ3ZndmJUTkVKREZwWU8xV0h6VDVteXhidk12OGx4Q2g0VnlaQm5wa2hKNDNJa05aQmM3Nk9IMkR3ZXF6d3g0eVczNjJJR0NNcUw2ZFZSZ2sxLU5XY0hrRUZmVV9EbzhFVVZ3OVZEVUhGQQ?oc=5",
       "summary": "",
@@ -173,26 +153,6 @@
     {
       "title": "Emma Raducanu 'confident' but expects 'hiccups' before return from injury at United Cup - BBC",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MZXFKdkJZS3lPeWRqUE1OYUZEZHZ5N0o1WFZzZUw2clhudk44UklySnZWR3ZKenRaZVhhbWNDbExhQ1pMQjE5WDE0cUJYZmQyUHJKeG5DUFRqMktZWlltN2pzRXFIQQ?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Carlos Alcaraz agrees he is playing better now than before his injury after Alexander Zverev win - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWF1dzlXX2JJNlBLMkJFNUZJcTRzcG9jZVdzdmFYRmJ6Z3FuUEZaSVlWMVZvRHRtbzZoQ0dfNmRZUDgzMVFuNFpTMDIwanJaNEpzT3FONWVIbU9HOUxYdnprOVUzYWtEalY1M0VCb3I0UWNjU3lxRkNleVFwV0I3Q2wtel9KSVBpOVZfNGUyc0tJakFwQUpn?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "“Literally Hopeless,” “Not A Good Sign” – Carlos Alcaraz Fans Deflated as Spaniard Raises New Injury Concern After Six Kings Slam Defeat - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU2lIcnQyR0V0MnNYbUt4bnJ4dmE0aFIyUW1wZ3VYUzNjZUFEWFFCeFZ0QWNqLWFuYVhxeFF3N2w1bkRpRGVFdXlYV2xHaEdDcVRad2NBMFJFWEV6QllfM2pwMjZrVUFZTktaZkI5RkhCOUc5ZGt4X0JnUTQwa2VDS0c2LW53V0pxdFFoY040ZzhHUQ?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -221,8 +181,8 @@
       "severity": 0.75
     },
     {
-      "title": "Feliciano Lopez makes 'crazy' claim about Carlos Alcaraz after injury comeback - Tennis World USA",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYmZrQ1F6RnN0SHJvdDBKb1lOVDhWN3h4azNFMkdPR3ZYUzh4MmE4N1NKdlJUNlJTaHlEOFc3LXphUFZaRFVvTDlnc3FUUE1KUVNBNDIyODJib2ptNjVQVkhqeHFLU1NPNE5WaDJxSHFsZkRidTZlVjZGcVNlSU9GM2M4T2JZSHNJMXFxNGNkWFo3VlNMNlp4ZkpkSV9oWW44dmJqYzZvOWV6VktEOVZJSnJ0elhQU19May1FVVU4WHdYMzAwQUNIQ21yOGI3UTAxX2w1ZzRTVDR2UQ?oc=5",
+      "title": "Carlos Alcaraz agrees he is playing better now than before his injury after Alexander Zverev win - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWF1dzlXX2JJNlBLMkJFNUZJcTRzcG9jZVdzdmFYRmJ6Z3FuUEZaSVlWMVZvRHRtbzZoQ0dfNmRZUDgzMVFuNFpTMDIwanJaNEpzT3FONWVIbU9HOUxYdnprOVUzYWtEalY1M0VCb3I0UWNjU3lxRkNleVFwV0I3Q2wtel9KSVBpOVZfNGUyc0tJakFwQUpn?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -231,8 +191,38 @@
       "severity": 0.75
     },
     {
-      "title": "2026 Re-imagined: What if Alcaraz and Sinner weren’t injured - The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdnA1RWhoX2I5aVJWWEVvak9NX2hfYnd6ZGhza193bTdmTnJoNlhGWVVsSl9DYTY1R1Mxb0JoOHh5QTFtdE5CN092SHNKOW0zenVTTkNQZ1NYeVd2VHVJRGNWX1lsLWtuY0hPU3pRX0lOc3FfNGxINEtRYnBTTTZsZHFBa3hmZ21OWWstRXBuUHBBXzJFSV9OZHhuQkxDVHNEYmZYTnVvaXdHaFVKcFdlbVVWZGxqdnR3MGJWWWxIR1JSRGppN1NJUVl4eDYtUdIB1AFBVV95cUxOQWpqdjlQYlV4QWhuSWRmNFY0Vi15bDNvTk1hZFUzbTVNOFM1b3Zzek1tRDU0ckNJNGltQnN1WE9oblJZeGNTRUJnb2NoS1BjX2VPSkFCcGdWRUlkQXhVenQyZklhRkxTR0wwTThubzdjaFhxWXIwaTg4VHMyMlFUUmNMWFBBY2dDTFNvQTUxYjFrN1AyS3ZGd2ZrdFg1ai1ZcWo4ZUVOcXZqN1FYazc4M1k4Z1l5ZV9iZzA0VGtCOEhrTVYzdDFNREJoRGJRckpOSFF2cw?oc=5",
+      "title": "Alexander Zverev reveals unusual off-season approach and delivers Australian Open injury update - Tennis365",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUk5oRkg3ZC1Gd2Zpem1yUW0wVl9YZXFmb05tQ2RyVGROYi0zMGhRU3hTZkI5QVZpVkwzc1VkeXI3MGdFa2pGTlJNYWhWQUhsclNnYmlQeFBsRGJ5SmQ3WXRRUnZpaVRHejhZcVlSbVFabVZNVlA2RHA5SkhQRDhQcXcwdEhOUjkxeUtueFp4ZGJ3LUg5aUhoLXZkR1Rhc0FGVjdmQS1yd0N0OTRNVkxKT0p3?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "“Literally Hopeless,” “Not A Good Sign” – Carlos Alcaraz Fans Deflated as Spaniard Raises New Injury Concern After Six Kings Slam Defeat - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU2lIcnQyR0V0MnNYbUt4bnJ4dmE0aFIyUW1wZ3VYUzNjZUFEWFFCeFZ0QWNqLWFuYVhxeFF3N2w1bkRpRGVFdXlYV2xHaEdDcVRad2NBMFJFWEV6QllfM2pwMjZrVUFZTktaZkI5RkhCOUc5ZGt4X0JnUTQwa2VDS0c2LW53V0pxdFFoY040ZzhHUQ?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "‘Something a little bit crazy’ - Grand Slam champion makes bold Carlos Alcaraz claim after injury comeback - Tennis365",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDJ2cTRlZldwTGlYUDhSZDRWUzNLNnhZczRfNXkxYVZGYTU1SEttWHh0X1NNN3BSZWF5by1OMjljb05VREFQbXlPVkFpc1AzanpBYnFkeVBvUGY2MjBEQmhGZ0xIaTljdEhEbnJ4alBSNWxBZ3VwOWlqQVU3T2UyXy1HQ1R4cXJUb1FsYV9kaXZJNFdJTHdsV2UxU3Y3eXZyTFl4Z1daMnM?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "Feliciano Lopez makes 'crazy' claim about Carlos Alcaraz after injury comeback - Tennis World USA",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYmZrQ1F6RnN0SHJvdDBKb1lOVDhWN3h4azNFMkdPR3ZYUzh4MmE4N1NKdlJUNlJTaHlEOFc3LXphUFZaRFVvTDlnc3FUUE1KUVNBNDIyODJib2ptNjVQVkhqeHFLU1NPNE5WaDJxSHFsZkRidTZlVjZGcVNlSU9GM2M4T2JZSHNJMXFxNGNkWFo3VlNMNlp4ZkpkSV9oWW44dmJqYzZvOWV6VktEOVZJSnJ0elhQU19May1FVVU4WHdYMzAwQUNIQ21yOGI3UTAxX2w1ZzRTVDR2UQ?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -251,8 +241,18 @@
       "severity": 0.75
     },
     {
-      "title": "‘Something a little bit crazy’ - Grand Slam champion makes bold Carlos Alcaraz claim after injury comeback - Tennis365",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDJ2cTRlZldwTGlYUDhSZDRWUzNLNnhZczRfNXkxYVZGYTU1SEttWHh0X1NNN3BSZWF5by1OMjljb05VREFQbXlPVkFpc1AzanpBYnFkeVBvUGY2MjBEQmhGZ0xIaTljdEhEbnJ4alBSNWxBZ3VwOWlqQVU3T2UyXy1HQ1R4cXJUb1FsYV9kaXZJNFdJTHdsV2UxU3Y3eXZyTFl4Z1daMnM?oc=5",
+      "title": "2026 Re-imagined: What if Alcaraz and Sinner weren’t injured - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdnA1RWhoX2I5aVJWWEVvak9NX2hfYnd6ZGhza193bTdmTnJoNlhGWVVsSl9DYTY1R1Mxb0JoOHh5QTFtdE5CN092SHNKOW0zenVTTkNQZ1NYeVd2VHVJRGNWX1lsLWtuY0hPU3pRX0lOc3FfNGxINEtRYnBTTTZsZHFBa3hmZ21OWWstRXBuUHBBXzJFSV9OZHhuQkxDVHNEYmZYTnVvaXdHaFVKcFdlbVVWZGxqdnR3MGJWWWxIR1JSRGppN1NJUVl4eDYtUdIB1AFBVV95cUxOQWpqdjlQYlV4QWhuSWRmNFY0Vi15bDNvTk1hZFUzbTVNOFM1b3Zzek1tRDU0ckNJNGltQnN1WE9oblJZeGNTRUJnb2NoS1BjX2VPSkFCcGdWRUlkQXhVenQyZklhRkxTR0wwTThubzdjaFhxWXIwaTg4VHMyMlFUUmNMWFBBY2dDTFNvQTUxYjFrN1AyS3ZGd2ZrdFg1ai1ZcWo4ZUVOcXZqN1FYazc4M1k4Z1l5ZV9iZzA0VGtCOEhrTVYzdDFNREJoRGJRckpOSFF2cw?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "Novak Djokovic sends warning to rivals with Six Kings Slam win as Zverev makes unusual request after injury scare - Tennis365",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVY5d0VqMnFmSUotMTRra0JaaU16cGlWbmpjbHBmdjk5SlBhN2pScENDS2dzdGpWN1NhZkNSMkljWTM0UmowTjVXNnFzaGFEbGhLRG42ZjJXYjJtSUIyMGQ4cy16aUxkYTNoOHhYZ3FiYktxTVVqb1pMY041WUZKanZFRnZ3eWFMbWZXeXYtM240YS0xczlZelVQRDFpaG5qY1RzczJocnpNTnhsUmhwaldtQjJ3bFBpX3Z5Y2lJVQ?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -281,16 +281,6 @@
       "severity": 0.75
     },
     {
-      "title": "Novak Djokovic sends warning to rivals with Six Kings Slam win as Zverev makes unusual request after injury scare - Tennis365",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVY5d0VqMnFmSUotMTRra0JaaU16cGlWbmpjbHBmdjk5SlBhN2pScENDS2dzdGpWN1NhZkNSMkljWTM0UmowTjVXNnFzaGFEbGhLRG42ZjJXYjJtSUIyMGQ4cy16aUxkYTNoOHhYZ3FiYktxTVVqb1pMY041WUZKanZFRnZ3eWFMbWZXeXYtM240YS0xczlZelVQRDFpaG5qY1RzczJocnpNTnhsUmhwaldtQjJ3bFBpX3Z5Y2lJVQ?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
       "title": "Emma Raducanu reveals modest expectations for 2027 season amid injury-ravaged spell - talkSPORT",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdC0ya0hkV3JFTHBCeGg3ZGhvRWRhcXRMdEY5OXExbUp2c0JOMjFJbmE1QzJyZm5mNl9nd3V2UjhERlg0czJTbGV2MmowcDQ4NEVYLVkzNFVMOEdpQnNaZE40a3JJUmplT2NhVkpHZERJM1J1TkdoNThSTk5aZXhvX1B3b0JTZUVFVTlPOGJBNFJmVUh1dW9pVHR3?oc=5",
       "summary": "",
@@ -303,6 +293,16 @@
     {
       "title": "Djokovic: 'Very challenging for Sinner to come back' from knee injury - TNT Sports",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZENHWGZLY3RoWDVFMEJwQ3BXNFBBc3BZZDZQcFRZUC03aDdLVF9aaFlDWHkzQUE3LVRBQzRHeUxwNDVZZkhmYUNuRGFWTDRHNXcyNmlqRmJuejVaQ013UGRBWVR2TUJvVjhkNjRRQkcwTm40ZDdXQlVKOThRNDZKcUJSMzVsNzRIajlFM0c4TEJTUzdkRGFhWi1DV2FZOHdaN3g5VjRzOWwyZHFIaC1uZFdEcG41dFA0WDJzelNheldFZDRnUUdNZEVUQzV3bkdjZXFrM25oWTBrTWtBRmZyUTBScw?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "ATP star who beat Wawrinka and Nishikori eyes final French Open farewell after brutal injury period - Tennis365",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSDNmVkpoZkRIc1NHR1cxbnVXVlJTcXI5SW1YenZPSHM2X2tuME41ZzUzVXB1NXh4dGwwWE5xZ2R2bUw2ZE1KYXptcXNTNXFHOHlaRjJPblVPNjVuT0lBdjZQSmJOVUFqSHJwckx4MU1YN0JhT3k2NVRjenRHdDlkbWt3Q2JGRlRFX1pLb2E4ZndKZWlvZnRiVU5qR193UkdNTFFoRFVacW5CZ0dnMjFEaEJZdm1sNkU?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -361,16 +361,6 @@
       "severity": 0.75
     },
     {
-      "title": "Carlos Alcaraz domina Zverev: “Ho ritrovato il ritmo, dopo l’infortunio mi sento un giocatore migliore” - OA Sport",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWVVEb3pDOEVwX0ZRWWp3SnJBaWJqMUg1WFRaYUh5bHRhc3U5VklzTmxyRG1HYUpFajBUcHJzY18zeEF1cW9Rc29HZ0Mwa0NJcVNpb3NvUktlWHJLOWUyMHdpQWFLMGtseEhxamdTN3N4WXVKOF9tZENBakZrUm8wLXBzR0QwNkFycVp0dTZYM09uR3d0T3Jod1pHaF9NSmVwTHp0MUtNYzlna05XRWw1cERKdlJUa2xTaC1HUXhPcjVWRmxQVjR1d2hR0gHPAUFVX3lxTE9NYl82LV9GVDItendld1FSYXdDRlc3ZXVaY016VVhzUmwtajllcmlQRDNZQkd6Nk9pMkQxbnlfaGdkYlBoelZ0TGYxbTNvbFJkYzZlYTk4YVNOdDZKeEhWTklhcWVyQW1iWEdVdnJZUEVYVTRUZ190Mm11RFBaV3BTbnY3UldXdFQ4VS1ucTE4UW95c2dkU0dNaWduc29pTmIteEhiT3BIZWhKYzRJSzRoUDZfcmpscUwtQUROYlV4UmVDRjNoTWNEVVM4WE05SQ?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
       "title": "Djokovic netto: \"Sinner, durissima tornare. Con un infortunio così…\" - Tuttosport",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFI2QS1PSUlqRGRBQ2s4Q2p2eWtlRThOZkZZYUY2UkplRE1KUE5ZMFc5SmoxSHZOS1BQLWJIMFdtcVFwc0ZqNDlkaFB2ZG1BbVN6b2xfN1piQnVhTGVqeWFtSnYwRFpYYmFWWVBnQzJsenhkSDFPY2pXWTgycEhxWmR2QjltbEc5NXgwSmJSNVRUQVhiWlBxYWltdTFvNnZWQ3dNMi1TbWVUTFNqTkxHTXNUanB6dlhRWWlTY0130gHAAUFVX3lxTE51N0FJM3h2bHdXbG9oQjVjV2paSFVIajBxbnEweHIwX1RqcFdpZm1LU1lFemE4bUJqQXB1akNsQklUYTRjcFZ5U3NTWUNtZ3U0OXlISzhzbVlLRms1X2dka3p3RFB3U2I2cTYySHFpWHR3MENkQTcwWEQxQ2lGeFVocThhY2VaRDBjc1NTQWpfV2s5eWVzREpGRmliZ1BnaFdCRkF6a1d4R2JhT1p0cEtMRmxQZ0E2Z2NnYnItS2FDMg?oc=5",
       "summary": "",
@@ -391,8 +381,8 @@
       "severity": 0.75
     },
     {
-      "title": "Djokovic spaventa Sinner: “Sarà molto difficile per lui tornare dall’infortunio”. Il motivo - Lottomatica.Sport",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcE1tX1ozT1VWUVZyMkwxN0hwa25HVl9QRFFIQmpJQzhCRFVCdC1fNnJndDZKVl9FanZmU2NiU0lHWTBSU1RFUWR0VlhabGF5YTFjcVdIX3BUQ0FRUVJMS2JZX2RIUF9aM1RpVTRJUnp5NWM3SEo1NlJkd1c4cnprQldYbVNZMUhnZkFUNWFad2l1ZW02anUzSnUzMXNYTXlVQWQzZ0hRTEQ0YjRZbDhxZFhpMjc1dGJlZ2lTeEc1NjhoVjMwR09GRA?oc=5",
+      "title": "Carlos Alcaraz domina Zverev: “Ho ritrovato il ritmo, dopo l’infortunio mi sento un giocatore migliore” - OA Sport",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWVVEb3pDOEVwX0ZRWWp3SnJBaWJqMUg1WFRaYUh5bHRhc3U5VklzTmxyRG1HYUpFajBUcHJzY18zeEF1cW9Rc29HZ0Mwa0NJcVNpb3NvUktlWHJLOWUyMHdpQWFLMGtseEhxamdTN3N4WXVKOF9tZENBakZrUm8wLXBzR0QwNkFycVp0dTZYM09uR3d0T3Jod1pHaF9NSmVwTHp0MUtNYzlna05XRWw1cERKdlJUa2xTaC1HUXhPcjVWRmxQVjR1d2hR0gHPAUFVX3lxTE9NYl82LV9GVDItendld1FSYXdDRlc3ZXVaY016VVhzUmwtajllcmlQRDNZQkd6Nk9pMkQxbnlfaGdkYlBoelZ0TGYxbTNvbFJkYzZlYTk4YVNOdDZKeEhWTklhcWVyQW1iWEdVdnJZUEVYVTRUZ190Mm11RFBaV3BTbnY3UldXdFQ4VS1ucTE4UW95c2dkU0dNaWduc29pTmIteEhiT3BIZWhKYzRJSzRoUDZfcmpscUwtQUROYlV4UmVDRjNoTWNEVVM4WE05SQ?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -411,6 +401,16 @@
       "severity": 0.75
     },
     {
+      "title": "Djokovic spaventa Sinner: “Sarà molto difficile per lui tornare dall’infortunio”. Il motivo - Lottomatica.Sport",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcE1tX1ozT1VWUVZyMkwxN0hwa25HVl9QRFFIQmpJQzhCRFVCdC1fNnJndDZKVl9FanZmU2NiU0lHWTBSU1RFUWR0VlhabGF5YTFjcVdIX3BUQ0FRUVJMS2JZX2RIUF9aM1RpVTRJUnp5NWM3SEo1NlJkd1c4cnprQldYbVNZMUhnZkFUNWFad2l1ZW02anUzSnUzMXNYTXlVQWQzZ0hRTEQ0YjRZbDhxZFhpMjc1dGJlZ2lTeEc1NjhoVjMwR09GRA?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
       "title": "Carlos Alcaraz: \"Gioco bene quando sorrido. L'infortunio mi ha fatto capire cosa è davvero importante\" - Fanpage",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa3FfU19kcHNvMG9LVmdIU29UQnp2RmUxV0VCZEVzTnkzR1N2V01UbFB5dFg0MlRpb21aTUxmS0k1dlFVVklXNVhWUzZvamtfZUtBUDVLNFZhRGVrSW1YTkhWSE9XcTlZSmN2YVd1SmhTV2pOZ0tReGI5cncwTmt4dGhNNkNxX3F4MkYwS2Y3QjN1a0k1dm1pMzJrRmxFQUh2WHZvNWZLNVk0OVhucDdXTll1Wi1UTi0zV292RGFBVUR0ZWkwaTNnSWE3TElmbVE?oc=5",
       "summary": "",
@@ -421,8 +421,8 @@
       "severity": 0.75
     },
     {
-      "title": "Sinner, il messaggio di fine anno e il riferimento all'infortunio: \"Non è andata come speravamo\" - Corriere dello Sport",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR2xKMUxWRGdrTmkzR3M0TDFTbHlTWmNnSWkyOEhUWXdQOV9KbnhrTlNoV0ZpR1RWYzQ3OEh0dDZVU3g3Z3BQYkdYMU1nVXBPWlBWWGpMZHB6ODNPNVptUmF1dmV0cFJabW9EcnlpMGR6bk5SeUtVNURJdmJDMThpUXVyYnd5ZXI2Q2NESDY3Q3dIVGJKODF6NmRoaFVBRHFSWEVpdndJWlBjcTAzdjQ2NmZpa1J2R0NPTEVCcHdMYUl0MTk0U1AyY0NGeUdNQ3BGM3dxc1JNdG0zYTl2Ml9VQkxEcWMxRDRJNXEwTGNB0gHwAUFVX3lxTE5wY0FxQ2o2bEtEYndFUDBySzA2OW56ajVBc2RyYm9vUlBCd0V5MlpiVVJPTW1BOUtJV1NXUUxhUzVIbUNmRlMzb25HakV3UWxLV1dPbWw2V3M3TU5GWDJna1JLOHdRaldLNkM4UC1Ka2Nxbk1sd1I2ODVGVHE5Z2pDMzdPb1VQY0NuT1lqM242b3NQRDNEeXBvd241MVFqalRhN0pvTWY1b1VZTXpGYkhJNGpGZnZqYnBIQVUxMzExQVB3NzZVcFJfT2tCUmlJSjVNd1FIVkhxUm4zcGZSajBOZDNESFRlQ3BKRnQ3eVcyRA?oc=5",
+      "title": "Sinner, l'anno dei record e dello stop: il 2026 tra trionfi e infortunio - Adnkronos",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdG9naW1WR2h1N2VOSXFraXJWSFVCRWhmUU5FcF9tTVJueVg1VGxweDJ4Sy1aMWJ2ZHpWcTZyYWJGZHN1MlhQaDBnckIycFQ0UnpfbDFDalVodGFMUlR5UHJpNHJNZDNfMUdjQlFhdm1NbnV2aUdPSmwxUzA2ZnJJSkg2N0g4ZWhBTi1wdWVJVlBlb1V1MXdXS05zNDA2UQ?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -431,8 +431,8 @@
       "severity": 0.75
     },
     {
-      "title": "Sinner, l'anno dei record e dello stop: il 2026 tra trionfi e infortunio - Adnkronos",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdG9naW1WR2h1N2VOSXFraXJWSFVCRWhmUU5FcF9tTVJueVg1VGxweDJ4Sy1aMWJ2ZHpWcTZyYWJGZHN1MlhQaDBnckIycFQ0UnpfbDFDalVodGFMUlR5UHJpNHJNZDNfMUdjQlFhdm1NbnV2aUdPSmwxUzA2ZnJJSkg2N0g4ZWhBTi1wdWVJVlBlb1V1MXdXS05zNDA2UQ?oc=5",
+      "title": "Alcaraz, il bilancio del 2026: «Sono un tennista migliore rispetto a prima dell'infortunio» - Il Messaggero",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGp1ZThmMUtIazctV00zaWxMOE11S0kxQWFLV3QtNGk2VmNkeWRBb1BHMzU3UU9FMmJ1ZEo1Z2lNdmlySDZVenplWkQ0YUdyTGkzVVpGZkVWYW5uZXB4NXp0RWptSVl3Q0tpN1ZqMEpXWlVfUWJSVHNIN0Y0ZmlIUy1fTEtIT3FCTFNCMVFnbFZ0TElFeHI1eVFuOEVXWWw5bnR6bFptUGlfME5tOHNRdVhpSGc0ejJoTjctcUk0d9IBuwFBVV95cUxQUTlWSEo5M0tBT2RmcGRCUkpOYWgxNmxxU2k2NWNteTF2U2NSUkw3ZEZLMkE4WGRwbGlHOEJEdEp5RXNLZWhwQXEzOUdCdXh5c1NycEhkUTc2TXdEbWNkLU85R2ZJa1cycVZOWjNNX1h2WXFONlZ4UXVFZzNmS0E1RWI3V3NFTmFKcWJ4TlhYdFQzcmZkd2pibWxvSW9leHlnYnlpQlM2aFAwNWt6TE9qaGoyVGF1bFhJX1kw?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -481,21 +481,21 @@
       "severity": 0.75
     },
     {
-      "title": "Alcaraz dopo la vittoria su Zverev: “Gioco bene perché sorrido. Dopo l’infortunio sono diventato più maturo”. E sulla sconfitta con Musetti: “Lorenzo aveva giocato più di me e questo lo ha aiutato molto” - LiveTennis.it - Il portale italiano del tennis",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQa2o4RDU4bkhqaUpaQ1lkRExrVzY0RFdWaHN4TnMzbnNHOFU1RDlScm1GQXRxN0IyUHBkU2RBTkxYUFgyRW5CX0ZRSHRJQ3JaSk5VU1IxMkl2QWtoUTVBWWlUcEdCdTVQNkVtLVBGcmhOa2tybkhVR2U1MXgxamZJTXd3VUpqWVdUZ1NJbnZ1TjRNNTFrMlpXU2lVY1k1dG5UX1pvNmVGd3plQUNzSF82enh2MW1CUFFXM3NqN1A1WWdUUVRnUExOUkV5UWFjRGlFOTktS0J6TVNydjc1X3pYMUZvUEJlVXFXR05ZdXJFbnNmZGN1N19GT1FVVUtTaWhERjBUYkFKS3FCTEczdC1lMU5MaDItTGxyb3pnVEpXeEYxMVB0?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
       "title": "Knee surgery rules Sinner out of Australian Open",
       "link": "https://www.bbc.co.uk/sport/tennis/articles/c6x29q88r9v5o?at_medium=RSS&at_campaign=rss",
       "summary": "",
       "published": "",
       "source": "bbc_tennis",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.55
+    },
+    {
+      "title": "Alcaraz: Monitoring Knee, May Reduce 2027 Calendar - Tennis Now",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44WWFHV3IzZnhvdlhURl9HMnJEUVhMY0ZXS2xnb3lGblZoN01NR3g5enB1eGJrWGVPeEpjcFExYWNnNG9qSVF2NXZJMHFENHZ1dV83bFUydkxjY25IMlRwLUc3Wmh4TzFMdThud1lIZlRXYzRpdUt3ZHpqOA?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
       "channel": "rss",
       "category": "injury",
       "severity": 0.55
