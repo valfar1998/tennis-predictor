@@ -11341,13 +11341,26 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": false,
-      "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "has_alert": true,
+      "hard_block": true,
+      "p_retire_boost": 0.234,
+      "category": "withdrawal",
+      "headline": "Eva Lys Leads Australian Open Withdrawal Wave With Heartbreaking End to 18-Grand Slam Streak - EssentiallySports",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTmxGM1piVDQxaDllZFFBYzVkN1dWYlZYY0NmWjJLTjFEZmpMSzBHR3duZ3NpY3kyNnFKVm9pNDZkMEl4WDZIS1RtSnFZTElsQXlJLVRmTml4RS12Z3FDYzl2VjFQUFlsbUlLY3R4ZVI3X2NSWlpGR0ZPU3loYXJPZHBNRnluMmowbWJUNzFaWDgyMnY4dVJialFvc08zV1JtRVpIemtYakxJNG9WYUhiWUttVzVDdHZYT0ZzbFlpakJxN0dfbDE2Y2Rpa2VkdjNRRjFMYXJ5MnFwWW1GSnc?oc=5",
+      "source": "gnews_injury_en",
+      "severity": 0.95,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "Eva Lys Leads Australian Open Withdrawal Wave With Heartbreaking End to 18-Grand Slam Streak - EssentiallySports",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTmxGM1piVDQxaDllZFFBYzVkN1dWYlZYY0NmWjJLTjFEZmpMSzBHR3duZ3NpY3kyNnFKVm9pNDZkMEl4WDZIS1RtSnFZTElsQXlJLVRmTml4RS12Z3FDYzl2VjFQUFlsbUlLY3R4ZVI3X2NSWlpGR0ZPU3loYXJPZHBNRnluMmowbWJUNzFaWDgyMnY4dVJialFvc08zV1JtRVpIemtYakxJNG9WYUhiWUttVzVDdHZYT0ZzbFlpakJxN0dfbDE2Y2Rpa2VkdjNRRjFMYXJ5MnFwWW1GSnc?oc=5",
+          "source": "gnews_injury_en",
+          "category": "withdrawal",
+          "severity": 0.95,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_b": {
       "has_alert": false,
@@ -11370,18 +11383,37 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": false,
-        "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "has_alert": true,
+        "hard_block": true,
+        "p_retire_boost": 0.234,
+        "category": "withdrawal",
+        "headline": "Eva Lys Leads Australian Open Withdrawal Wave With Heartbreaking End to 18-Grand Slam Streak - EssentiallySports",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTmxGM1piVDQxaDllZFFBYzVkN1dWYlZYY0NmWjJLTjFEZmpMSzBHR3duZ3NpY3kyNnFKVm9pNDZkMEl4WDZIS1RtSnFZTElsQXlJLVRmTml4RS12Z3FDYzl2VjFQUFlsbUlLY3R4ZVI3X2NSWlpGR0ZPU3loYXJPZHBNRnluMmowbWJUNzFaWDgyMnY4dVJialFvc08zV1JtRVpIemtYakxJNG9WYUhiWUttVzVDdHZYT0ZzbFlpakJxN0dfbDE2Y2Rpa2VkdjNRRjFMYXJ5MnFwWW1GSnc?oc=5",
+        "source": "gnews_injury_en",
+        "severity": 0.95,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "Eva Lys Leads Australian Open Withdrawal Wave With Heartbreaking End to 18-Grand Slam Streak - EssentiallySports",
+            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTmxGM1piVDQxaDllZFFBYzVkN1dWYlZYY0NmWjJLTjFEZmpMSzBHR3duZ3NpY3kyNnFKVm9pNDZkMEl4WDZIS1RtSnFZTElsQXlJLVRmTml4RS12Z3FDYzl2VjFQUFlsbUlLY3R4ZVI3X2NSWlpGR0ZPU3loYXJPZHBNRnluMmowbWJUNzFaWDgyMnY4dVJialFvc08zV1JtRVpIemtYakxJNG9WYUhiWUttVzVDdHZYT0ZzbFlpakJxN0dfbDE2Y2Rpa2VkdjNRRjFMYXJ5MnFwWW1GSnc?oc=5",
+            "source": "gnews_injury_en",
+            "category": "withdrawal",
+            "severity": 0.95,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
-      "any_alert": false,
+      "any_alert": true,
       "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "headline": "Eva Lys Leads Australian Open Withdrawal Wave With Heartbreaking End to 18-Grand Slam Streak - EssentiallySports",
+      "category": "withdrawal"
+    },
+    "p_retire": 0.0819,
+    "retirement_context": {
+      "player_injury_risk": 0.0819,
+      "p_retire": 0.0819,
+      "news_boost": 0.0819
     }
   },
   {
@@ -52352,13 +52384,26 @@
       "circuit_breaker": true
     },
     "news_a": {
-      "has_alert": false,
-      "hard_block": false,
-      "p_retire_boost": 0.0,
-      "category": null,
-      "headline": null,
-      "n_hits": 0,
-      "hits": []
+      "has_alert": true,
+      "hard_block": true,
+      "p_retire_boost": 0.234,
+      "category": "withdrawal",
+      "headline": "Eva Lys Leads Australian Open Withdrawal Wave With Heartbreaking End to 18-Grand Slam Streak - EssentiallySports",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTmxGM1piVDQxaDllZFFBYzVkN1dWYlZYY0NmWjJLTjFEZmpMSzBHR3duZ3NpY3kyNnFKVm9pNDZkMEl4WDZIS1RtSnFZTElsQXlJLVRmTml4RS12Z3FDYzl2VjFQUFlsbUlLY3R4ZVI3X2NSWlpGR0ZPU3loYXJPZHBNRnluMmowbWJUNzFaWDgyMnY4dVJialFvc08zV1JtRVpIemtYakxJNG9WYUhiWUttVzVDdHZYT0ZzbFlpakJxN0dfbDE2Y2Rpa2VkdjNRRjFMYXJ5MnFwWW1GSnc?oc=5",
+      "source": "gnews_injury_en",
+      "severity": 0.95,
+      "n_hits": 1,
+      "hits": [
+        {
+          "title": "Eva Lys Leads Australian Open Withdrawal Wave With Heartbreaking End to 18-Grand Slam Streak - EssentiallySports",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTmxGM1piVDQxaDllZFFBYzVkN1dWYlZYY0NmWjJLTjFEZmpMSzBHR3duZ3NpY3kyNnFKVm9pNDZkMEl4WDZIS1RtSnFZTElsQXlJLVRmTml4RS12Z3FDYzl2VjFQUFlsbUlLY3R4ZVI3X2NSWlpGR0ZPU3loYXJPZHBNRnluMmowbWJUNzFaWDgyMnY4dVJialFvc08zV1JtRVpIemtYakxJNG9WYUhiWUttVzVDdHZYT0ZzbFlpakJxN0dfbDE2Y2Rpa2VkdjNRRjFMYXJ5MnFwWW1GSnc?oc=5",
+          "source": "gnews_injury_en",
+          "category": "withdrawal",
+          "severity": 0.95,
+          "published": "",
+          "channel": "rss"
+        }
+      ]
     },
     "news_b": {
       "has_alert": false,
@@ -52381,18 +52426,37 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": false,
-        "hard_block": false,
-        "p_retire_boost": 0.0,
-        "category": null,
-        "headline": null,
-        "n_hits": 0,
-        "hits": []
+        "has_alert": true,
+        "hard_block": true,
+        "p_retire_boost": 0.234,
+        "category": "withdrawal",
+        "headline": "Eva Lys Leads Australian Open Withdrawal Wave With Heartbreaking End to 18-Grand Slam Streak - EssentiallySports",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTmxGM1piVDQxaDllZFFBYzVkN1dWYlZYY0NmWjJLTjFEZmpMSzBHR3duZ3NpY3kyNnFKVm9pNDZkMEl4WDZIS1RtSnFZTElsQXlJLVRmTml4RS12Z3FDYzl2VjFQUFlsbUlLY3R4ZVI3X2NSWlpGR0ZPU3loYXJPZHBNRnluMmowbWJUNzFaWDgyMnY4dVJialFvc08zV1JtRVpIemtYakxJNG9WYUhiWUttVzVDdHZYT0ZzbFlpakJxN0dfbDE2Y2Rpa2VkdjNRRjFMYXJ5MnFwWW1GSnc?oc=5",
+        "source": "gnews_injury_en",
+        "severity": 0.95,
+        "n_hits": 1,
+        "hits": [
+          {
+            "title": "Eva Lys Leads Australian Open Withdrawal Wave With Heartbreaking End to 18-Grand Slam Streak - EssentiallySports",
+            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTmxGM1piVDQxaDllZFFBYzVkN1dWYlZYY0NmWjJLTjFEZmpMSzBHR3duZ3NpY3kyNnFKVm9pNDZkMEl4WDZIS1RtSnFZTElsQXlJLVRmTml4RS12Z3FDYzl2VjFQUFlsbUlLY3R4ZVI3X2NSWlpGR0ZPU3loYXJPZHBNRnluMmowbWJUNzFaWDgyMnY4dVJialFvc08zV1JtRVpIemtYakxJNG9WYUhiWUttVzVDdHZYT0ZzbFlpakJxN0dfbDE2Y2Rpa2VkdjNRRjFMYXJ5MnFwWW1GSnc?oc=5",
+            "source": "gnews_injury_en",
+            "category": "withdrawal",
+            "severity": 0.95,
+            "published": "",
+            "channel": "rss"
+          }
+        ]
       },
-      "any_alert": false,
+      "any_alert": true,
       "hard_block_pick": false,
-      "headline": null,
-      "category": null
+      "headline": "Eva Lys Leads Australian Open Withdrawal Wave With Heartbreaking End to 18-Grand Slam Streak - EssentiallySports",
+      "category": "withdrawal"
+    },
+    "p_retire": 0.0819,
+    "retirement_context": {
+      "player_injury_risk": 0.0819,
+      "p_retire": 0.0819,
+      "news_boost": 0.0819
     }
   },
   {
