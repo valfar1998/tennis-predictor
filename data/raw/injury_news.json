@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetched_at": "2027-01-01T11:59:19.046553+00:00",
+  "fetched_at": "2027-01-01T22:05:38.462857+00:00",
   "n_items": 52,
   "n_raw": 130,
   "errors": [
@@ -11,16 +11,6 @@
   ],
   "items": [
     {
-      "title": "Kamil Majchrzak issues statement confirming his withdrawal from the Australian Open - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1lIR2MwcE5Nd1hKQnZsZjAwbXNOVlQtQU83RVFvUTV1QVBsRXRCODc0N1lvUzZZMzVYMVpYUUZ4TjVMWjdUZkkyN3NQemtwSzV5eW9DUERoWk1MVDBJT2cxMTBMbmRrNml0ZFFkNHRUbVVCbG5wbTYzc1pVa0pEYzUwSnowYkFtNGxfMXpkTDdobDJRTUIzYTVqdktPOS1F?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "withdrawal",
-      "severity": 0.95
-    },
-    {
       "title": "Eva Lys Leads Australian Open Withdrawal Wave With Heartbreaking End to 18-Grand Slam Streak - EssentiallySports",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTmxGM1piVDQxaDllZFFBYzVkN1dWYlZYY0NmWjJLTjFEZmpMSzBHR3duZ3NpY3kyNnFKVm9pNDZkMEl4WDZIS1RtSnFZTElsQXlJLVRmTml4RS12Z3FDYzl2VjFQUFlsbUlLY3R4ZVI3X2NSWlpGR0ZPU3loYXJPZHBNRnluMmowbWJUNzFaWDgyMnY4dVJialFvc08zV1JtRVpIemtYakxJNG9WYUhiWUttVzVDdHZYT0ZzbFlpakJxN0dfbDE2Y2Rpa2VkdjNRRjFMYXJ5MnFwWW1GSnc?oc=5",
       "summary": "",
@@ -29,6 +19,16 @@
       "channel": "rss",
       "category": "withdrawal",
       "severity": 0.95
+    },
+    {
+      "title": "Wawrinka e non solo: chi si è ritirato nel 2026 - Sky Sport",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vREs4bGNsaWFOWENLbzV0WWJWTDZ6V1VVU0N6ZVF2SzlVdUpxelBqbEZSNkZWUUc4MmJnSFBuOVJ1TXAzVUF1RWZ0TEVQN0RKZ2RvMHY5RVU0YVNUTG0tVWZzTDdwUjFuODlIVTBCblhWRUdDNFp0ZQ?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "withdrawal",
+      "severity": 0.92
     },
     {
       "title": "Djokovic allontana il ritiro: “Vorrei battere il record di Connors”. Di quale si tratta - Lottomatica.Sport",
@@ -61,16 +61,6 @@
       "severity": 0.85
     },
     {
-      "title": "Novak Djokovic makes immediate retirement decision after losing £4.7m final - Daily Express",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0laaFY2aVRFTDlHbi14R1ZGaHNnMk9PYU8zMGplWGF4dE5wb295OFJTMTY0RERYUWQ0UlFKN3hyZkJSLUVHeW0yN2YySnJ1OUJjRmJUNjRCX3VFNjdvSXFRU1VxYXdCSHFEamVTTmZNb2RrSm1LSWpPMVBJcU5CVUtVYnlrbGVUcDRJbVBQS3R0VUtESXfSAZsBQVVfeXFMT053Q1JXV0xwWFFfa0xGZmVHVHNiREl4LXcyNk5pb3JuMlFmdHh1ZF81RlJmZWJid0ZiUHptRmx5cS1EZTRPTC1XYVE5eDRpa2RLdmxNRlNRSjktQmdWbm1jdEo0ak8tb0pqenNlWW40MGpWVmVJdEVkY3ZhS1NCS3Z1UGdsWndVaU51Q1JfRHJNNTg1ejUtaE1SSDg?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "retirement",
-      "severity": 0.85
-    },
-    {
       "title": "Novak Djokovic makes retirement intentions clear after Six Kings Slam final defeat - Tennis365",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQnRXWTNHMGhDM0hzQnVrai1Qam5NNk1XTDJGWWZQZldSUW5QTm55aGVxUXJHblZ4N3NCVzQ5RHoxTks1WXNHRUpvSGZrQjRwX1FBLTdqUURwVDc2NE9iRkc5cTlJaTdyb0NvUWUwdkZRTVViMWZQbXV0S2RVTUxwQkpzc0o5bDh3MF85RFEyQVEzNnJUeHk2TkpsY0FiQ2h0ZGY3Z0FIZlBNUDk5?oc=5",
       "summary": "",
@@ -81,8 +71,8 @@
       "severity": 0.85
     },
     {
-      "title": "Gael Monfils explains why he is ‘at peace’ despite Elina Svitolina split and quiet retirement - Tennis365",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV0lpdVFNWFBCSmNiRWJjTWcycmNqSlV6NnJWYks3TXl3bVY3UWgza0NNVzdqaERQS0JRQnNIcEFQeDlac1NmdGY2T0pZLWJGYng5YXRJSy1GY1A5OGZvQXowT1M4Sjd6YXpsQWc0QXRGN0lYSFJHUUtNSUdheXRDd19KRG13bVdjNGpsNEtrUzJGNmJWR1BXZzRtV0YyNGgzMjV5dTUteWJUMlRHRmJrMg?oc=5",
+      "title": "Novak Djokovic makes immediate retirement decision after losing £4.7m final - Daily Express",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0laaFY2aVRFTDlHbi14R1ZGaHNnMk9PYU8zMGplWGF4dE5wb295OFJTMTY0RERYUWQ0UlFKN3hyZkJSLUVHeW0yN2YySnJ1OUJjRmJUNjRCX3VFNjdvSXFRU1VxYXdCSHFEamVTTmZNb2RrSm1LSWpPMVBJcU5CVUtVYnlrbGVUcDRJbVBQS3R0VUtESXfSAZsBQVVfeXFMT053Q1JXV0xwWFFfa0xGZmVHVHNiREl4LXcyNk5pb3JuMlFmdHh1ZF81RlJmZWJid0ZiUHptRmx5cS1EZTRPTC1XYVE5eDRpa2RLdmxNRlNRSjktQmdWbm1jdEo0ak8tb0pqenNlWW40MGpWVmVJdEVkY3ZhS1NCS3Z1UGdsWndVaU51Q1JfRHJNNTg1ejUtaE1SSDg?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -91,8 +81,8 @@
       "severity": 0.85
     },
     {
-      "title": "John Peers gearing up for final month before retirement - Tennis Australia",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMDJlSmF0b0ZNS3UwdGtHYkN0RGRMaU9jd010dXB5UklYbU5DWXNfUmdONDdkaXY2SDk4bDE5VlVrRmpBREZtWlBTODlMTUYwaVctcjdaa2xSczQyVmRYd0JZVVZzT1diTHI2c0Vnbm1BbDVOZ2NpNllIbDFFSzFhR1V0bDk1dw?oc=5",
+      "title": "Gael Monfils explains why he is ‘at peace’ despite Elina Svitolina split and quiet retirement - Tennis365",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV0lpdVFNWFBCSmNiRWJjTWcycmNqSlV6NnJWYks3TXl3bVY3UWgza0NNVzdqaERQS0JRQnNIcEFQeDlac1NmdGY2T0pZLWJGYng5YXRJSy1GY1A5OGZvQXowT1M4Sjd6YXpsQWc0QXRGN0lYSFJHUUtNSUdheXRDd19KRG13bVdjNGpsNEtrUzJGNmJWR1BXZzRtV0YyNGgzMjV5dTUteWJUMlRHRmJrMg?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -121,8 +111,28 @@
       "severity": 0.75
     },
     {
+      "title": "Linda Noskova to miss United Cup match vs. Sakkari with injury, replaced by Samson - WTA Tennis",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQWVPMWd0THg3RTltb2lmTWxUYXdIMk50YTlGZ1NCMXpwVTN6Zldvc1F5dVp3ZS1pVFN5MEQ3a0VUZUdWRHZ1Vi01aDdmUkNXcGVwUno5Q1F2RW96UmNTM0ctVzdqNVNTUnRUTW4yVElOb1UyQ0FHRVNfUHNXZE9rTXNKY19BXzNGeW4zRlhxdjVuSXBEcnhHclJDTlRmQkJ5a1pmMlI2ekw1emZsMDJmOTB1RGw2azdnNDhB?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
       "title": "Tennis-Mboko raring to go after recovering from knee injury - SRN News",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWDExUFJ6YXU0NjFWSmFHcVBWeTMzakRvMWhnNjhmcmZCa3VFbm80OTNXSGhBMGZiM1hHOGZyNXVhYm1jcGlQc2tQRkVWYWl0dDRVOTNmd1k1aDlhcGlmUGxOVWNaYWMySE9ReThSalc4MDJ5aXYxTXBvVHZjdXRDVkcxYW82Szg?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "Tennis-Mboko raring to go after recovering from knee injury - The Lufkin Daily News",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQWU4dV9YOHczeVJhSjQ1UFV6UXdPdnYxanVhdkZMcUM2SXJrM2oyemFBSmdSMXhiOGNibEJGWk4za08taUFpX1Q2SGtKX2tYUUZJbXhUZHY0WllBZ3ZYdjdhajVZN19ubV81TV9JR0l6cEpqS2NoLWZ2MGpFTHlnOWIyczg0WXN2a0Z3VHo5ZDZOcUJyamZhYWthWlI1dGhpalpEeW9wVGRJcmhPeDdqWXh0c2RQTXVKN3FCeWNDeV84eUFSMi1iNlRUVm9ta0R5NkZ3VFFNMVpTdTBkZ2w0YU1NdndqNmhzOUpuSkNn?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -141,8 +151,8 @@
       "severity": 0.75
     },
     {
-      "title": "Tennis-Mboko raring to go after recovering from knee injury - The Lufkin Daily News",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQWU4dV9YOHczeVJhSjQ1UFV6UXdPdnYxanVhdkZMcUM2SXJrM2oyemFBSmdSMXhiOGNibEJGWk4za08taUFpX1Q2SGtKX2tYUUZJbXhUZHY0WllBZ3ZYdjdhajVZN19ubV81TV9JR0l6cEpqS2NoLWZ2MGpFTHlnOWIyczg0WXN2a0Z3VHo5ZDZOcUJyamZhYWthWlI1dGhpalpEeW9wVGRJcmhPeDdqWXh0c2RQTXVKN3FCeWNDeV84eUFSMi1iNlRUVm9ta0R5NkZ3VFFNMVpTdTBkZ2w0YU1NdndqNmhzOUpuSkNn?oc=5",
+      "title": "Tennis-Mboko raring to go after recovering from knee injury - The Daily News | Texas' Oldest Newspaper",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcUl3NXlKeUdNS0ZRVzRwcnBGQnhUbDE4dEh5S0VHVEVuVThNaG56NnFxak10eFhNcGxoZHdyT1NKNFdHbDZJX3BYM3c2N1dlNUNYZklWb29hc2hELXdmaWlfYXdpb2pIWEF5dWh2VDRHejc0aG9oaXRfUzNiNkJhOTBDajJ0WXlDaXdSYkhrU2NoRGc1dzNYYWE4cXBPb2tkQ1d1R3B2bjRYcXV5U3Bxb0VMYXUxTTBOZzV6VVMyN3ZrREZkY1pKNVVRVEZOTm5PTFc5WVRoaFFyLWtLS0JkZFpLZzh2NWJreEE?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -181,8 +191,8 @@
       "severity": 0.75
     },
     {
-      "title": "Carlos Alcaraz admits he is better now than before his injury after beating Alexander Zverev in Saudi Arabia - Tennishead",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNktvQjZuelUySzk3YmRuNXpOQVBzdXVSZG9FWWIzQllfTDNqaTRPYkR6YVVmOF9FUXBWa0FVSWl6VWpaZ0dqR2VqbWF2Y2daRE1qdXd3TzVsNjdiZWJmNmlneUh1WEcyRzd2UEV0Y1M5a21mZ1ZKY3pIaUVDSG45d0FfU0NQQXJ2WnVMTXFfTU5DNnFTV3BkU3RkVXJWYWhPbjU1cjRJUUVtQU5YOUNmVV83SUYzZmhtdm1uMA?oc=5",
+      "title": "Alexander Zverev reveals unusual off-season approach and delivers Australian Open injury update - Tennis365",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUk5oRkg3ZC1Gd2Zpem1yUW0wVl9YZXFmb05tQ2RyVGROYi0zMGhRU3hTZkI5QVZpVkwzc1VkeXI3MGdFa2pGTlJNYWhWQUhsclNnYmlQeFBsRGJ5SmQ3WXRRUnZpaVRHejhZcVlSbVFabVZNVlA2RHA5SkhQRDhQcXcwdEhOUjkxeUtueFp4ZGJ3LUg5aUhoLXZkR1Rhc0FGVjdmQS1yd0N0OTRNVkxKT0p3?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -201,8 +211,8 @@
       "severity": 0.75
     },
     {
-      "title": "Alexander Zverev reveals unusual off-season approach and delivers Australian Open injury update - Tennis365",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUk5oRkg3ZC1Gd2Zpem1yUW0wVl9YZXFmb05tQ2RyVGROYi0zMGhRU3hTZkI5QVZpVkwzc1VkeXI3MGdFa2pGTlJNYWhWQUhsclNnYmlQeFBsRGJ5SmQ3WXRRUnZpaVRHejhZcVlSbVFabVZNVlA2RHA5SkhQRDhQcXcwdEhOUjkxeUtueFp4ZGJ3LUg5aUhoLXZkR1Rhc0FGVjdmQS1yd0N0OTRNVkxKT0p3?oc=5",
+      "title": "Novak Djokovic raises wider concerns after Jannik Sinner's knee injury - Tennis World USA",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRC1qYjVESlZHUnRubVhqZHBkNFVKQURucGZBQnpoVDNyS3U0WklLTlI3UkpoQVktUzlQZEhUMGRYZ1hNQTNoanlIU2FRdEFPLTlMOTNMVzNTclNMNWRnWS1yU01IWHA2UnkxNWIycldIZjd6cFE3cERLcnpHVm9vOU9vYW5sVWVaRkJNY19TNl9NbWhpUEFkUmlOelBpeHlsZnQ0dHJnc3VwMXZTZHRFeXBFZTFwSUN6UEJ0YXpONXd6R0pCWUdZQVowbnB6WVA0S2c?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -211,8 +221,8 @@
       "severity": 0.75
     },
     {
-      "title": "Novak Djokovic raises wider concerns after Jannik Sinner's knee injury - Tennis World USA",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRC1qYjVESlZHUnRubVhqZHBkNFVKQURucGZBQnpoVDNyS3U0WklLTlI3UkpoQVktUzlQZEhUMGRYZ1hNQTNoanlIU2FRdEFPLTlMOTNMVzNTclNMNWRnWS1yU01IWHA2UnkxNWIycldIZjd6cFE3cERLcnpHVm9vOU9vYW5sVWVaRkJNY19TNl9NbWhpUEFkUmlOelBpeHlsZnQ0dHJnc3VwMXZTZHRFeXBFZTFwSUN6UEJ0YXpONXd6R0pCWUdZQVowbnB6WVA0S2c?oc=5",
+      "title": "Carlos Alcaraz admits he is better now than before his injury after beating Alexander Zverev in Saudi Arabia - Tennishead",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNktvQjZuelUySzk3YmRuNXpOQVBzdXVSZG9FWWIzQllfTDNqaTRPYkR6YVVmOF9FUXBWa0FVSWl6VWpaZ0dqR2VqbWF2Y2daRE1qdXd3TzVsNjdiZWJmNmlneUh1WEcyRzd2UEV0Y1M5a21mZ1ZKY3pIaUVDSG45d0FfU0NQQXJ2WnVMTXFfTU5DNnFTV3BkU3RkVXJWYWhPbjU1cjRJUUVtQU5YOUNmVV83SUYzZmhtdm1uMA?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -233,6 +243,26 @@
     {
       "title": "‘Something a little bit crazy’ - Grand Slam champion makes bold Carlos Alcaraz claim after injury comeback - Tennis365",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDJ2cTRlZldwTGlYUDhSZDRWUzNLNnhZczRfNXkxYVZGYTU1SEttWHh0X1NNN3BSZWF5by1OMjljb05VREFQbXlPVkFpc1AzanpBYnFkeVBvUGY2MjBEQmhGZ0xIaTljdEhEbnJ4alBSNWxBZ3VwOWlqQVU3T2UyXy1HQ1R4cXJUb1FsYV9kaXZJNFdJTHdsV2UxU3Y3eXZyTFl4Z1daMnM?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "'I still wanted to play Wimbledon': Emma Raducanu reveals painful injury battle before tennis comeback - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQdXpYREtRYjFKNXhZWXcxa0xyd0NNSERZV1VkSjFQMm1TQ0xyRTBHcjczWWVvOWxWY0c3dmhib1RKaFY5d08tbmxGcTc5NHZIYVE4bVNpS0tpdjhhMTZJSjF5cGhfSXpYeUtzUEdxYmcyT21iSjVoakNpMWE2OE1IUXBnS1FuXzVNSWFkdWJ2aUt4UVEzUHNGcWNYVXJvN3RvWThIU281cnI3MGtpSGthRzNXN2ZhSVpxcmNWMjFsa0tmY3VQRkU5VWU0bmROQl9oRlZWMnNqS2hvM0JWYTAxUFJnYjlqRVlqTkJraWFsRHc5TE5FSDZwT1Y4S3lieVlsQWZHWE5NZXh4Y0l6R0RmRFEycVZ0d9IBmwJBVV95cUxON2tmSW5fdlI2VXVaVWFyMmlkRGhmMjdSd2RDMGdUaGd2eEhJWmJRbXlMZHdHWXBGTmkzTnVvUEc5Mkk2YlZPZEh2WG9wSUNxU01Oc1lQTWRzWmtHZTFhSFRPS2xQSWlwOG1sdlhHV1NpSE5LaF9aWi1QTVpPQWNwaGlsbG95cEVNVUM1NG5vZFQwSkVUV0lZTUU4NzFINnZnaTUteDJmTE9XZU5SckdLUkRYb3BLTFFoZ0MzQldKN1ZESEdralVKMzZYcGJSWXRFVFphcDN2STFkUGRjOXJSTDJJRXViM1FmZjhfLUhiTDZwdWNHQTBkaW1VN3RhT3FuTF9mOU0yLU9oQmdWbHV1M1JrazlLM2Z3R3hz?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_en",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "ATP star who beat Wawrinka and Nishikori eyes final French Open farewell after brutal injury period - Tennis365",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSDNmVkpoZkRIc1NHR1cxbnVXVlJTcXI5SW1YenZPSHM2X2tuME41ZzUzVXB1NXh4dGwwWE5xZ2R2bUw2ZE1KYXptcXNTNXFHOHlaRjJPblVPNjVuT0lBdjZQSmJOVUFqSHJwckx4MU1YN0JhT3k2NVRjenRHdDlkbWt3Q2JGRlRFX1pLb2E4ZndKZWlvZnRiVU5qR193UkdNTFFoRFVacW5CZ0dnMjFEaEJZdm1sNkU?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_en",
@@ -281,46 +311,6 @@
       "severity": 0.75
     },
     {
-      "title": "ATP star who beat Wawrinka and Nishikori eyes final French Open farewell after brutal injury period - Tennis365",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSDNmVkpoZkRIc1NHR1cxbnVXVlJTcXI5SW1YenZPSHM2X2tuME41ZzUzVXB1NXh4dGwwWE5xZ2R2bUw2ZE1KYXptcXNTNXFHOHlaRjJPblVPNjVuT0lBdjZQSmJOVUFqSHJwckx4MU1YN0JhT3k2NVRjenRHdDlkbWt3Q2JGRlRFX1pLb2E4ZndKZWlvZnRiVU5qR193UkdNTFFoRFVacW5CZ0dnMjFEaEJZdm1sNkU?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "'I still wanted to play Wimbledon': Emma Raducanu reveals painful injury battle before tennis comeback - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQdXpYREtRYjFKNXhZWXcxa0xyd0NNSERZV1VkSjFQMm1TQ0xyRTBHcjczWWVvOWxWY0c3dmhib1RKaFY5d08tbmxGcTc5NHZIYVE4bVNpS0tpdjhhMTZJSjF5cGhfSXpYeUtzUEdxYmcyT21iSjVoakNpMWE2OE1IUXBnS1FuXzVNSWFkdWJ2aUt4UVEzUHNGcWNYVXJvN3RvWThIU281cnI3MGtpSGthRzNXN2ZhSVpxcmNWMjFsa0tmY3VQRkU5VWU0bmROQl9oRlZWMnNqS2hvM0JWYTAxUFJnYjlqRVlqTkJraWFsRHc5TE5FSDZwT1Y4S3lieVlsQWZHWE5NZXh4Y0l6R0RmRFEycVZ0d9IBmwJBVV95cUxON2tmSW5fdlI2VXVaVWFyMmlkRGhmMjdSd2RDMGdUaGd2eEhJWmJRbXlMZHdHWXBGTmkzTnVvUEc5Mkk2YlZPZEh2WG9wSUNxU01Oc1lQTWRzWmtHZTFhSFRPS2xQSWlwOG1sdlhHV1NpSE5LaF9aWi1QTVpPQWNwaGlsbG95cEVNVUM1NG5vZFQwSkVUV0lZTUU4NzFINnZnaTUteDJmTE9XZU5SckdLUkRYb3BLTFFoZ0MzQldKN1ZESEdralVKMzZYcGJSWXRFVFphcDN2STFkUGRjOXJSTDJJRXViM1FmZjhfLUhiTDZwdWNHQTBkaW1VN3RhT3FuTF9mOU0yLU9oQmdWbHV1M1JrazlLM2Z3R3hz?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "\"Excited to start\": Emma Raducanu returns to competitive tennis after seven-month injury hiatus - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMEhrc2lCY2EwVGxFZi1FeGYtM2drNnVNZ01qSENhcWZVRnViS1BNN1FIOTZzMzBkZUpHWDk2dWJZME0ydnoxbjVBU21QZGd6MDVWdE9iS0taTzB3ejQyVHRvcjJ3aXB5MldrME0tWi1VTER1YWRQcFhMNXdLU2tQZkUtYkVLWERmS1VUc0JmbkZfbmlORUI5RmdCM2Z4cUtRRDJqOU45bk9kUFRHeTZ2SzlFSGEySUwxeDlVN2ttdTN6NmFhWDl3eXFtM1Zqd1JCNGdXTTNaNEVLWnNMNVVraXdtaw?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Arthur Fery a changed man after Wimbledon, Tom Cruise collab and nightmare injury - Daily Express",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeFJwSDY0UkFEZ3Y4R1FBQjhaTDBhamY1WHA5MS0xMUNzdHVReFljS3hRcFhFYk5RelphRlJFeWFFdVo2OUdHdk85dUZqTzVJVi1IVE1KVllSbnNfbTZDMm5WMXl1bXp2bXh5U20xU0Mtc2VKTGhGWnR5R2h5ckZZUWtZT1pHYUVEV2xmUk5QNkVZYW5RMVh2SGtWennSAaIBQVVfeXFMUGY0bDN2QVJHbUoyM3dOQ1Jua1BidDdiVjk3NmRZazZSV3M1U3dEcHROY29PUExzYjlXUTNWd1hrYXpiT2p6WWgtOWp4NDQ1ek9IeGlZNFlRSFNsXy15YW1MR0ZXSlE5WWxDUVhYcVRETmotZFdoTXg4MXBBREhvcHhaWk9Nb0pZVFV6VFlNZ1ZYUm56bF9NeU1ROWhseHNSUTZB?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_en",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
       "title": "Emma Raducanu reveals modest expectations for 2027 season amid injury-ravaged spell - talkSPORT",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdC0ya0hkV3JFTHBCeGg3ZGhvRWRhcXRMdEY5OXExbUp2c0JOMjFJbmE1QzJyZm5mNl9nd3V2UjhERlg0czJTbGV2MmowcDQ4NEVYLVkzNFVMOEdpQnNaZE40a3JJUmplT2NhVkpHZERJM1J1TkdoNThSTk5aZXhvX1B3b0JTZUVFVTlPOGJBNFJmVUh1dW9pVHR3?oc=5",
       "summary": "",
@@ -361,6 +351,16 @@
       "severity": 0.75
     },
     {
+      "title": "Come tornerà Sinner dall’infortunio? La risposta di una fonte spagnola - OA Sport",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1pMdFIzYnNtYTFieXB6ZldIUXlHWGNhY19BUHpacjlaVkRmZ1B0TlZzcUE3RHpNTUdUNm5KRmNqd0Z3RmJ4c3Bwb0xZMVltTmd1Zjk1WDAyQ19MQkp3ZF9RdTF1cDZWejRteEs3RnBmNG9XUklnanphOWluVkc1c3AxMElPbmphNkJsN3ZDRGRySFZaU3RsclNDaFhhMWtJWnfSAacBQVVfeXFMT204UTRXWk5aOV92Ujg5dW1CWTFLQ0JveWJiX2hUYVRialJLMU1YRUI5NjVpZ3lIZm5WcVB6SXl2RkxhbjktLU5CcDZXVTAzZUtFcEN1S3JRMTZJcW90VWVFMTNoaGtpSzJhNS1CbDBzbmVGa3A0WDlUYXpGRVUyM0liQTFoY2stLW9WRUZ3UHUtb2RFQVRsMzYwLWtzU28zdlYxeTZpcEU?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
       "title": "Djokovic netto: \"Sinner, durissima tornare. Con un infortunio così…\" - Tuttosport",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFI2QS1PSUlqRGRBQ2s4Q2p2eWtlRThOZkZZYUY2UkplRE1KUE5ZMFc5SmoxSHZOS1BQLWJIMFdtcVFwc0ZqNDlkaFB2ZG1BbVN6b2xfN1piQnVhTGVqeWFtSnYwRFpYYmFWWVBnQzJsenhkSDFPY2pXWTgycEhxWmR2QjltbEc5NXgwSmJSNVRUQVhiWlBxYWltdTFvNnZWQ3dNMi1TbWVUTFNqTkxHTXNUanB6dlhRWWlTY0130gHAAUFVX3lxTE51N0FJM3h2bHdXbG9oQjVjV2paSFVIajBxbnEweHIwX1RqcFdpZm1LU1lFemE4bUJqQXB1akNsQklUYTRjcFZ5U3NTWUNtZ3U0OXlISzhzbVlLRms1X2dka3p3RFB3U2I2cTYySHFpWHR3MENkQTcwWEQxQ2lGeFVocThhY2VaRDBjc1NTQWpfV2s5eWVzREpGRmliZ1BnaFdCRkF6a1d4R2JhT1p0cEtMRmxQZ0E2Z2NnYnItS2FDMg?oc=5",
       "summary": "",
@@ -373,16 +373,6 @@
     {
       "title": "Alcaraz, infortunio al ginocchio al Six Kings Slam? “Sono preoccupato” - S&H Magazine",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMEZLLW55NENrR1k2Vk9ick9MUmVMSlEtQWJablBNNDlvTFBxTkhNZlIwLUZWREVCZjBBd1pZZVRiQmtDVk1FakpKOWJGdm40eENtWHhqTWNVWnY0Y2lOWGowNGNEZnh0dHYxenZpSXFhVTlRQ3VrWlprWVhCZENsS1FZdUVuRDZkLUFJN2FxX1pfUko0YS1RUlB2MTVoS3o3blZlM3VwV2ZROTVKZWFRQlV3?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "Carlos Alcaraz domina Zverev: “Ho ritrovato il ritmo, dopo l’infortunio mi sento un giocatore migliore” - OA Sport",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWVVEb3pDOEVwX0ZRWWp3SnJBaWJqMUg1WFRaYUh5bHRhc3U5VklzTmxyRG1HYUpFajBUcHJzY18zeEF1cW9Rc29HZ0Mwa0NJcVNpb3NvUktlWHJLOWUyMHdpQWFLMGtseEhxamdTN3N4WXVKOF9tZENBakZrUm8wLXBzR0QwNkFycVp0dTZYM09uR3d0T3Jod1pHaF9NSmVwTHp0MUtNYzlna05XRWw1cERKdlJUa2xTaC1HUXhPcjVWRmxQVjR1d2hR0gHPAUFVX3lxTE9NYl82LV9GVDItendld1FSYXdDRlc3ZXVaY016VVhzUmwtajllcmlQRDNZQkd6Nk9pMkQxbnlfaGdkYlBoelZ0TGYxbTNvbFJkYzZlYTk4YVNOdDZKeEhWTklhcWVyQW1iWEdVdnJZUEVYVTRUZ190Mm11RFBaV3BTbnY3UldXdFQ4VS1ucTE4UW95c2dkU0dNaWduc29pTmIteEhiT3BIZWhKYzRJSzRoUDZfcmpscUwtQUROYlV4UmVDRjNoTWNEVVM4WE05SQ?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -421,6 +411,26 @@
       "severity": 0.75
     },
     {
+      "title": "Carlos Alcaraz domina Zverev: “Ho ritrovato il ritmo, dopo l’infortunio mi sento un giocatore migliore” - OA Sport",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWVVEb3pDOEVwX0ZRWWp3SnJBaWJqMUg1WFRaYUh5bHRhc3U5VklzTmxyRG1HYUpFajBUcHJzY18zeEF1cW9Rc29HZ0Mwa0NJcVNpb3NvUktlWHJLOWUyMHdpQWFLMGtseEhxamdTN3N4WXVKOF9tZENBakZrUm8wLXBzR0QwNkFycVp0dTZYM09uR3d0T3Jod1pHaF9NSmVwTHp0MUtNYzlna05XRWw1cERKdlJUa2xTaC1HUXhPcjVWRmxQVjR1d2hR0gHPAUFVX3lxTE9NYl82LV9GVDItendld1FSYXdDRlc3ZXVaY016VVhzUmwtajllcmlQRDNZQkd6Nk9pMkQxbnlfaGdkYlBoelZ0TGYxbTNvbFJkYzZlYTk4YVNOdDZKeEhWTklhcWVyQW1iWEdVdnJZUEVYVTRUZ190Mm11RFBaV3BTbnY3UldXdFQ4VS1ucTE4UW95c2dkU0dNaWduc29pTmIteEhiT3BIZWhKYzRJSzRoUDZfcmpscUwtQUROYlV4UmVDRjNoTWNEVVM4WE05SQ?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
+      "title": "Djokovic teme per Sinner: \"Un infortunio al ginocchio è molto delicato, il suo ritorno sarà una grande sfida\" - Punto de Break",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaHdpVzJSb3NMMnB5YVhFQmNvWnBPYy1NTDFPYnc0ZW1DeGd2SV9oeEdfdDNLbzlRaUlIZEpaeHIzaWF4eHBMa0dhMkpWLTczYTY2RkxWOU1acFA3X1NabVFpOVpwbVktb2pSRlNwOHAyVmlLY3dMMzVkOUFtNXhkZjEyYzZrMGd2WmRaTnFSRWw4RkRIREdMM0hBaVRCYk9EX0cyU0FQOGNueXRyQUZEOFAya1BobDRlM1hDMnZrVl9ybDRKTGtjM093?oc=5",
+      "summary": "",
+      "published": "",
+      "source": "gnews_injury_it",
+      "channel": "rss",
+      "category": "injury",
+      "severity": 0.75
+    },
+    {
       "title": "Sinner, il messaggio di fine anno e il riferimento all'infortunio: \"Non è andata come speravamo\" - Corriere dello Sport",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR2xKMUxWRGdrTmkzR3M0TDFTbHlTWmNnSWkyOEhUWXdQOV9KbnhrTlNoV0ZpR1RWYzQ3OEh0dDZVU3g3Z3BQYkdYMU1nVXBPWlBWWGpMZHB6ODNPNVptUmF1dmV0cFJabW9EcnlpMGR6bk5SeUtVNURJdmJDMThpUXVyYnd5ZXI2Q2NESDY3Q3dIVGJKODF6NmRoaFVBRHFSWEVpdndJWlBjcTAzdjQ2NmZpa1J2R0NPTEVCcHdMYUl0MTk0U1AyY0NGeUdNQ3BGM3dxc1JNdG0zYTl2Ml9VQkxEcWMxRDRJNXEwTGNB0gHwAUFVX3lxTE5wY0FxQ2o2bEtEYndFUDBySzA2OW56ajVBc2RyYm9vUlBCd0V5MlpiVVJPTW1BOUtJV1NXUUxhUzVIbUNmRlMzb25HakV3UWxLV1dPbWw2V3M3TU5GWDJna1JLOHdRaldLNkM4UC1Ka2Nxbk1sd1I2ODVGVHE5Z2pDMzdPb1VQY0NuT1lqM242b3NQRDNEeXBvd241MVFqalRhN0pvTWY1b1VZTXpGYkhJNGpGZnZqYnBIQVUxMzExQVB3NzZVcFJfT2tCUmlJSjVNd1FIVkhxUm4zcGZSajBOZDNESFRlQ3BKRnQ3eVcyRA?oc=5",
       "summary": "",
@@ -441,8 +451,8 @@
       "severity": 0.75
     },
     {
-      "title": "Sinner, l'anno dei record e dello stop: il 2026 tra trionfi e infortunio - Adnkronos",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdG9naW1WR2h1N2VOSXFraXJWSFVCRWhmUU5FcF9tTVJueVg1VGxweDJ4Sy1aMWJ2ZHpWcTZyYWJGZHN1MlhQaDBnckIycFQ0UnpfbDFDalVodGFMUlR5UHJpNHJNZDNfMUdjQlFhdm1NbnV2aUdPSmwxUzA2ZnJJSkg2N0g4ZWhBTi1wdWVJVlBlb1V1MXdXS05zNDA2UQ?oc=5",
+      "title": "Il consiglio di Alcaraz a Sinner: “Ecco cosa mi ha aiutato a superare l’infortunio” - Lottomatica.Sport",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNVdYX2lWQ0pnS0Frb1JvQVl5Q1czaGhkam5ERUVhOF9RQUY5V3BiazdmRWZ6WXowdmkyWE1CbjJ0RDBNbmU2SXhzajFFbzNoaUM5UGJZMi12X2tzVmVxZnZSTTZkeFB1Q3ltWVlhRWRwejQ2YzZmSkd2cjNFLW9XOTNjOS1haFB3eDhKX1otS0plLW5qaXAwdHBSWm1FdlhiWFJQOGhkUFkxemI2Qkt5X2tudlEtQS1rdVRqN0IwZw?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -451,8 +461,8 @@
       "severity": 0.75
     },
     {
-      "title": "Il consiglio di Alcaraz a Sinner: “Ecco cosa mi ha aiutato a superare l’infortunio” - Lottomatica.Sport",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNVdYX2lWQ0pnS0Frb1JvQVl5Q1czaGhkam5ERUVhOF9RQUY5V3BiazdmRWZ6WXowdmkyWE1CbjJ0RDBNbmU2SXhzajFFbzNoaUM5UGJZMi12X2tzVmVxZnZSTTZkeFB1Q3ltWVlhRWRwejQ2YzZmSkd2cjNFLW9XOTNjOS1haFB3eDhKX1otS0plLW5qaXAwdHBSWm1FdlhiWFJQOGhkUFkxemI2Qkt5X2tudlEtQS1rdVRqN0IwZw?oc=5",
+      "title": "Sinner paga il suo team durante lo stop per infortunio? La risposta di Roddick - Lottomatica.Sport",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdlRfdXpnUkI3ZDJKUlByajFkcURlRTRCdm1NY0RTUjJPSDdhM0N6UXBoaWd1UnFXLXFlQWRaN2F5ZUV0UjZBdFQ4OVBrQW0xY0JqS0pScjZTSjRJOXFIR2ZaR1I5UFhITDU1aS1UOFJEMDR0cmlHY1RORnRDVEl6Zkh6b3d5Tm5WX1dvZ2RMalVlREJycnd4U1Y4M2VoRWtZSU41Y3JIVzZ5U1BvbG01enBHcWs5eE9yaUxCQg?oc=5",
       "summary": "",
       "published": "",
       "source": "gnews_injury_it",
@@ -481,17 +491,7 @@
       "severity": 0.75
     },
     {
-      "title": "Djokovic preoccupato per Sinner: “Un infortunio al ginocchio è molto delicato. Quasi un anno di assenza, il suo ritorno sarà una grande sfida”. Poi l’appello sul calendario e la conferma del ritorno di Panichi - LiveTennis.it - Il portale italiano del tennis",
-      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPY1EtRUdtRHJnckl6YlEya1M2WVR0aVlsV2tTczJfdUhXdmhUUUxIeDNPMVlWcVZHYUZTZU1TemF4TjViODhULUw5aEVfMzhiQnJEWXFCZ1BiMG5wTFFMU0VnOE43c3JMeEtyVk9xREJ0WGVWNWdvVDVYb0hCMno0MTZUZU5sQkp5bGxQWE1ub2RFSFlTZy1vNE9uc1BONFZscTJ6QUJQZ050czFjQzIzV3NnSTB0bzhkOGZTeTF3N3oyOGY1bURacXpDd1B2Q1Z4TTkzWk80MzFnNms1SVhrNGhjOG5QS05rQUFOYWdBbnhQSEx2WXREMVJWUzRoX0lrVjZ3OGtNekRINjdPdE82SzRqQy05bHduUnFuMkg1bkpyaGVqSnJTN0pnZmdQazhsVFE?oc=5",
-      "summary": "",
-      "published": "",
-      "source": "gnews_injury_it",
-      "channel": "rss",
-      "category": "injury",
-      "severity": 0.75
-    },
-    {
-      "title": "2027 Australian Open withdrawals: 6 players out with Jannik Sinner as ‘heartbroken’ WTA star not ready - Tennis365",
+      "title": "2027 Australian Open withdrawals: 6 out with Jannik Sinner as 'heartbroken' WTA star not ready - Tennis365",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQek9OblZ0d3U2emgzZDlseTdWemlfSXU3WXVaYlh3RG5hbm1nMExwdXlSYlZIb0F0Ul9GUGpnU0NVc1BjTHhzcmE0V19oTWxVcUMwOUtaOE9XOUZWV2xmS202OVVGZm44MUZWN0xEbWpJdDFIX19ERVBhYmU1NWZvVmk1YXAzQngxb3pkM0lyUVRBTjg1X2VBR2dzWkI5amdIdEczeUZiNkl0RXdXbU9jTE8zWHJhX2c?oc=5",
       "summary": "",
       "published": "",
