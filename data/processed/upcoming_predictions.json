@@ -11409,10 +11409,10 @@
       "headline": "Eva Lys Leads Australian Open Withdrawal Wave With Heartbreaking End to 18-Grand Slam Streak - EssentiallySports",
       "category": "withdrawal"
     },
-    "p_retire": 0.3276,
+    "p_retire": 0.4095,
     "retirement_context": {
-      "player_injury_risk": 0.3276,
-      "p_retire": 0.3276,
+      "player_injury_risk": 0.4095,
+      "p_retire": 0.4095,
       "news_boost": 0.0819
     }
   },
@@ -23019,26 +23019,13 @@
       "hits": []
     },
     "news_b": {
-      "has_alert": true,
+      "has_alert": false,
       "hard_block": false,
-      "p_retire_boost": 0.135,
-      "category": "injury",
-      "headline": "Linda Noskova to miss United Cup match vs. Sakkari with injury, replaced by Samson - WTA Tennis",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQWVPMWd0THg3RTltb2lmTWxUYXdIMk50YTlGZ1NCMXpwVTN6Zldvc1F5dVp3ZS1pVFN5MEQ3a0VUZUdWRHZ1Vi01aDdmUkNXcGVwUno5Q1F2RW96UmNTM0ctVzdqNVNTUnRUTW4yVElOb1UyQ0FHRVNfUHNXZE9rTXNKY19BXzNGeW4zRlhxdjVuSXBEcnhHclJDTlRmQkJ5a1pmMlI2ekw1emZsMDJmOTB1RGw2azdnNDhB?oc=5",
-      "source": "gnews_injury_en",
-      "severity": 0.75,
-      "n_hits": 1,
-      "hits": [
-        {
-          "title": "Linda Noskova to miss United Cup match vs. Sakkari with injury, replaced by Samson - WTA Tennis",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQWVPMWd0THg3RTltb2lmTWxUYXdIMk50YTlGZ1NCMXpwVTN6Zldvc1F5dVp3ZS1pVFN5MEQ3a0VUZUdWRHZ1Vi01aDdmUkNXcGVwUno5Q1F2RW96UmNTM0ctVzdqNVNTUnRUTW4yVElOb1UyQ0FHRVNfUHNXZE9rTXNKY19BXzNGeW4zRlhxdjVuSXBEcnhHclJDTlRmQkJ5a1pmMlI2ekw1emZsMDJmOTB1RGw2azdnNDhB?oc=5",
-          "source": "gnews_injury_en",
-          "category": "injury",
-          "severity": 0.75,
-          "published": "",
-          "channel": "rss"
-        }
-      ]
+      "p_retire_boost": 0.0,
+      "category": null,
+      "headline": null,
+      "n_hits": 0,
+      "hits": []
     },
     "news_alert": {
       "pick_side": "A",
@@ -23052,31 +23039,18 @@
         "hits": []
       },
       "opponent": {
-        "has_alert": true,
+        "has_alert": false,
         "hard_block": false,
-        "p_retire_boost": 0.135,
-        "category": "injury",
-        "headline": "Linda Noskova to miss United Cup match vs. Sakkari with injury, replaced by Samson - WTA Tennis",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQWVPMWd0THg3RTltb2lmTWxUYXdIMk50YTlGZ1NCMXpwVTN6Zldvc1F5dVp3ZS1pVFN5MEQ3a0VUZUdWRHZ1Vi01aDdmUkNXcGVwUno5Q1F2RW96UmNTM0ctVzdqNVNTUnRUTW4yVElOb1UyQ0FHRVNfUHNXZE9rTXNKY19BXzNGeW4zRlhxdjVuSXBEcnhHclJDTlRmQkJ5a1pmMlI2ekw1emZsMDJmOTB1RGw2azdnNDhB?oc=5",
-        "source": "gnews_injury_en",
-        "severity": 0.75,
-        "n_hits": 1,
-        "hits": [
-          {
-            "title": "Linda Noskova to miss United Cup match vs. Sakkari with injury, replaced by Samson - WTA Tennis",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQWVPMWd0THg3RTltb2lmTWxUYXdIMk50YTlGZ1NCMXpwVTN6Zldvc1F5dVp3ZS1pVFN5MEQ3a0VUZUdWRHZ1Vi01aDdmUkNXcGVwUno5Q1F2RW96UmNTM0ctVzdqNVNTUnRUTW4yVElOb1UyQ0FHRVNfUHNXZE9rTXNKY19BXzNGeW4zRlhxdjVuSXBEcnhHclJDTlRmQkJ5a1pmMlI2ekw1emZsMDJmOTB1RGw2azdnNDhB?oc=5",
-            "source": "gnews_injury_en",
-            "category": "injury",
-            "severity": 0.75,
-            "published": "",
-            "channel": "rss"
-          }
-        ]
+        "p_retire_boost": 0.0,
+        "category": null,
+        "headline": null,
+        "n_hits": 0,
+        "hits": []
       },
-      "any_alert": true,
+      "any_alert": false,
       "hard_block_pick": false,
-      "headline": "Linda Noskova to miss United Cup match vs. Sakkari with injury, replaced by Samson - WTA Tennis",
-      "category": "injury"
+      "headline": null,
+      "category": null
     },
     "p_retire": 0.1279,
     "retirement_context": {
@@ -52478,10 +52452,10 @@
       "headline": "Eva Lys Leads Australian Open Withdrawal Wave With Heartbreaking End to 18-Grand Slam Streak - EssentiallySports",
       "category": "withdrawal"
     },
-    "p_retire": 0.3276,
+    "p_retire": 0.4095,
     "retirement_context": {
-      "player_injury_risk": 0.3276,
-      "p_retire": 0.3276,
+      "player_injury_risk": 0.4095,
+      "p_retire": 0.4095,
       "news_boost": 0.0819
     }
   },
